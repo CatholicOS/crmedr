@@ -65,6 +65,18 @@ ENTRY_NOTES = {
         "commemorates separately (mr:1105-domninus-caesareae); the rest of the group is Theotimus and "
         "companions."
     ),
+    # A possible misprint in all three 2004 editions, to be verified by a domain expert
+    # (2026-12-21): the name stays as printed, the note records the evidence.
+    "mr:0603-petrus-dong": (
+        "Possibly a misprint, to be verified: the 2004 editions name this martyr Peter (Petrus "
+        "Ðông), but the Holy See's documents name him Paul. The brief of beatification has "
+        "\"XXV. Paulus Doung\", beheaded on 3 June 1862 (AAS 43, 1951, p. 308); the decretal "
+        "letter of canonization Quasi semine sanguinis (19 June 1988) lists \"Paulus (Dông) "
+        "Duong\" among the lay martyrs; the Holy See's list of the 117 martyrs has \"Paolo (DONG) "
+        "DUONG, Laico 03-06-1862\". No other martyr of the 117 died on 3 June, and the "
+        "corrections to the second typical edition (Notitiae 41, 2005, pp. 24-63) leave this "
+        "entry unchanged."
+    ),
     # Acts after the 2004 edition (martyrology-texts#153, sections B and C): canonizations of
     # those it styles blessed, a Doctor of the Church, a feast raised in the General Calendar. The
     # texts stay as printed until an official edition revises them; the note records the act.
