@@ -4818,9 +4818,9 @@
    "source": "wikidata"
   },
   "mr:0325-quirinus-romae": {
-   "to": 1630,
+   "year": 270,
    "basis": "death",
-   "source": "edition"
+   "source": "wikidata"
   },
   "mr:0325-thomas-costacciarii": {
    "year": 1337,
@@ -9129,11 +9129,9 @@
    "source": "wikidata"
   },
   "mr:0603-petrus-dong": {
-   "from": 1801,
-   "to": 1900,
-   "circa": true,
+   "year": 1862,
    "basis": "death",
-   "source": "estimate"
+   "source": "wikidata"
   },
   "mr:0604-antonius-zawistowski-et-stanislaus-starowieyski": {
    "from": 1941,
@@ -9391,9 +9389,10 @@
    "source": "wikidata"
   },
   "mr:0608-maximinus-aquarum-sextiarum": {
-   "to": 1630,
+   "from": 1,
+   "to": 100,
    "basis": "death",
-   "source": "edition"
+   "source": "wikidata"
   },
   "mr:0608-medardus-veromanduorum": {
    "from": 550,
@@ -12392,11 +12391,9 @@
    "source": "wikidata"
   },
   "mr:0725-valentina-et-socii": {
-   "from": 201,
-   "to": 300,
-   "circa": true,
+   "year": 308,
    "basis": "death",
-   "source": "estimate"
+   "source": "wikidata"
   },
   "mr:0726-andreas-phu-yen": {
    "year": 1644,
