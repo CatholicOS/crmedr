@@ -12900,32 +12900,6 @@
       "pt": "Pelágio da Bretanha"
     }
   },
-  "Q162691": {
-    "description": {
-      "en": "the bodily taking up of the Virgin Mary into Heaven at the end of her earthly life, dogma of the Catholic Church",
-      "it": "dogma della fede cattolica",
-      "fr": "élévation au ciel de la Vierge Marie, dogme de l'Église catholique, fête chrétienne",
-      "de": "christliches Hochfest der leiblichen Aufnahme Mariens in den Himmel am 15. August",
-      "es": "dogma de la fe católica que proclama que la madre de Jesucristo, al final de su vida terrenal, fue llevada en cuerpo y alma al Cielo",
-      "pt": "a elevação de corpo e alma da Virgem Maria ao Céu, ao final de sua vida terrena"
-    },
-    "born": null,
-    "died": null,
-    "image": {
-      "file": "Tizian 041.jpg",
-      "author": "Titian",
-      "license": "Public domain",
-      "license_url": null
-    },
-    "wikipedia": {
-      "en": "Assumption of Mary",
-      "it": "Assunzione di Maria",
-      "fr": "Assomption",
-      "de": "Mariä Aufnahme in den Himmel",
-      "es": "Asunción de María",
-      "pt": "Assunção de Maria"
-    }
-  },
   "Q162972": {
     "description": {
       "en": "Pope and Bishop of Rome from 275 to 283",
@@ -15607,32 +15581,6 @@
       "de": "Constans",
       "es": "Constante (emperador)",
       "pt": "Constante I"
-    }
-  },
-  "Q185606": {
-    "description": {
-      "en": "teaching that Mary was conceived free from original sin",
-      "it": "dogma della Chiesa cattolica secondo cui la Vergine Maria è stata concepita senza peccato originale",
-      "fr": "dogme de l'Église catholique",
-      "de": "römisch-katholisches Glaubensdogma",
-      "es": "dogma de la Iglesia católica",
-      "pt": "doutrina cristã que ensina que a Virgem Maria foi concebida livre do pecado original para poder abrigar em seu ventre Jesus, o Filho de Deus."
-    },
-    "born": null,
-    "died": null,
-    "image": {
-      "file": "Murillo immaculate conception.jpg",
-      "author": "Bartolomé Esteban Murillo",
-      "license": "Public domain",
-      "license_url": null
-    },
-    "wikipedia": {
-      "en": "Immaculate Conception",
-      "it": "Immacolata Concezione",
-      "fr": "Immaculée Conception",
-      "de": "Unbefleckte Empfängnis",
-      "es": "Inmaculada Concepción",
-      "pt": "Imaculada Conceição"
     }
   },
   "Q185856": {
@@ -87306,6 +87254,29 @@
       "es": "Teresa del Niño Jesús y de San Juan de la Cruz"
     }
   },
+  "Q3538509": {
+    "description": {
+      "en": "Christian feast on December 8 and public holiday in some countries",
+      "it": "festività cristiana",
+      "fr": "fête chrétienne célébrée le 8 décembre",
+      "de": "katholisches Hochfest am 8. Dezember",
+      "es": "festividad cristiana del 8 de diciembre"
+    },
+    "born": null,
+    "died": null,
+    "image": {
+      "file": "Rizi-inmaculada.jpg",
+      "author": "Francisco Rizi",
+      "license": "Public domain",
+      "license_url": null
+    },
+    "wikipedia": {
+      "en": "Feast of the Immaculate Conception",
+      "it": "Festa dell'Immacolata Concezione",
+      "fr": "Fête de l'Immaculée Conception",
+      "es": "Fiesta de la Inmaculada Concepción"
+    }
+  },
   "Q3539750": {
     "description": {
       "en": "priest, monk and hermit in the Dombes, France",
@@ -131560,6 +131531,16 @@
     "wikipedia": {
       "it": "Gaudioso di Brescia"
     }
+  },
+  "Q65347908": {
+    "description": {
+      "en": "feast in the liturgical year",
+      "de": "Fest der leiblichen Aufnahme Mariens in den Himmel am 15. August"
+    },
+    "born": null,
+    "died": null,
+    "image": null,
+    "wikipedia": {}
   },
   "Q65679763": {
     "description": {
