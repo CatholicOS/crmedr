@@ -19,13 +19,13 @@ martyrology-api and writes data/edition_bounds.json (IDs and years, no text).
 """
 import collections
 import json
-import math
 import sys
 import tempfile
 from pathlib import Path
 
 from dates_jev import century_range
 from persons_text import person_key
+from wikidata import life_range
 
 # What a eulogy's date marks, by its typology (data/typology.json); the others have no default.
 BASIS_OF_TYPOLOGY = {"dies_natalis": "death", "depositio": "deposition", "translatio": "translation",
@@ -47,20 +47,6 @@ ESTIMATES = "data/date_estimates.json"
 # python3 scripts/estimate_dates.py evaluate: 94% in the right century, 99% within one, 2026-10-22).
 ESTIMATE_MIN = 0.8
 DATE_KEYS = ("year", "from", "to", "circa", "basis", "source", "note")
-
-
-def life_range(died):
-    """(first, last, circa) of a person_details life date; there is no year 0."""
-    year, precision = died["year"], died.get("precision", "year")
-    if precision == "decade":  # any year of the decade stands for it: 205 is the 200s
-        start = abs(year) // 10 * 10
-        first, last = (start, start + 9) if year > 0 else (-start - 9, -start)
-    elif precision == "century":
-        n = math.ceil(abs(year) / 100)
-        first, last = (100 * (n - 1) + 1, 100 * n) if year > 0 else (-100 * n, -100 * (n - 1) - 1)
-    else:
-        first = last = year
-    return first, last, bool(died.get("circa"))
 
 
 def death_date(persons, items, details):
