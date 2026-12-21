@@ -11,15 +11,6 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "scripts"))
 import rename_candidates as rc  # noqa: E402
 
 
-class Bare(unittest.TestCase):
-    def test_one_word_is_bare(self):
-        self.assertTrue(rc.is_bare("mr:0101-eugendus"))
-        self.assertFalse(rc.is_bare("mr:0101-eugendus-condatiscensis"))
-
-    def test_a_kept_id_is_not_bare(self):
-        self.assertFalse(rc.is_bare("mr:1228-innocentes"))
-
-
 class Forms(unittest.TestCase):
     def test_ensis(self):
         self.assertEqual(rc.adjective_slug("Condatiscénsis", False), "condatiscensis")

@@ -141,11 +141,6 @@ mr:0417-simeon-bar-sabas-et-socii (Sancti Simeon bar Sabas et socii). Its person
 (Q2166439). The next eulogy, mr:0417-plurimi-martyres-persidis, keeps its ID: it commemorates the many
 martyrs *post óbitum sancti Symeónis*, so Symeon there is a person mentioned, not its subject.
 
-**The Holy Innocents keep their ID** (curator, 2026-12-21, from the bare-names review): mr:1228-innocentes
-takes no place (the proposed mr:1228-innocentes-bethlehem is declined); the Holy Innocents are unique enough to
-need none. `KEEP_BARE` in `scripts/rename_candidates.py` holds the one-word IDs a curator keeps, for which no
-discriminator is proposed.
-
 **Deprecated twins** (curator, 2026-11-01, from the bare-names drafts of #74): a deprecated ID that is a bare
 name takes the discriminator of its current `same_eulogy` twin, 207 of them (mr:0714-henricus →
 mr:0714-henricus-imperator, mr:0105-simeon → mr:0105-simeon-stylitae). Where the twin is a group but the old
