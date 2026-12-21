@@ -12,7 +12,7 @@
     "born": {
       "year": 1214,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "died": {
       "year": 1270,
@@ -553,7 +553,7 @@
     "born": {
       "year": 748,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "died": {
       "year": 814,
@@ -921,16 +921,8 @@
       "es": "personaje de la Biblia, profeta en el judaísmo, cristianismo e Islam; protagonista del libro del Éxodo",
       "pt": "profeta no judaismo e islamismo, lider religioso e juiz de Israel"
     },
-    "born": {
-      "year": -1393,
-      "precision": "year",
-      "circa": false
-    },
-    "died": {
-      "year": -1273,
-      "precision": "year",
-      "circa": false
-    },
+    "born": null,
+    "died": null,
     "image": {
       "file": "Seleznikha church - prophet Moses (18 c.).jpg",
       "author": "18 century icon painter",
@@ -955,16 +947,8 @@
       "es": "personaje de la Biblia",
       "pt": "Patriarca hebreu das religiões abraâmicas"
     },
-    "born": {
-      "year": -1813,
-      "precision": "year",
-      "circa": false
-    },
-    "died": {
-      "year": -1638,
-      "precision": "year",
-      "circa": false
-    },
+    "born": null,
+    "died": null,
     "image": {
       "file": "Guercino Abramo ripudia Agar (cropped).jpg",
       "author": "Guercino",
@@ -1816,7 +1800,7 @@
     "died": {
       "year": 1020,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "image": {
       "file": "Radzym Gaudenty.JPG",
@@ -3000,7 +2984,7 @@
     "born": {
       "year": 300,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "died": {
       "year": 391,
@@ -3237,12 +3221,12 @@
     "born": {
       "year": 329,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "died": {
       "year": 389,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "image": {
       "file": "Sv Gr Bogoslov Simonopetra kr18v.jpg",
@@ -4178,7 +4162,7 @@
     "born": {
       "year": 200,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "died": {
       "year": 260,
@@ -4212,7 +4196,7 @@
     "born": {
       "year": 240,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "died": {
       "year": 310,
@@ -4385,7 +4369,7 @@
     "died": {
       "year": 105,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "image": {
       "file": "Evaristus at St Paul.gif",
@@ -4672,7 +4656,7 @@
     "born": {
       "year": 675,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "died": {
       "year": 749,
@@ -5612,7 +5596,7 @@
     "died": {
       "year": 1302,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "image": {
       "file": "Miguel Cabrera, Santa Gertrudis, 1763 Mexico.jpg",
@@ -6090,7 +6074,7 @@
     "died": {
       "year": 1298,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "image": {
       "file": "Saint Mechtildis (cropped).jpg",
@@ -6147,16 +6131,8 @@
       "es": "primer hombre, según la Biblia",
       "pt": "figura bíblica do livro de Gênesis"
     },
-    "born": {
-      "year": -4004,
-      "precision": "year",
-      "circa": false
-    },
-    "died": {
-      "year": -3074,
-      "precision": "year",
-      "circa": false
-    },
+    "born": null,
+    "died": null,
     "image": {
       "file": "Michelangelo, Creation of Adam 03.jpg",
       "author": "Michelangelo",
@@ -6915,7 +6891,7 @@
     "born": {
       "year": 451,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "died": {
       "year": 525,
@@ -7585,7 +7561,7 @@
     "died": {
       "year": 1060,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "image": {
       "file": "St. Laurentius Ziethen Ansverus.jpg",
@@ -8037,7 +8013,7 @@
     "died": {
       "year": 189,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "image": {
       "file": "Eleutherius.jpg",
@@ -8952,7 +8928,7 @@
     "born": {
       "year": 458,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "died": {
       "year": 507,
@@ -9239,7 +9215,7 @@
     "born": {
       "year": 750,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "died": {
       "year": 828,
@@ -9300,7 +9276,7 @@
     "born": {
       "year": 980,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "died": {
       "year": 1046,
@@ -9678,7 +9654,7 @@
     "born": {
       "year": 1552,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "died": {
       "year": 1583,
@@ -10673,7 +10649,7 @@
     "born": {
       "year": 316,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "died": {
       "year": 397,
@@ -11896,7 +11872,7 @@
     "born": {
       "year": 1215,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "died": {
       "year": 1252,
@@ -12196,7 +12172,7 @@
     "born": {
       "year": 780,
       "precision": "decade",
-      "circa": false
+      "circa": true
     },
     "died": {
       "year": 856,
@@ -12330,7 +12306,7 @@
     "died": {
       "year": 779,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "image": {
       "file": "Heilige Walburga.jpg",
@@ -13026,7 +13002,7 @@
     "died": {
       "year": 309,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "image": {
       "file": "S.Menas by E.Lambardos (17th c.).jpg",
@@ -13850,7 +13826,7 @@
     "born": {
       "year": 185,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "died": {
       "year": 254,
@@ -14872,7 +14848,7 @@
     "born": {
       "year": 287,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "died": {
       "year": 305,
@@ -15155,7 +15131,7 @@
     "died": {
       "year": 705,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "image": {
       "file": "Saint Madelberte-Maubeuge.jpg",
@@ -15344,7 +15320,7 @@
     "died": {
       "year": 287,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "image": {
       "file": "Marco Palmezzano - Saint Sebastian.jpg",
@@ -15575,7 +15551,7 @@
     "born": {
       "year": 320,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "died": {
       "year": 350,
@@ -16271,7 +16247,7 @@
     "born": {
       "year": 69,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "died": {
       "year": 155,
@@ -16372,7 +16348,7 @@
     "born": {
       "year": -20,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "died": {
       "year": 39,
@@ -17363,7 +17339,7 @@
     "died": {
       "year": 304,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "image": {
       "file": "Santa Agnese - mosaico Santa Agnese fuori le mura.jpg",
@@ -17926,7 +17902,7 @@
     "died": {
       "year": 554,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "image": {
       "file": "Khosrow I Anushirvan and Al-Mundhir III ibn al-Nu'man.png",
@@ -18249,7 +18225,7 @@
     "born": {
       "year": -15,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "died": {
       "year": 39,
@@ -18387,7 +18363,7 @@
     "died": {
       "year": 547,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "image": {
       "file": "SantaScolastica Montecassino.jpg",
@@ -18914,7 +18890,7 @@
     "born": {
       "year": 309,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "died": {
       "year": 379,
@@ -19607,7 +19583,7 @@
     "born": {
       "year": 386,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "died": {
       "year": 450,
@@ -19801,7 +19777,7 @@
     "born": {
       "year": 324,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "died": {
       "year": 379,
@@ -20747,12 +20723,12 @@
     "born": {
       "year": 310,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "died": {
       "year": 380,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "image": {
       "file": "St Frumentius.jpg",
@@ -21541,7 +21517,7 @@
     "died": {
       "year": 566,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "image": {
       "file": "San Nicecio de Tréveris (cropped).jpg",
@@ -21573,7 +21549,7 @@
     "died": {
       "year": 126,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "image": {
       "file": "Saint Sabina of Rome. Coloured etching. Wellcome V0033336.jpg",
@@ -21982,7 +21958,7 @@
     "born": {
       "year": 980,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "died": {
       "year": 1045,
@@ -23740,7 +23716,7 @@
     "born": {
       "year": 1382,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "died": {
       "year": 1464,
@@ -24059,7 +24035,7 @@
     "died": {
       "year": 593,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "image": {
       "file": "Gontran et Childebert II.JPG",
@@ -24451,7 +24427,7 @@
     "died": {
       "year": 438,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "image": {
       "file": "Plate with a hunting scene from the tale of Bahram Gur and Azadeh MET DT1634.jpg",
@@ -24832,7 +24808,7 @@
     "died": {
       "year": 329,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "image": {
       "file": "Անհայտ հայ նկարիչ, 18-րդ դար Սուրբ Գրիգոր Լուսավորիչ.jpg",
@@ -25454,7 +25430,7 @@
     "born": {
       "year": 1314,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "died": {
       "year": 1392,
@@ -25487,7 +25463,7 @@
     "born": {
       "year": 1167,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "died": {
       "year": 1230,
@@ -25586,7 +25562,7 @@
     "born": {
       "year": 525,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "died": {
       "year": 586,
@@ -27182,7 +27158,7 @@
     "died": {
       "year": 75,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "image": {
       "file": "Saint Apollenaris.jpg",
@@ -27723,12 +27699,12 @@
     "born": {
       "year": 290,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "died": {
       "year": 360,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "image": {
       "file": "Kupferstich - St Abraham von Kiduna - von Philips Galle.jpg",
@@ -28836,7 +28812,7 @@
     "died": {
       "year": 826,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "image": {
       "file": "Abbatiale Saint-Pierre de Corbie, intérieur, Adhélard 1.jpg",
@@ -29153,7 +29129,7 @@
     "died": {
       "year": 1308,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "image": {
       "file": "GiacomoDaVt.Trin.jpg",
@@ -29467,7 +29443,7 @@
     "born": {
       "year": 1548,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "died": {
       "year": 1584,
@@ -29717,7 +29693,7 @@
     "born": {
       "year": 915,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "died": {
       "year": 972,
@@ -30335,7 +30311,7 @@
     "born": {
       "year": 1594,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "died": {
       "year": 1637,
@@ -31117,7 +31093,7 @@
     "died": {
       "year": 1167,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "image": {
       "file": "Saint.Aelred.jpg",
@@ -31551,7 +31527,7 @@
     "died": {
       "year": 617,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "image": {
       "file": "Bremenried St Wendelin Heiligenfigur Wendelin.jpg",
@@ -31602,7 +31578,7 @@
     "died": {
       "year": 304,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "image": {
       "file": "Жития Святых (1903-1911) - икона 08161 Агапия.png",
@@ -31739,7 +31715,7 @@
     "born": {
       "year": 583,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "died": {
       "year": 650,
@@ -32057,7 +32033,7 @@
     "born": {
       "year": 1614,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "died": {
       "year": 1680,
@@ -33210,7 +33186,7 @@
     "born": {
       "year": 970,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "died": {
       "year": 1055,
@@ -33573,7 +33549,7 @@
     "born": {
       "year": 890,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "died": {
       "year": 935,
@@ -33663,7 +33639,7 @@
     "born": {
       "year": 634,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "died": {
       "year": 732,
@@ -34493,11 +34469,7 @@
       "fr": "diacre et stylite byzantin",
       "de": "Diakon in Adrianopel in Paphlagonien und Säulenheiliger"
     },
-    "born": {
-      "year": 700,
-      "precision": "century",
-      "circa": false
-    },
+    "born": null,
     "died": {
       "year": 700,
       "precision": "century",
@@ -35097,7 +35069,7 @@
     "died": {
       "year": 135,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "image": {
       "file": "Santa Sinforosa - Tossicia.jpg",
@@ -35127,11 +35099,7 @@
       "precision": "century",
       "circa": false
     },
-    "died": {
-      "year": 627,
-      "precision": "year",
-      "circa": false
-    },
+    "died": null,
     "image": {
       "file": "Justusdetail.JPG",
       "author": "Secisek",
@@ -36075,7 +36043,7 @@
     "born": {
       "year": 589,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "died": {
       "year": 654,
@@ -36492,7 +36460,7 @@
     "born": {
       "year": 1049,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "died": {
       "year": 1070,
@@ -36629,7 +36597,7 @@
     "died": {
       "year": 700,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "image": {
       "file": "Reineldis.jpg",
@@ -36694,7 +36662,7 @@
     "died": {
       "year": 863,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "image": {
       "file": "St Swithun, Benedictional of Æthelwold, London, BL, Ms Add. 19598, Fol 90V.jpg",
@@ -36874,11 +36842,7 @@
       "fr": "religieuse italienne du tiers ordre dominicain (XVIe)",
       "de": "italienische Nonne, als Selige verehrt"
     },
-    "born": {
-      "year": 1487,
-      "precision": "year",
-      "circa": false
-    },
+    "born": null,
     "died": {
       "year": 1574,
       "precision": "year",
@@ -37993,7 +37957,7 @@
     "born": {
       "year": 1070,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "died": {
       "year": 1127,
@@ -38455,7 +38419,7 @@
     "born": {
       "year": 735,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "died": {
       "year": 789,
@@ -38571,7 +38535,7 @@
     "born": {
       "year": 110,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "died": {
       "year": 180,
@@ -39535,12 +39499,12 @@
     "born": {
       "year": 788,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "died": {
       "year": 825,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "image": {
       "file": "Ida von Herzfeld.jpg",
@@ -40009,7 +39973,7 @@
     "born": {
       "year": 365,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "died": {
       "year": 430,
@@ -40296,7 +40260,7 @@
     "died": {
       "year": 1235,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "image": {
       "file": "Manescuadro.jpg",
@@ -40719,11 +40683,7 @@
       "de": "christlicher Märtyrer",
       "es": "santo persa"
     },
-    "born": {
-      "year": 400,
-      "precision": "year",
-      "circa": false
-    },
+    "born": null,
     "died": {
       "year": 424,
       "precision": "year",
@@ -40846,7 +40806,7 @@
     "born": {
       "year": 904,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "died": {
       "year": 984,
@@ -40913,7 +40873,7 @@
     "died": {
       "year": 876,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "image": {
       "file": "Verrocchio Madonna with Saint John the Baptist and Donatus 1475 1483.jpg",
@@ -41025,7 +40985,7 @@
     "died": {
       "year": 168,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "image": {
       "file": "Papa Aniceto cropped.jpg",
@@ -41260,7 +41220,7 @@
     "died": {
       "year": 690,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "image": null,
     "wikipedia": {
@@ -41561,7 +41521,7 @@
     "died": {
       "year": 645,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "image": null,
     "wikipedia": {
@@ -42080,12 +42040,12 @@
     "born": {
       "year": 683,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "died": {
       "year": 756,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "image": {
       "file": "Pfarrkirche Scheidegg Hochaltar rechts.jpg",
@@ -42461,7 +42421,7 @@
     "died": {
       "year": 1256,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "image": {
       "file": "014 Arouca.jpg",
@@ -43168,7 +43128,7 @@
     "died": {
       "year": 658,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "image": {
       "file": "Delwenn da Yezekael Domnonea.JPG",
@@ -44126,7 +44086,7 @@
     "died": {
       "year": 548,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "image": {
       "file": "Statue St Finnian of Clonard (cropped).jpg",
@@ -44158,7 +44118,7 @@
     "died": {
       "year": 491,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "image": {
       "file": "Langres (52) Cathédrale Saint-Mammès - Intérieur - Vitrail - 02.jpg",
@@ -44377,7 +44337,7 @@
     "died": {
       "year": 526,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "image": {
       "file": "Boethius and Simmachos.jpg",
@@ -45492,7 +45452,7 @@
     "died": {
       "year": 1266,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "image": {
       "file": "Amadio 12.JPG",
@@ -45693,7 +45653,7 @@
     "born": {
       "year": 1887,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "died": {
       "year": 1909,
@@ -45846,16 +45806,8 @@
       "es": "segundo patriarca del pueblo de Israel",
       "pt": "personagem bíblico"
     },
-    "born": {
-      "year": -1896,
-      "precision": "year",
-      "circa": false
-    },
-    "died": {
-      "year": -1886,
-      "precision": "year",
-      "circa": false
-    },
+    "born": null,
+    "died": null,
     "image": {
       "file": "Sacrifice of Isaac-Caravaggio (c. 1603).jpg",
       "author": "Caravaggio / Bartolomeo Cavarozzi",
@@ -46406,7 +46358,7 @@
     "died": {
       "year": 733,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "image": null,
     "wikipedia": {
@@ -46999,7 +46951,7 @@
     "died": {
       "year": 1270,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "image": {
       "file": "San Bartolomé de Bregantia.jpg",
@@ -47865,7 +47817,7 @@
     "born": {
       "year": 1373,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "died": {
       "year": 1443,
@@ -48248,11 +48200,7 @@
       "precision": "year",
       "circa": false
     },
-    "died": {
-      "year": 305,
-      "precision": "year",
-      "circa": true
-    },
+    "died": null,
     "image": {
       "file": "Julian of Tarsus.jpg",
       "author": "Unknown author",
@@ -49208,7 +49156,7 @@
     "died": {
       "year": 422,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "image": {
       "file": "Saint Maruthas, Bishop of Martyropolis in Mesopotamia (Menologion of Basil II).jpeg",
@@ -49418,7 +49366,7 @@
     "died": {
       "year": 650,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "image": {
       "file": "Bernius stained glass Dorchester cropped.jpg",
@@ -49749,7 +49697,7 @@
     "died": {
       "year": 666,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "image": null,
     "wikipedia": {
@@ -49895,7 +49843,7 @@
     "died": {
       "year": 1205,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "image": {
       "file": "Beata Juana de Aza madre de Sto Domingo Guzman.jpg",
@@ -50066,7 +50014,7 @@
     "born": {
       "year": 409,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "died": {
       "year": 490,
@@ -50608,11 +50556,7 @@
       "precision": "century",
       "circa": false
     },
-    "died": {
-      "year": 40,
-      "precision": "year",
-      "circa": false
-    },
+    "died": null,
     "image": {
       "file": "Мучения Панкратия Тавроменийского.jpg",
       "author": "Афон, Дионисиат. 1547 г. Тзортзи (Зорзис) Фука.",
@@ -50866,11 +50810,7 @@
       "precision": "century",
       "circa": false
     },
-    "died": {
-      "year": 800,
-      "precision": "century",
-      "circa": false
-    },
+    "died": null,
     "image": null,
     "wikipedia": {
       "it": "Sabino (eremita)",
@@ -50889,11 +50829,7 @@
       "precision": "year",
       "circa": false
     },
-    "died": {
-      "year": 1154,
-      "precision": "year",
-      "circa": false
-    },
+    "died": null,
     "image": {
       "file": "Saint-Conrad Cathédrale de Molfetta.jpg",
       "author": "Pramzan",
@@ -51309,7 +51245,7 @@
     "died": {
       "year": 1198,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "image": {
       "file": "Le bienheureux Berthold du Mont Carmel.jpg",
@@ -52216,12 +52152,12 @@
     "born": {
       "year": 810,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "died": {
       "year": 866,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "image": {
       "file": "Évrard, marquis de Frioul.jpg",
@@ -52527,7 +52463,7 @@
     "born": {
       "year": 1846,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "died": {
       "year": 1916,
@@ -52977,7 +52913,7 @@
     "died": {
       "year": 529,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "image": null,
     "wikipedia": {
@@ -53780,7 +53716,7 @@
     "died": {
       "year": 668,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "image": {
       "file": "St. Fiacre of Meaux holding a book and a spade - Book of hours Simon de Varie - KB 74 G37 - 085r min.jpg",
@@ -54037,7 +53973,7 @@
     "died": {
       "year": 845,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "image": {
       "file": "Archangels Chapel in Rila Monastery Saint Theophilactus Fresco in the altar - 1835.jpg",
@@ -54396,7 +54332,7 @@
     "died": {
       "year": 420,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "image": {
       "file": "Saint Castor d'Apt.jpg",
@@ -55417,7 +55353,7 @@
     "died": {
       "year": 400,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "image": {
       "file": "Santi patroni.jpg",
@@ -55859,7 +55795,7 @@
     "died": {
       "year": 1069,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "image": {
       "file": "Overselo L1valv4a detail (left).jpg",
@@ -56428,7 +56364,7 @@
     "born": {
       "year": 800,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "died": {
       "year": 868,
@@ -56601,7 +56537,7 @@
     "born": {
       "year": 515,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "died": {
       "year": 600,
@@ -57342,7 +57278,7 @@
     "born": {
       "year": 1616,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "died": {
       "year": 1679,
@@ -57536,7 +57472,7 @@
     "died": {
       "year": 607,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "image": {
       "file": "Saint-Didier (35) Église Saint-Didier et Saint-Golven 07.jpg",
@@ -57771,12 +57707,12 @@
     "born": {
       "year": 608,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "died": {
       "year": 684,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "image": {
       "file": "Abbatiale de Saint-Philbert-de-Grand-Lieu (statue SP1).jpg",
@@ -58091,7 +58027,7 @@
     "died": {
       "year": 389,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "image": {
       "file": "Jan van Eyck 060.jpg",
@@ -58181,7 +58117,7 @@
     "died": {
       "year": 420,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "image": {
       "file": "San-Savino-conservation-2015-Caselle-Landi.jpg",
@@ -58340,11 +58276,7 @@
       "fr": "évêque de Lyon",
       "de": "Abt und Bischof von Lyon"
     },
-    "born": {
-      "year": 625,
-      "precision": "year",
-      "circa": false
-    },
+    "born": null,
     "died": {
       "year": 688,
       "precision": "year",
@@ -59833,7 +59765,7 @@
     "born": {
       "year": 330,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "died": {
       "year": 407,
@@ -59862,7 +59794,7 @@
     "born": {
       "year": 475,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "died": {
       "year": 570,
@@ -59949,7 +59881,7 @@
     "died": {
       "year": 699,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "image": {
       "file": "Chester Cathedral - Refektorium Ostfenster 1 St.Werburg.jpg",
@@ -60056,7 +59988,7 @@
     "died": {
       "year": 405,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "image": null,
     "wikipedia": {
@@ -61372,7 +61304,7 @@
     "died": {
       "year": 647,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "image": {
       "file": "Norwich Cathedral statue of Saint Felix.jpg",
@@ -61740,7 +61672,7 @@
     "died": {
       "year": 300,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "image": null,
     "wikipedia": {
@@ -62574,7 +62506,7 @@
     "born": {
       "year": 1197,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "died": {
       "year": 1253,
@@ -62637,7 +62569,7 @@
     "born": {
       "year": 1128,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "died": {
       "year": 1208,
@@ -63007,7 +62939,7 @@
     "died": {
       "year": 464,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "image": {
       "file": "P1290107 Savennières eglise St-Pierre-St-Romain statue St-Romain rwk.jpg",
@@ -63034,11 +62966,7 @@
       "precision": "decade",
       "circa": false
     },
-    "died": {
-      "year": 304,
-      "precision": "year",
-      "circa": false
-    },
+    "died": null,
     "image": {
       "file": "Santa Restituta, busto policromo del 1711.jpg",
       "author": "Vito Calise at Italian Wikipedia",
@@ -63204,7 +63132,7 @@
     "died": {
       "year": 878,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "image": {
       "file": "Hl.fintan.jpg",
@@ -63261,7 +63189,7 @@
     "died": {
       "year": 400,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "image": {
       "file": "IMG 7435 - Milano - San Simpliciano - Bassorilievo di san Simpliciano - Foto Giovanni Dall'Orto 25-Mar-2007.jpg",
@@ -63284,11 +63212,7 @@
       "de": "Bischof der Stadt Todi in Umbrien"
     },
     "born": null,
-    "died": {
-      "year": 537,
-      "precision": "year",
-      "circa": false
-    },
+    "died": null,
     "image": {
       "file": "San Fortunato di Todi.jpg",
       "author": "C. Sergio The original uploader was Darja82 at Italian Wikipedia.",
@@ -63955,7 +63879,7 @@
     "died": {
       "year": 878,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "image": {
       "file": "Statue de Saint Solange.JPG",
@@ -65252,7 +65176,7 @@
     "died": {
       "year": 140,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "image": null,
     "wikipedia": {
@@ -65462,7 +65386,7 @@
     "died": {
       "year": 535,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "image": {
       "file": "David of Thessalonica.jpg",
@@ -65523,7 +65447,7 @@
     "died": {
       "year": 306,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "image": null,
     "wikipedia": {
@@ -65815,11 +65739,7 @@
       "de": "Einsiedler, Mönch und Heiliger"
     },
     "born": null,
-    "died": {
-      "year": 640,
-      "precision": "year",
-      "circa": false
-    },
+    "died": null,
     "image": {
       "file": "Landelin von Ettenheimmünster.jpg",
       "author": "siehe Quelle (Transferred by Terfili/Original uploaded by Nitramtrebla)",
@@ -66187,7 +66107,7 @@
     "died": {
       "year": 490,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "image": {
       "file": "Saint Perpetuus from Tours.jpg",
@@ -66462,12 +66382,12 @@
     "born": {
       "year": 1206,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "died": {
       "year": 1285,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "image": {
       "file": "Filippo da Verona - Scuola del Santo - Padova.jpg",
@@ -67099,12 +67019,12 @@
     "born": {
       "year": 1103,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "died": {
       "year": 1168,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "image": {
       "file": "Wivina van Bijgaarden (tg-uact-427).jpg",
@@ -67462,7 +67382,7 @@
     "died": {
       "year": 619,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "image": {
       "file": "Apparition of Saint Valery to Hugh Capet 2.jpg",
@@ -68102,7 +68022,7 @@
     "born": {
       "year": 967,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "died": {
       "year": 1054,
@@ -69561,7 +69481,7 @@
     "died": {
       "year": 658,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "image": {
       "file": "Ennemond de Lyon, au Palais Saint-Pierre de Lyon (cropped).JPG",
@@ -69615,7 +69535,7 @@
     "born": {
       "year": 1100,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "died": {
       "year": 1167,
@@ -70381,7 +70301,7 @@
     "died": {
       "year": 650,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "image": {
       "file": "Madonna dell'Orto (Venice) - Chapel St Mauro - San Tiziano, vescovo di Oderzo.jpg",
@@ -70440,7 +70360,7 @@
     "died": {
       "year": 1087,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "image": {
       "file": "St.Arnoldus.jpg",
@@ -70471,7 +70391,7 @@
     "died": {
       "year": 341,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "image": {
       "file": "Simeon Barsabae.jpg",
@@ -71189,7 +71109,7 @@
     "born": {
       "year": 1309,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "died": {
       "year": 1347,
@@ -71386,7 +71306,7 @@
     "born": {
       "year": 1030,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "died": {
       "year": 1100,
@@ -73397,11 +73317,7 @@
       "precision": "year",
       "circa": false
     },
-    "died": {
-      "year": 1046,
-      "precision": "year",
-      "circa": false
-    },
+    "died": null,
     "image": null,
     "wikipedia": {
       "it": "Stefano di Apt",
@@ -73451,11 +73367,7 @@
       "precision": "century",
       "circa": false
     },
-    "died": {
-      "year": 677,
-      "precision": "year",
-      "circa": false
-    },
+    "died": null,
     "image": null,
     "wikipedia": {
       "en": "Wasnulf",
@@ -73574,7 +73486,7 @@
     "died": {
       "year": 544,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "image": {
       "file": "Valence-Capucins-statueStVenance.jpg",
@@ -73785,7 +73697,7 @@
     "died": {
       "year": 1305,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "image": {
       "file": "Joachim Piccolomini.JPG",
@@ -74318,12 +74230,12 @@
     "born": {
       "year": 560,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "died": {
       "year": 625,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "image": {
       "file": "Remiremont-Saint Amé (1).jpg",
@@ -76210,7 +76122,7 @@
     "died": {
       "year": 698,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "image": {
       "file": "Saint Trudon.jpg",
@@ -78084,7 +77996,7 @@
     "died": {
       "year": 320,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "image": null,
     "wikipedia": {
@@ -78573,7 +78485,7 @@
     "died": {
       "year": 734,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "image": null,
     "wikipedia": {
@@ -78611,7 +78523,7 @@
     "born": {
       "year": 521,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "died": {
       "year": 597,
@@ -78670,12 +78582,12 @@
     "born": {
       "year": 297,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "died": {
       "year": 393,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "image": {
       "file": "Drevnosti RG v1 ill016.jpg",
@@ -79021,11 +78933,7 @@
       "it": "vescovo francese",
       "fr": "prélat catholique français"
     },
-    "born": {
-      "year": 301,
-      "precision": "century",
-      "circa": false
-    },
+    "born": null,
     "died": {
       "year": 500,
       "precision": "century",
@@ -79197,7 +79105,7 @@
     "died": {
       "year": 1171,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "image": {
       "file": "Détail gisant Achard.JPG",
@@ -79544,12 +79452,12 @@
     "born": {
       "year": 360,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "died": {
       "year": 430,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "image": {
       "file": "TolleLege.jpg",
@@ -79886,7 +79794,7 @@
     "died": {
       "year": 407,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "image": null,
     "wikipedia": {
@@ -80230,7 +80138,7 @@
     "born": {
       "year": 601,
       "precision": "century",
-      "circa": false
+      "circa": true
     },
     "died": {
       "year": 723,
@@ -80557,12 +80465,12 @@
     "born": {
       "year": 670,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "died": {
       "year": 725,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "image": {
       "file": "Lasne Saint-Beregise.jpg",
@@ -80609,7 +80517,7 @@
     "died": {
       "year": 335,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "image": null,
     "wikipedia": {
@@ -81087,7 +80995,7 @@
     "born": {
       "year": 1283,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "died": {
       "year": 1360,
@@ -81438,7 +81346,7 @@
     "died": {
       "year": 660,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "image": null,
     "wikipedia": {
@@ -82430,12 +82338,12 @@
     "born": {
       "year": 512,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "died": {
       "year": 582,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "image": {
       "file": "Félix de Nantes (cropped).JPG",
@@ -82460,7 +82368,7 @@
     "born": {
       "year": 1100,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "died": {
       "year": 1176,
@@ -82724,12 +82632,12 @@
     "born": {
       "year": 580,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "died": {
       "year": 608,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "image": {
       "file": "Ste Glossinde vitrail de ND de Sion.jpg",
@@ -84288,7 +84196,7 @@
     "born": {
       "year": 447,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "died": {
       "year": 515,
@@ -84999,7 +84907,7 @@
     "died": {
       "year": 259,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "image": null,
     "wikipedia": {
@@ -85714,12 +85622,12 @@
     "born": {
       "year": 833,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "died": {
       "year": 904,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "image": {
       "file": "Periodic table large.svg",
@@ -85741,16 +85649,8 @@
       "de": "Christliche Heilige",
       "es": "anacoreta y santa cristiana del siglo cuarto"
     },
-    "born": {
-      "year": 380,
-      "precision": "year",
-      "circa": false
-    },
-    "died": {
-      "year": 460,
-      "precision": "year",
-      "circa": false
-    },
+    "born": null,
+    "died": null,
     "image": {
       "file": "Synkletike.jpg",
       "author": "(Griechische Ikone).",
@@ -85830,7 +85730,7 @@
     "born": {
       "year": 1577,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "died": {
       "year": 1610,
@@ -86277,7 +86177,7 @@
     "died": {
       "year": 301,
       "precision": "century",
-      "circa": false
+      "circa": true
     },
     "image": {
       "file": "Sv. Rufus z Capui (cropped).jpg",
@@ -86690,7 +86590,7 @@
     "died": {
       "year": 749,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "image": {
       "file": "Saint-Thurial (35) Église 06.JPG",
@@ -87186,7 +87086,7 @@
     "born": {
       "year": 1099,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "died": {
       "year": 1150,
@@ -87513,11 +87413,7 @@
       "pt": "agricultura e santa espanhola"
     },
     "born": null,
-    "died": {
-      "year": 1175,
-      "precision": "year",
-      "circa": false
-    },
+    "died": null,
     "image": {
       "file": "San Isidro y Sta. María.jpg",
       "author": "J.L. de Diego",
@@ -88148,7 +88044,7 @@
     "born": {
       "year": 713,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "died": {
       "year": 764,
@@ -89298,7 +89194,7 @@
     "born": {
       "year": 1079,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "died": {
       "year": 1130,
@@ -89434,7 +89330,7 @@
     "died": {
       "year": 288,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "image": null,
     "wikipedia": {
@@ -90617,7 +90513,7 @@
     "died": {
       "year": 105,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "image": {
       "file": "Ottava di San Filippo d'Agira a Limina - Province of Messina, Sicily, Italy - Sunday 19 May 2013.jpg",
@@ -91196,7 +91092,7 @@
     "died": {
       "year": 1310,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "image": null,
     "wikipedia": {
@@ -92525,7 +92421,7 @@
     "died": {
       "year": 357,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "image": {
       "file": "Anton Raphael Mengs - The Glory of St. Eusebius of Rome.jpg",
@@ -94639,7 +94535,7 @@
     "born": {
       "year": 1180,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "died": {
       "year": 1289,
@@ -94856,7 +94752,7 @@
     "born": {
       "year": 1435,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "died": {
       "year": 1490,
@@ -95252,7 +95148,7 @@
     "died": {
       "year": 655,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "image": null,
     "wikipedia": {
@@ -96328,7 +96224,7 @@
     "died": {
       "year": 756,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "image": {
       "file": "Artista toscano, walfredo della gherardesca rinuncia le armi per diventare religioso, anni 1909, donato da giuseppe della gherardesca 01.jpg",
@@ -97932,7 +97828,7 @@
     "died": {
       "year": 387,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "image": null,
     "wikipedia": {
@@ -98926,7 +98822,7 @@
     "died": {
       "year": 250,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "image": null,
     "wikipedia": {
@@ -99101,7 +98997,7 @@
     "died": {
       "year": 518,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "image": {
       "file": "Killevy Old Church - geograph.org.uk - 564089.jpg",
@@ -99160,7 +99056,7 @@
     "died": {
       "year": 400,
       "precision": "century",
-      "circa": false
+      "circa": true
     },
     "image": null,
     "wikipedia": {
@@ -99477,7 +99373,7 @@
     "born": {
       "year": 1871,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "died": {
       "year": 1936,
@@ -101607,7 +101503,7 @@
     "died": {
       "year": 681,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "image": null,
     "wikipedia": {
@@ -102615,7 +102511,7 @@
     "born": {
       "year": 1532,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "died": {
       "year": 1612,
@@ -104239,7 +104135,7 @@
     "born": {
       "year": 1580,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "died": {
       "year": 1622,
@@ -104956,7 +104852,7 @@
     "born": {
       "year": 1504,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "died": {
       "year": 1571,
@@ -105300,7 +105196,7 @@
     "died": {
       "year": 610,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "image": {
       "file": "La Chapelle-Janson (35) Église Baie 00-5 (cropped).JPG",
@@ -107074,7 +106970,7 @@
     "died": {
       "year": 259,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "image": null,
     "wikipedia": {
@@ -108258,7 +108154,7 @@
     "born": {
       "year": 1609,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "died": {
       "year": 1679,
@@ -108507,7 +108403,7 @@
     "died": {
       "year": 1591,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "image": null,
     "wikipedia": {
@@ -108859,7 +108755,7 @@
     "died": {
       "year": 251,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "image": {
       "file": "Nuremberg chronicles f 132v 4.jpg",
@@ -109120,7 +109016,7 @@
     "died": {
       "year": 667,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "image": null,
     "wikipedia": {
@@ -110070,7 +109966,7 @@
     "born": {
       "year": 1401,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "died": {
       "year": 1472,
@@ -110415,7 +110311,7 @@
     "born": {
       "year": 1200,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "died": {
       "year": 1272,
@@ -110442,7 +110338,7 @@
     "born": {
       "year": 1203,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "died": {
       "year": 1259,
@@ -110701,7 +110597,7 @@
     "born": {
       "year": 1811,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "died": {
       "year": 1862,
@@ -111708,7 +111604,7 @@
     "born": {
       "year": 290,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "died": {
       "year": 307,
@@ -111932,7 +111828,7 @@
     "died": {
       "year": 304,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "image": null,
     "wikipedia": {
@@ -112487,7 +112383,7 @@
     "died": {
       "year": 820,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "image": null,
     "wikipedia": {}
@@ -112897,7 +112793,7 @@
     "born": {
       "year": 1579,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "died": {
       "year": 1624,
@@ -113296,7 +113192,7 @@
     "born": {
       "year": 1794,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "died": {
       "year": 1841,
@@ -118014,7 +117910,7 @@
     "born": {
       "year": 1568,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "died": {
       "year": 1626,
@@ -118348,7 +118244,7 @@
     "born": {
       "year": 1586,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "died": {
       "year": 1597,
@@ -119494,7 +119390,7 @@
     "died": {
       "year": 310,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "image": {
       "file": "Menologion of Basil II - Neophytus of Nicaea.jpg",
@@ -120040,7 +119936,7 @@
     "died": {
       "year": 303,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "image": {
       "file": "Sant Cir d'Alexandria.jpg",
@@ -121117,7 +121013,7 @@
     "died": {
       "year": 778,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "image": {
       "file": "Chiesa di San Teodoro Pavia.jpg",
@@ -121661,7 +121557,7 @@
     "died": {
       "year": 384,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "image": {
       "file": "Vitraux - église Saint-Joseph, CLermont-Ferrand 39.jpg",
@@ -121830,7 +121726,7 @@
     "born": {
       "year": 1200,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "died": {
       "year": 1290,
@@ -122791,7 +122687,7 @@
     "born": {
       "year": 1556,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "died": {
       "year": 1593,
@@ -123059,7 +122955,7 @@
     "born": {
       "year": 1551,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "died": {
       "year": 1583,
@@ -123115,7 +123011,7 @@
     "born": {
       "year": 1592,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "died": {
       "year": 1628,
@@ -123333,7 +123229,7 @@
     "born": {
       "year": 1596,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "died": {
       "year": 1627,
@@ -124231,7 +124127,7 @@
     "died": {
       "year": 1319,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "image": {
       "file": "Beata Mattia Nazareni.jpg",
@@ -127109,11 +127005,7 @@
       "precision": "decade",
       "circa": false
     },
-    "died": {
-      "year": 539,
-      "precision": "year",
-      "circa": false
-    },
+    "died": null,
     "image": {
       "file": "Moutiers-au-Perche (61) Église Notre-Dame-du-Mont-Harou - Intérieur - Retable du maître-autel - 03.jpg",
       "author": "GO69",
@@ -130958,7 +130850,7 @@
     "died": {
       "year": 178,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "image": null,
     "wikipedia": {
@@ -131374,7 +131266,7 @@
     "died": {
       "year": 533,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "image": null,
     "wikipedia": {
@@ -131861,7 +131753,7 @@
     "died": {
       "year": 515,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "image": null,
     "wikipedia": {
@@ -132053,12 +131945,12 @@
     "born": {
       "year": 1318,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "died": {
       "year": 1347,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "image": {
       "file": "Giovanni da Rieti.jpg",
@@ -133706,7 +133598,7 @@
     "died": {
       "year": 1107,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "image": null,
     "wikipedia": {
@@ -134653,7 +134545,7 @@
     "died": {
       "year": 303,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "image": null,
     "wikipedia": {}
@@ -137031,7 +136923,7 @@
     "died": {
       "year": 138,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "image": {
       "file": "Brno (150).jpg",
@@ -137654,7 +137546,7 @@
     "died": {
       "year": 303,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "image": null,
     "wikipedia": {

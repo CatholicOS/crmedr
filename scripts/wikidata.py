@@ -348,13 +348,16 @@ def life_date(claims, prop):
     """The best dated value of `prop` for the reader: its year (negative before
     Christ), its precision ("year", "decade" or "century") and whether a P1480
     qualifier says circa. Preferred statements first, deprecated ones never, and
-    one coarser than a century skipped; None when nothing is left. Unlike _date,
+    one coarser than a century skipped; None when nothing is left or a preferred statement says
+    "unknown value". Values of the best rank that
+    disagree make it circa, or unknown when they are more than FAR years apart. Unlike _date,
     which the review cards use, it keeps precision and circa apart."""
-    ranked = sorted((c for c in claims.get(prop, []) if c.get("rank") != "deprecated"),
-                    key=lambda c: c.get("rank") != "preferred")
-    for c in ranked:
+    usable = []
+    for c in claims.get(prop, []):
+        if c.get("rank") == "preferred" and c.get("mainsnak", {}).get("snaktype") == "somevalue":
+            return None  # the preferred statement says the date is unknown (Isaac: between bounds)
         v = _value(c)
-        if not (isinstance(v, dict) and "time" in v):
+        if c.get("rank") == "deprecated" or not (isinstance(v, dict) and "time" in v):
             continue
         p = v.get("precision", 9)
         m = YEAR.match(v["time"])
@@ -363,8 +366,27 @@ def life_date(claims, prop):
         quals = c.get("qualifiers", {}).get("P1480", [])
         circa = any((q.get("datavalue", {}).get("value") or {}).get("id") == CIRCA for q in quals)
         year = int(m.group(2)) * (-1 if m.group(1) == "-" else 1)
-        return {"year": year, "precision": "year" if p >= 9 else LIFE_PRECISION[p], "circa": circa}
-    return None
+        usable.append((c.get("rank") == "preferred", {"year": year, "precision": "year" if p >= 9 else LIFE_PRECISION[p],
+                                                      "circa": circa}))
+    best = [d for pref, d in usable if pref] or [d for _, d in usable]
+    if not best:
+        return None
+    # Values of the best rank that disagree: a few years apart (sources differ) the first is
+    # shown as circa; far apart (Isaac's deaths, 1886, 1716 and 1671 BC) the date is unknown,
+    # until a curator ranks one preferred on Wikidata.
+    gap = max(_gap(a, b) for a in best for b in best)
+    if gap > FAR:
+        return None
+    return dict(best[0], circa=True) if gap > 0 else best[0]
+
+
+SPAN = {"year": 0, "decade": 10, "century": 100}
+FAR = 25
+
+
+def _gap(a, b):
+    """How many years two dates disagree by, each read within its precision."""
+    return max(0, abs(a["year"] - b["year"]) - max(SPAN[a["precision"]], SPAN[b["precision"]]))
 
 
 class Wikidata:

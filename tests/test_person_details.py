@@ -54,6 +54,30 @@ class LifeDateTest(unittest.TestCase):
         self.assertEqual(wd._date(claims, "P570"), "0379-01-01")
         self.assertIsNone(wd._date({"P570": [claim("+0378-00-00T00:00:00Z", rank="deprecated")]}, "P570"))
 
+    def test_conflicting_values_of_the_best_rank_give_no_date(self):
+        # Isaac (Q671872): three normal-rank deaths, 1886, 1716 and 1671 BC; none is the date.
+        claims = {"P570": [claim("-1886-00-00T00:00:00Z"), claim("-1716-00-00T00:00:00Z"),
+                           claim("-1671-00-00T00:00:00Z")]}
+        self.assertIsNone(wd.life_date(claims, "P570"))
+
+    def test_a_preferred_unknown_value_makes_the_date_unknown(self):
+        # Isaac (Q671872): the preferred birth is "unknown value" between bounds; a normal 1896 BC is not shown.
+        unknown = {"rank": "preferred", "mainsnak": {"snaktype": "somevalue"}}
+        self.assertIsNone(wd.life_date({"P569": [unknown, claim("-1896-00-00T00:00:00Z")]}, "P569"))
+
+    def test_a_preferred_value_settles_a_conflict_below_it(self):
+        claims = {"P570": [claim("-1886-00-00T00:00:00Z"), claim("-1671-00-00T00:00:00Z", rank="preferred")]}
+        self.assertEqual(wd.life_date(claims, "P570")["year"], -1671)
+
+    def test_values_a_few_years_apart_keep_the_first_as_circa(self):
+        claims = {"P569": [claim("+1214-04-25T00:00:00Z", 11), claim("+1215-00-00T00:00:00Z")]}
+        self.assertEqual(wd.life_date(claims, "P569"), {"year": 1214, "precision": "year", "circa": True})
+
+    def test_values_that_agree_within_their_precision_keep_the_first(self):
+        claims = {"P570": [claim("+0304-00-00T00:00:00Z"), claim("+0304-01-01T00:00:00Z", 11),
+                           claim("+0400-00-00T00:00:00Z", 7)]}
+        self.assertEqual(wd.life_date(claims, "P570"), {"year": 304, "precision": "year", "circa": False})
+
     def test_undated(self):
         self.assertIsNone(wd.life_date({}, "P569"))
         self.assertIsNone(wd.life_date({"P569": [{"mainsnak": {"snaktype": "somevalue"}}]}, "P569"))

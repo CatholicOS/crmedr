@@ -22,6 +22,7 @@
   },
   "mr:0101-frodobertus-cellensis": {
    "year": 667,
+   "circa": true,
    "basis": "death",
    "source": "wikidata"
   },
@@ -92,6 +93,7 @@
   },
   "mr:0102-adalhardus-corbeiensis": {
    "year": 826,
+   "circa": true,
    "basis": "death",
    "source": "wikidata"
   },
@@ -109,6 +111,7 @@
   "mr:0102-basilius-magnus-et-gregorius-nazianzenus": {
    "from": 379,
    "to": 389,
+   "circa": true,
    "source": "wikidata"
   },
   "mr:0102-bladulphus-bobiensis": {
@@ -193,6 +196,7 @@
   },
   "mr:0103-gordius-caesareae": {
    "year": 320,
+   "circa": true,
    "basis": "death",
    "source": "wikidata"
   },
@@ -210,6 +214,7 @@
   },
   "mr:0104-abrunculus-lingonensis": {
    "year": 491,
+   "circa": true,
    "basis": "death",
    "source": "wikidata"
   },
@@ -256,6 +261,7 @@
   },
   "mr:0104-rigobertus-remorum": {
    "year": 733,
+   "circa": true,
    "basis": "death",
    "source": "wikidata"
   },
@@ -330,9 +336,9 @@
    "source": "wikidata"
   },
   "mr:0105-syncletica-alexandriae": {
-   "year": 460,
+   "to": 1630,
    "basis": "death",
-   "source": "wikidata"
+   "source": "edition"
   },
   "mr:0106-andreas-bessette": {
    "year": 1937,
@@ -357,6 +363,7 @@
   },
   "mr:0106-felix-nannetum": {
    "year": 582,
+   "circa": true,
    "basis": "death",
    "source": "wikidata"
   },
@@ -718,6 +725,7 @@
   },
   "mr:0112-aelredus-rievallensis": {
    "year": 1167,
+   "circa": true,
    "basis": "death",
    "source": "wikidata"
   },
@@ -738,6 +746,7 @@
   },
   "mr:0112-benedictus-biscop": {
    "year": 690,
+   "circa": true,
    "basis": "death",
    "source": "wikidata"
   },
@@ -850,6 +859,7 @@
   },
   "mr:0114-euphrasius-arvernae": {
    "year": 515,
+   "circa": true,
    "basis": "death",
    "source": "wikidata"
   },
@@ -1036,6 +1046,7 @@
   },
   "mr:0116-titianus-opitergii": {
    "year": 650,
+   "circa": true,
    "basis": "death",
    "source": "wikidata"
   },
@@ -1154,11 +1165,6 @@
    "basis": "death",
    "source": "wikidata"
   },
-  "mr:0119-launomarus-corbionensis": {
-   "year": 539,
-   "basis": "death",
-   "source": "wikidata"
-  },
   "mr:0119-liberata-et-faustina": {
    "year": 580,
    "basis": "death",
@@ -1166,6 +1172,7 @@
   },
   "mr:0119-macarius-alexandrinus": {
    "year": 393,
+   "circa": true,
    "source": "wikidata"
   },
   "mr:0119-macarius-magnus": {
@@ -1236,11 +1243,13 @@
   },
   "mr:0120-neophytus-nicaeae": {
    "year": 310,
+   "circa": true,
    "basis": "death",
    "source": "wikidata"
   },
   "mr:0120-sebastianus-romae": {
    "year": 287,
+   "circa": true,
    "basis": "death",
    "source": "wikidata"
   },
@@ -1256,6 +1265,7 @@
   },
   "mr:0121-agnes-romae": {
    "year": 304,
+   "circa": true,
    "basis": "deposition",
    "source": "wikidata"
   },
@@ -1346,6 +1356,7 @@
   },
   "mr:0122-gulielmus-patenson": {
    "year": 1591,
+   "circa": true,
    "basis": "death",
    "source": "wikidata"
   },
@@ -1513,6 +1524,7 @@
   },
   "mr:0125-gregorius-nazianzenus": {
    "year": 389,
+   "circa": true,
    "basis": "death",
    "source": "wikidata"
   },
@@ -1625,6 +1637,7 @@
   },
   "mr:0127-iulianus-sorae": {
    "year": 140,
+   "circa": true,
    "source": "wikidata"
   },
   "mr:0127-manfredus-settala": {
@@ -2136,11 +2149,13 @@
   },
   "mr:0203-wereburga-eliensis": {
    "year": 699,
+   "circa": true,
    "basis": "death",
    "source": "wikidata"
   },
   "mr:0204-aventinus-castelloduni": {
    "year": 533,
+   "circa": true,
    "basis": "death",
    "source": "wikidata"
   },
@@ -2576,6 +2591,7 @@
   },
   "mr:0210-scholastica-montis-casini": {
    "year": 547,
+   "circa": true,
    "basis": "deposition",
    "source": "wikidata"
   },
@@ -2841,6 +2857,7 @@
   },
   "mr:0215-walfridus-palatioli": {
    "year": 756,
+   "circa": true,
    "basis": "death",
    "source": "wikidata"
   },
@@ -2861,6 +2878,7 @@
   },
   "mr:0216-maruthas-persicus": {
    "year": 422,
+   "circa": true,
    "basis": "death",
    "source": "wikidata"
   },
@@ -2909,6 +2927,7 @@
   },
   "mr:0217-lucas-belludi": {
    "year": 1285,
+   "circa": true,
    "basis": "death",
    "source": "wikidata"
   },
@@ -2925,6 +2944,7 @@
   "mr:0217-septem-fundatores-servorum-mariae": {
    "from": 1262,
    "to": 1310,
+   "circa": true,
    "basis": "death",
    "source": "wikidata"
   },
@@ -3315,6 +3335,7 @@
   },
   "mr:0225-waldburgis-heidenheimensis": {
    "year": 779,
+   "circa": true,
    "basis": "death",
    "source": "wikidata"
   },
@@ -3443,6 +3464,7 @@
   },
   "mr:0228-romanus-lugdunensis": {
    "year": 464,
+   "circa": true,
    "basis": "deposition",
    "source": "wikidata"
   },
@@ -3882,6 +3904,7 @@
   },
   "mr:0308-felix-dumnoci": {
    "year": 647,
+   "circa": true,
    "basis": "death",
    "source": "wikidata"
   },
@@ -3912,6 +3935,7 @@
   },
   "mr:0308-theophilactus-nicomediae": {
    "year": 845,
+   "circa": true,
    "basis": "death",
    "source": "wikidata"
   },
@@ -4239,6 +4263,7 @@
   },
   "mr:0314-paulina-fuldensis": {
    "year": 1107,
+   "circa": true,
    "basis": "death",
    "source": "wikidata"
   },
@@ -4320,10 +4345,9 @@
    "source": "wikidata"
   },
   "mr:0316-iulianus-anazarbi": {
-   "year": 305,
-   "circa": true,
+   "to": 1630,
    "basis": "death",
-   "source": "wikidata"
+   "source": "edition"
   },
   "mr:0316-papas-seleuciae": {
    "to": 1630,
@@ -4332,11 +4356,6 @@
   },
   "mr:0317-agricola-cabilloni": {
    "year": 580,
-   "basis": "death",
-   "source": "wikidata"
-  },
-  "mr:0317-conradus-medunei": {
-   "year": 1154,
    "basis": "death",
    "source": "wikidata"
   },
@@ -4923,6 +4942,7 @@
   },
   "mr:0328-gunthramnus-cabilloni": {
    "year": 593,
+   "circa": true,
    "basis": "deposition",
    "source": "wikidata"
   },
@@ -4963,6 +4983,7 @@
   },
   "mr:0329-bertholdus-carmelo": {
    "year": 1198,
+   "circa": true,
    "basis": "death",
    "source": "wikidata"
   },
@@ -5099,6 +5120,7 @@
   },
   "mr:0401-agapis-et-chionia": {
    "year": 304,
+   "circa": true,
    "basis": "death",
    "source": "wikidata"
   },
@@ -5140,6 +5162,7 @@
   },
   "mr:0401-valericus-lauconae": {
    "year": 619,
+   "circa": true,
    "basis": "death",
    "source": "wikidata"
   },
@@ -5275,6 +5298,7 @@
   },
   "mr:0403-ulpianus-tyri": {
    "year": 304,
+   "circa": true,
    "basis": "death",
    "source": "wikidata"
   },
@@ -5358,6 +5382,7 @@
   },
   "mr:0405-irenes-thessalonicensis": {
    "year": 304,
+   "circa": true,
    "basis": "death",
    "source": "wikidata"
   },
@@ -5470,6 +5495,7 @@
   },
   "mr:0407-georgius-mytilenarum": {
    "year": 820,
+   "circa": true,
    "basis": "death",
    "source": "wikidata"
   },
@@ -5928,6 +5954,7 @@
   "mr:0414-tiburtius-et-socii": {
    "from": 201,
    "to": 300,
+   "circa": true,
    "basis": "death",
    "source": "wikidata"
   },
@@ -6000,6 +6027,7 @@
   },
   "mr:0416-ioachimus-senensis": {
    "year": 1305,
+   "circa": true,
    "basis": "death",
    "source": "wikidata"
   },
@@ -6106,6 +6134,7 @@
   },
   "mr:0417-simeon-bar-sabas-et-socii": {
    "year": 341,
+   "circa": true,
    "basis": "death",
    "source": "wikidata"
   },
@@ -6174,6 +6203,7 @@
   "mr:0418-pusicius-persidis": {
    "from": 341,
    "to": 344,
+   "circa": true,
    "basis": "death",
    "source": "wikidata"
   },
@@ -6251,6 +6281,7 @@
   },
   "mr:0420-anicetus-papa": {
    "year": 168,
+   "circa": true,
    "basis": "death",
    "source": "wikidata"
   },
@@ -6437,6 +6468,7 @@
   },
   "mr:0423-eulogius-edessae": {
    "year": 387,
+   "circa": true,
    "basis": "death",
    "source": "wikidata"
   },
@@ -6776,6 +6808,7 @@
   },
   "mr:0429-achardus-abrincensis": {
    "year": 1171,
+   "circa": true,
    "basis": "death",
    "source": "wikidata"
   },
@@ -6796,6 +6829,7 @@
   },
   "mr:0429-severus-neapoli": {
    "year": 400,
+   "circa": true,
    "basis": "death",
    "source": "wikidata"
   },
@@ -6974,6 +7008,7 @@
   },
   "mr:0501-maphalda-arouquae": {
    "year": 1256,
+   "circa": true,
    "basis": "death",
    "source": "wikidata"
   },
@@ -7145,6 +7180,7 @@
   },
   "mr:0504-agapius-et-secundinus": {
    "year": 259,
+   "circa": true,
    "source": "wikidata"
   },
   "mr:0504-antonina-niceae": {
@@ -7576,6 +7612,7 @@
   },
   "mr:0510-solongia-biturigum": {
    "year": 878,
+   "circa": true,
    "basis": "death",
    "source": "wikidata"
   },
@@ -7634,6 +7671,7 @@
   },
   "mr:0511-mocius-byzantii": {
    "year": 288,
+   "circa": true,
    "basis": "death",
    "source": "wikidata"
   },
@@ -7664,6 +7702,7 @@
   },
   "mr:0512-modoaldus-trevirorum": {
    "year": 645,
+   "circa": true,
    "basis": "death",
    "source": "wikidata"
   },
@@ -7680,6 +7719,7 @@
   },
   "mr:0512-philippus-agyrii": {
    "year": 105,
+   "circa": true,
    "basis": "death",
    "source": "wikidata"
   },
@@ -7726,6 +7766,7 @@
   },
   "mr:0514-aprunculus-lingonensis": {
    "year": 491,
+   "circa": true,
    "basis": "death",
    "source": "wikidata"
   },
@@ -7742,6 +7783,7 @@
   },
   "mr:0514-felix-et-fortunatus": {
    "year": 303,
+   "circa": true,
    "basis": "death",
    "source": "wikidata"
   },
@@ -7967,8 +8009,8 @@
    "source": "wikidata"
   },
   "mr:0517-restituta-africae": {
-   "year": 304,
-   "source": "wikidata"
+   "to": 1630,
+   "source": "edition"
   },
   "mr:0518-burchardus-argoviensis": {
    "year": 1192,
@@ -8164,6 +8206,7 @@
   },
   "mr:0520-theodorus-papiae": {
    "year": 778,
+   "circa": true,
    "basis": "death",
    "source": "wikidata"
   },
@@ -8328,6 +8371,7 @@
   },
   "mr:0523-lucius-et-socii": {
    "year": 259,
+   "circa": true,
    "basis": "death",
    "source": "wikidata"
   },
@@ -8523,11 +8567,13 @@
   },
   "mr:0526-desiderius-viennensis": {
    "year": 607,
+   "circa": true,
    "basis": "death",
    "source": "wikidata"
   },
   "mr:0526-eleutherius-papa": {
    "year": 189,
+   "circa": true,
    "basis": "death",
    "source": "wikidata"
   },
@@ -8765,6 +8811,7 @@
   },
   "mr:0530-anastasius-papiae": {
    "year": 681,
+   "circa": true,
    "basis": "death",
    "source": "wikidata"
   },
@@ -9211,6 +9258,7 @@
   },
   "mr:0605-illidius-arvernae": {
    "year": 384,
+   "circa": true,
    "basis": "death",
    "source": "wikidata"
   },
@@ -9588,6 +9636,7 @@
   },
   "mr:0612-eskillus-sueciae": {
    "year": 1069,
+   "circa": true,
    "basis": "death",
    "source": "wikidata"
   },
@@ -10323,6 +10372,7 @@
   },
   "mr:0626-david-thessalonicensis": {
    "year": 535,
+   "circa": true,
    "basis": "death",
    "source": "wikidata"
   },
@@ -10723,6 +10773,7 @@
   },
   "mr:0702-swithinus-vintoniae": {
    "year": 863,
+   "circa": true,
    "basis": "death",
    "source": "wikidata"
   },
@@ -10939,6 +10990,7 @@
   },
   "mr:0706-monenna-armachana": {
    "year": 518,
+   "circa": true,
    "basis": "death",
    "source": "wikidata"
   },
@@ -11111,9 +11163,9 @@
    "source": "estimate"
   },
   "mr:0708-pancratius-tauromenii": {
-   "year": 40,
+   "to": 1630,
    "basis": "death",
-   "source": "wikidata"
+   "source": "edition"
   },
   "mr:0708-procopius-caesareae": {
    "year": 303,
@@ -11364,6 +11416,7 @@
   "mr:0712-nabor-et-felix": {
    "from": 300,
    "to": 303,
+   "circa": true,
    "basis": "death",
    "source": "wikidata"
   },
@@ -11474,6 +11527,7 @@
   },
   "mr:0713-turiavus-dolensis": {
    "year": 749,
+   "circa": true,
    "basis": "death",
    "source": "wikidata"
   },
@@ -11554,6 +11608,7 @@
   },
   "mr:0715-ansuerus-raceburgi": {
    "year": 1060,
+   "circa": true,
    "basis": "death",
    "source": "wikidata"
   },
@@ -11663,6 +11718,7 @@
   },
   "mr:0716-athenogenes-sebastes": {
    "year": 303,
+   "circa": true,
    "basis": "death",
    "source": "wikidata"
   },
@@ -11718,6 +11774,7 @@
   },
   "mr:0716-reinildis-et-socii": {
    "year": 700,
+   "circa": true,
    "basis": "death",
    "source": "wikidata"
   },
@@ -11877,6 +11934,7 @@
   "mr:0718-symphorosa-et-socii": {
    "from": 135,
    "to": 138,
+   "circa": true,
    "source": "wikidata"
   },
   "mr:0718-theodosia-constantinopoli": {
@@ -11949,6 +12007,7 @@
   },
   "mr:0720-apollinaris-ravennae": {
    "year": 75,
+   "circa": true,
    "source": "wikidata"
   },
   "mr:0720-aurelius-carthaginensis": {
@@ -11967,6 +12026,7 @@
   },
   "mr:0720-frumentius-aethiopiae": {
    "year": 380,
+   "circa": true,
    "basis": "death",
    "source": "wikidata"
   },
@@ -12133,6 +12193,7 @@
   },
   "mr:0723-apollinaris-ravennae": {
    "year": 75,
+   "circa": true,
    "source": "wikidata"
   },
   "mr:0723-basilius-hopko": {
@@ -12343,6 +12404,7 @@
   },
   "mr:0725-glodesindis-metarum": {
    "year": 608,
+   "circa": true,
    "basis": "death",
    "source": "wikidata"
   },
@@ -12598,6 +12660,7 @@
   "mr:0728-acacius-mileti": {
    "from": 301,
    "to": 400,
+   "circa": true,
    "basis": "death",
    "source": "wikidata"
   },
@@ -12789,6 +12852,7 @@
   },
   "mr:0730-mannes-guzman": {
    "year": 1235,
+   "circa": true,
    "source": "wikidata"
   },
   "mr:0730-maria-a-iesu-sacramentato": {
@@ -12973,6 +13037,7 @@
   },
   "mr:0801-ioannes-bufalari": {
    "year": 1347,
+   "circa": true,
    "basis": "death",
    "source": "wikidata"
   },
@@ -13041,6 +13106,7 @@
   },
   "mr:0802-ioanna-de-aza": {
    "year": 1205,
+   "circa": true,
    "source": "wikidata"
   },
   "mr:0802-maximus-patavii": {
@@ -13192,6 +13258,7 @@
   },
   "mr:0805-cassianus-augustoduni": {
    "year": 335,
+   "circa": true,
    "basis": "death",
    "source": "wikidata"
   },
@@ -13244,6 +13311,7 @@
   },
   "mr:0805-venantius-vivarii": {
    "year": 544,
+   "circa": true,
    "basis": "death",
    "source": "wikidata"
   },
@@ -13337,6 +13405,7 @@
   },
   "mr:0807-donatus-vesontione": {
    "year": 660,
+   "circa": true,
    "basis": "death",
    "source": "wikidata"
   },
@@ -13802,6 +13871,7 @@
   "mr:0813-maximus-confessor": {
    "from": 662,
    "to": 666,
+   "circa": true,
    "basis": "death",
    "source": "wikidata"
   },
@@ -13847,6 +13917,7 @@
   },
   "mr:0814-arnulphus-suessionensis": {
    "year": 1087,
+   "circa": true,
    "basis": "death",
    "source": "wikidata"
   },
@@ -13862,6 +13933,7 @@
   },
   "mr:0814-eusebius-romae": {
    "year": 357,
+   "circa": true,
    "basis": "death",
    "source": "wikidata"
   },
@@ -13913,6 +13985,7 @@
   },
   "mr:0815-alypius-thagastensis": {
    "year": 430,
+   "circa": true,
    "source": "wikidata"
   },
   "mr:0815-assumptio-beatae-mariae-virginis": {
@@ -13978,6 +14051,7 @@
   },
   "mr:0815-simplicianus-mediolani": {
    "year": 400,
+   "circa": true,
    "basis": "death",
    "source": "wikidata"
   },
@@ -14285,6 +14359,7 @@
   },
   "mr:0819-iordanus-de-pisis": {
    "year": 1310,
+   "circa": true,
    "basis": "death",
    "source": "wikidata"
   },
@@ -14382,6 +14457,7 @@
   },
   "mr:0820-philibertus-nigri-monasterii": {
    "year": 684,
+   "circa": true,
    "basis": "death",
    "source": "wikidata"
   },
@@ -15064,6 +15140,7 @@
   },
   "mr:0829-sabina-romae": {
    "year": 126,
+   "circa": true,
    "source": "wikidata"
   },
   "mr:0829-sebbus-londinii": {
@@ -15107,6 +15184,7 @@
   },
   "mr:0830-fiacrius-meldensis": {
    "year": 668,
+   "circa": true,
    "basis": "death",
    "source": "wikidata"
   },
@@ -15467,6 +15545,7 @@
   },
   "mr:0904-ida-heresfeldae": {
    "year": 825,
+   "circa": true,
    "basis": "death",
    "source": "wikidata"
   },
@@ -15488,12 +15567,13 @@
   },
   "mr:0904-marcellus-cabilloni": {
    "year": 178,
+   "circa": true,
    "basis": "death",
    "source": "wikidata"
   },
   "mr:0904-moyses-propheta": {
-   "year": -1273,
-   "source": "wikidata"
+   "to": 1630,
+   "source": "edition"
   },
   "mr:0904-rosalia-panormi": {
    "year": 1170,
@@ -15575,6 +15655,7 @@
   },
   "mr:0906-magnus-faucensis": {
    "year": 756,
+   "circa": true,
    "basis": "death",
    "source": "wikidata"
   },
@@ -15656,6 +15737,7 @@
   },
   "mr:0907-madelberta-malbodii": {
    "year": 705,
+   "circa": true,
    "basis": "death",
    "source": "wikidata"
   },
@@ -15824,11 +15906,6 @@
   },
   "mr:0909-iacobus-desideratus-laval": {
    "year": 1864,
-   "basis": "death",
-   "source": "wikidata"
-  },
-  "mr:0909-maria-de-la-cabeza": {
-   "year": 1175,
    "basis": "death",
    "source": "wikidata"
   },
@@ -16023,6 +16100,7 @@
   },
   "mr:0913-amatus-vosegos": {
    "year": 625,
+   "circa": true,
    "basis": "death",
    "source": "wikidata"
   },
@@ -16582,6 +16660,7 @@
   },
   "mr:0921-castor-aptae-iuliae": {
    "year": 420,
+   "circa": true,
    "basis": "death",
    "source": "wikidata"
   },
@@ -16605,11 +16684,6 @@
   "mr:0921-ionas-propheta": {
    "year": -720,
    "circa": true,
-   "source": "wikidata"
-  },
-  "mr:0921-landelinus-ettenheimensis": {
-   "year": 640,
-   "basis": "death",
    "source": "wikidata"
   },
   "mr:0921-laurentius-imbert-et-socii": {
@@ -16716,6 +16790,7 @@
   },
   "mr:0922-salaberga-lauduni": {
    "year": 655,
+   "circa": true,
    "basis": "death",
    "source": "wikidata"
   },
@@ -17097,6 +17172,7 @@
   },
   "mr:0928-annemundus-lugduni": {
    "year": 658,
+   "circa": true,
    "basis": "death",
    "source": "wikidata"
   },
@@ -17295,6 +17371,7 @@
   },
   "mr:0930-gregorius-illuminator": {
    "year": 329,
+   "circa": true,
    "basis": "death",
    "source": "wikidata"
   },
@@ -17377,6 +17454,7 @@
   },
   "mr:1001-nicetius-trevirorum": {
    "year": 566,
+   "circa": true,
    "basis": "death",
    "source": "wikidata"
   },
@@ -17405,11 +17483,6 @@
    "basis": "death",
    "source": "wikidata"
   },
-  "mr:1001-wasnulphus-condatis": {
-   "year": 677,
-   "basis": "death",
-   "source": "wikidata"
-  },
   "mr:1002-angeli-custodes": {
    "to": 1914,
    "source": "edition"
@@ -17421,6 +17494,7 @@
   },
   "mr:1002-beregisus-andagii": {
    "year": 725,
+   "circa": true,
    "basis": "death",
    "source": "wikidata"
   },
@@ -17612,6 +17686,7 @@
   },
   "mr:1005-froilanus-legionis": {
    "year": 904,
+   "circa": true,
    "source": "wikidata"
   },
   "mr:1005-gulielmus-hartley-et-ioannes-hewett": {
@@ -17837,8 +17912,8 @@
    "source": "wikidata"
   },
   "mr:1009-abraham-patriarcha": {
-   "year": -1638,
-   "source": "wikidata"
+   "to": 1630,
+   "source": "edition"
   },
   "mr:1009-deusdedit-casini": {
    "year": 834,
@@ -17891,12 +17966,6 @@
    "to": 400,
    "circa": true,
    "source": "estimate"
-  },
-  "mr:1009-sabinus-bigorrensis": {
-   "from": 701,
-   "to": 800,
-   "basis": "death",
-   "source": "wikidata"
   },
   "mr:1010-cassius-et-florentius": {
    "year": 304,
@@ -18014,6 +18083,7 @@
   "mr:1011-gaudentius-gnesnae": {
    "from": 997,
    "to": 1020,
+   "circa": true,
    "basis": "death",
    "source": "wikidata"
   },
@@ -18199,12 +18269,13 @@
   },
   "mr:1014-donatianus-remensis": {
    "year": 389,
+   "circa": true,
    "source": "wikidata"
   },
   "mr:1014-fortunatus-tuderti": {
-   "year": 537,
+   "to": 1630,
    "basis": "death",
-   "source": "wikidata"
+   "source": "edition"
   },
   "mr:1014-gaudentius-arimini": {
    "year": 360,
@@ -18653,6 +18724,7 @@
   },
   "mr:1021-wendelinus-trevirorum": {
    "year": 617,
+   "circa": true,
    "basis": "death",
    "source": "wikidata"
   },
@@ -18669,6 +18741,7 @@
   },
   "mr:1022-donatus-scotus": {
    "year": 876,
+   "circa": true,
    "basis": "death",
    "source": "wikidata"
   },
@@ -18993,10 +19066,12 @@
   },
   "mr:1027-bartholomaeus-de-bregantia": {
    "year": 1270,
+   "circa": true,
    "source": "wikidata"
   },
   "mr:1027-evaristus-papa": {
    "year": 105,
+   "circa": true,
    "basis": "death",
    "source": "wikidata"
   },
@@ -19089,6 +19164,7 @@
   },
   "mr:1029-abraham-edessae": {
    "year": 360,
+   "circa": true,
    "basis": "death",
    "source": "wikidata"
   },
@@ -19280,6 +19356,7 @@
   },
   "mr:1101-licinius-andegavi": {
    "year": 610,
+   "circa": true,
    "basis": "death",
    "source": "wikidata"
   },
@@ -19648,11 +19725,6 @@
    "basis": "death",
    "source": "wikidata"
   },
-  "mr:1106-stephanus-aptae-iuliae": {
-   "year": 1046,
-   "basis": "death",
-   "source": "wikidata"
-  },
   "mr:1106-theobaldus-dorati": {
    "year": 1070,
    "basis": "death",
@@ -19842,6 +19914,7 @@
   },
   "mr:1109-vito-viroduni": {
    "year": 529,
+   "circa": true,
    "basis": "death",
    "source": "wikidata"
   },
@@ -19866,9 +19939,9 @@
    "source": "edition"
   },
   "mr:1110-iustus-cantuariae": {
-   "year": 627,
+   "to": 1630,
    "basis": "death",
-   "source": "wikidata"
+   "source": "edition"
   },
   "mr:1110-leo-i": {
    "year": 461,
@@ -19925,6 +19998,7 @@
   },
   "mr:1111-mennas-mareotidem": {
    "year": 309,
+   "circa": true,
    "basis": "death",
    "source": "wikidata"
   },
@@ -20130,6 +20204,7 @@
   "mr:1114-rufus-avenionis": {
    "from": 301,
    "to": 400,
+   "circa": true,
    "basis": "death",
    "source": "wikidata"
   },
@@ -20175,6 +20250,7 @@
   },
   "mr:1115-fintanus-rhenaugiae": {
    "year": 878,
+   "circa": true,
    "basis": "death",
    "source": "wikidata"
   },
@@ -20277,6 +20353,7 @@
   },
   "mr:1116-gertrudis-magna": {
    "year": 1302,
+   "circa": true,
    "source": "wikidata"
   },
   "mr:1116-margarita-scotiae": {
@@ -20321,6 +20398,7 @@
   },
   "mr:1117-gertrudis-magna": {
    "year": 1302,
+   "circa": true,
    "basis": "death",
    "source": "wikidata"
   },
@@ -20457,6 +20535,7 @@
   },
   "mr:1119-mechtildis-helpithensis": {
    "year": 1298,
+   "circa": true,
    "basis": "death",
    "source": "wikidata"
   },
@@ -20537,6 +20616,7 @@
   },
   "mr:1121-agapius-caesareae": {
    "year": 306,
+   "circa": true,
    "basis": "death",
    "source": "wikidata"
   },
@@ -20696,6 +20776,7 @@
   },
   "mr:1123-trudo-sarchinii": {
    "year": 698,
+   "circa": true,
    "basis": "death",
    "source": "wikidata"
   },
@@ -21241,6 +21322,7 @@
   },
   "mr:1203-birinus-dorcestriensis": {
    "year": 650,
+   "circa": true,
    "basis": "deposition",
    "source": "wikidata"
   },
@@ -21407,6 +21489,7 @@
   },
   "mr:1206-asella-romae": {
    "year": 405,
+   "circa": true,
    "source": "wikidata"
   },
   "mr:1206-iosephus-nguyen-duy-khang": {
@@ -21676,6 +21759,7 @@
   },
   "mr:1211-sabinus-placentiae": {
    "year": 420,
+   "circa": true,
    "basis": "death",
    "source": "wikidata"
   },
@@ -21701,15 +21785,18 @@
   },
   "mr:1212-epimachus-et-alexander": {
    "year": 251,
+   "circa": true,
    "source": "wikidata"
   },
   "mr:1212-finnianus-clonardiae": {
    "year": 548,
+   "circa": true,
    "basis": "death",
    "source": "wikidata"
   },
   "mr:1212-iacobus-capocci": {
    "year": 1308,
+   "circa": true,
    "source": "wikidata"
   },
   "mr:1212-israel-dorati": {
@@ -21911,6 +21998,7 @@
   },
   "mr:1216-everardus-cisonii": {
    "year": 866,
+   "circa": true,
    "basis": "death",
    "source": "wikidata"
   },
@@ -21966,6 +22054,7 @@
   },
   "mr:1217-iudicael-britanniae-minoris": {
    "year": 658,
+   "circa": true,
    "basis": "death",
    "source": "wikidata"
   },
@@ -21993,6 +22082,7 @@
   },
   "mr:1217-wiwina-bigardorum": {
    "year": 1168,
+   "circa": true,
    "basis": "death",
    "source": "wikidata"
   },
@@ -22381,6 +22471,7 @@
   },
   "mr:1228-matthias-de-nazareis": {
    "year": 1319,
+   "circa": true,
    "basis": "death",
    "source": "wikidata"
   },
@@ -22452,6 +22543,7 @@
   },
   "mr:1230-anysius-thessalonicensis": {
    "year": 407,
+   "circa": true,
    "source": "wikidata"
   },
   "mr:1230-egwinus-eveshamii": {
@@ -22502,6 +22594,7 @@
   },
   "mr:1230-perpetuus-turonum": {
    "year": 490,
+   "circa": true,
    "basis": "death",
    "source": "wikidata"
   },
