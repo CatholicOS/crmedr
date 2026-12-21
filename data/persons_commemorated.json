@@ -244,6 +244,9 @@
     "Q45579": [
       "mr:1216-marianna-fontanella"
     ],
+    "Q45581": [
+      "mr:0929-michael-gabriel-et-raphael-archangeli"
+    ],
     "Q47144": [
       "mr:0923-linus-papa"
     ],
@@ -289,6 +292,9 @@
     ],
     "Q56228": [
       "mr:1011-bruno-coloniae-agrippinae"
+    ],
+    "Q56951": [
+      "mr:0929-michael-gabriel-et-raphael-archangeli"
     ],
     "Q57520": [
       "mr:1015-hedwigis-trebnicensis",
@@ -453,6 +459,9 @@
     ],
     "Q81647": [
       "mr:0102-telesphorus-papa"
+    ],
+    "Q81989": [
+      "mr:0929-michael-gabriel-et-raphael-archangeli"
     ],
     "Q83198": [
       "mr:0711-pius-i"
@@ -3156,6 +3165,9 @@
     "Q518588": [
       "mr:0601-simeon-trevirorum"
     ],
+    "Q519437": [
+      "mr:0906-bega-cumbriae"
+    ],
     "Q520413": [
       "mr:0323-gualterius-pontisarae"
     ],
@@ -5421,6 +5433,9 @@
     ],
     "Q1392884": [
       "mr:0501-torquatus-et-socii"
+    ],
+    "Q1392918": [
+      "mr:0608-maximinus-aquarum-sextiarum"
     ],
     "Q1393825": [
       "mr:0122-valerius-caesaraugustanus"
@@ -8034,6 +8049,9 @@
     ],
     "Q3368694": [
       "mr:0415-paternus-abrincensis"
+    ],
+    "Q3371130": [
+      "mr:0603-petrus-dong"
     ],
     "Q3372512": [
       "mr:0208-paulus-viroduni"
@@ -14579,6 +14597,9 @@
     "Q30332124": [
       "mr:0813-secundinus-maria-ortega-garcia-et-socii"
     ],
+    "Q30691241": [
+      "mr:0325-quirinus-romae"
+    ],
     "Q30727128": [
       "mr:0625-tigridis-maurianae"
     ],
@@ -15274,6 +15295,9 @@
     "Q85859993": [
       "mr:0109-eustratius-thaumaturgus"
     ],
+    "Q85863429": [
+      "mr:0730-iulitta-caesareae"
+    ],
     "Q85969351": [
       "mr:1213-aristo-portus-romani"
     ],
@@ -15511,6 +15535,9 @@
     ],
     "Q96344680": [
       "mr:1102-ambrosius-agaunensis"
+    ],
+    "Q96588125": [
+      "mr:0609-maximianus-syracusis"
     ],
     "Q96739804": [
       "mr:1112-benedictus-et-socii"
@@ -15948,6 +15975,9 @@
     "Q113575754": [
       "mr:0928-franciscus-xaverius-ponsa-casallarch"
     ],
+    "Q113623202": [
+      "mr:0725-valentina-et-socii"
+    ],
     "Q113680791": [
       "mr:0902-ioannes-maria-du-lau-et-socii"
     ],
@@ -16169,6 +16199,9 @@
     ],
     "Q123746109": [
       "mr:0602-pothinus-et-socii"
+    ],
+    "Q124000953": [
+      "mr:0607-petrus-et-socii"
     ],
     "Q124021728": [
       "mr:0304-christophorus-bales-et-socii"
@@ -20381,6 +20414,24 @@
     ],
     "Q142199794": [
       "mr:0602-pothinus-et-socii"
+    ],
+    "Q142854646": [
+      "mr:0416-petrus-delepine-et-socii"
+    ],
+    "Q142854647": [
+      "mr:0419-mappalicus-africae"
+    ],
+    "Q142854648": [
+      "mr:0503-eventius-et-socii"
+    ],
+    "Q142854649": [
+      "mr:0518-potamon-et-socii"
+    ],
+    "Q142854650": [
+      "mr:0523-lucius-et-socii"
+    ],
+    "Q142854652": [
+      "mr:0624-ioannes-et-festus"
     ]
   }
 }

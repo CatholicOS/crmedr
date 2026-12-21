@@ -9026,6 +9026,13 @@
         "status": "auto"
       }
     },
+    "mr:0325-quirinus-romae": {
+      "Quirinus": {
+        "wikidata": "Q30691241",
+        "status": "reviewed",
+        "decided": "research"
+      }
+    },
     "mr:0325-thomas-costacciarii": {
       "Thomas": {
         "wikidata": "Q116688175",
@@ -11458,6 +11465,11 @@
       "Renata Séchet": {
         "wikidata": "Q141938177",
         "status": "reviewed"
+      },
+      "Maria Rochard": {
+        "wikidata": "Q142854646",
+        "status": "reviewed",
+        "decided": "research"
       }
     },
     "mr:0416-turibius-asturicae": {
@@ -11876,6 +11888,11 @@
         "wikidata": "Q1830",
         "status": "reviewed",
         "decided": "jev"
+      },
+      "Ariston": {
+        "wikidata": "Q142854647",
+        "status": "reviewed",
+        "decided": "research"
       }
     },
     "mr:0419-martha-persidis": {
@@ -13455,6 +13472,11 @@
       "Eventius": {
         "wikidata": "Q141938582",
         "status": "reviewed"
+      },
+      "Theodulus": {
+        "wikidata": "Q142854648",
+        "status": "reviewed",
+        "decided": "research"
       }
     },
     "mr:0503-iuvenalis-narniae": {
@@ -15116,6 +15138,11 @@
       "Serapion": {
         "wikidata": "Q141938606",
         "status": "reviewed"
+      },
+      "Potamon": {
+        "wikidata": "Q142854649",
+        "status": "reviewed",
+        "decided": "research"
       }
     },
     "mr:0518-stanislaus-kubski": {
@@ -15761,6 +15788,11 @@
         "wikidata": "Q46750",
         "status": "reviewed",
         "decided": "jev"
+      },
+      "Victor": {
+        "wikidata": "Q142854650",
+        "status": "reviewed",
+        "decided": "research"
       }
     },
     "mr:0523-martyres-cappadociae": {
@@ -17463,6 +17495,12 @@
         "wikidata": "Q466976",
         "status": "reviewed",
         "decided": "jev"
+      },
+      "Petrus Dong": {
+        "wikidata": "Q3371130",
+        "status": "reviewed",
+        "decided": "research",
+        "note": "Paul Vũ Văn Dương (Đổng), the only martyr of 3 June 1862 among the 117 (beheaded, Nam Định): every other source names him Paul; the Martyrology's «Petrus» is not found elsewhere."
       }
     },
     "mr:0604-antonius-zawistowski-et-stanislaus-starowieyski": {
@@ -17883,6 +17921,11 @@
       "Wistremundus": {
         "wikidata": "Q141941375",
         "status": "reviewed"
+      },
+      "Wallabonsus": {
+        "wikidata": "Q124000953",
+        "status": "reviewed",
+        "decided": "research"
       }
     },
     "mr:0607-robertus-novi-monasterii": {
@@ -17956,6 +17999,14 @@
         "status": "reviewed"
       }
     },
+    "mr:0608-maximinus-aquarum-sextiarum": {
+      "Maximinus": {
+        "wikidata": "Q1392918",
+        "status": "reviewed",
+        "decided": "research",
+        "note": "typed legendary figure on Wikidata; the first bishop of Aix venerated on 8 June"
+      }
+    },
     "mr:0608-medardus-veromanduorum": {
       "Medardus": {
         "wikidata": "Q733308",
@@ -18009,6 +18060,11 @@
         "wikidata": "Q42827",
         "status": "reviewed",
         "decided": "jev"
+      },
+      "Maximianus": {
+        "wikidata": "Q96588125",
+        "status": "reviewed",
+        "decided": "research"
       }
     },
     "mr:0609-primus-et-felicianus": {
@@ -19451,6 +19507,11 @@
       "Ioannes": {
         "wikidata": "Q141941126",
         "status": "reviewed"
+      },
+      "Festus": {
+        "wikidata": "Q142854652",
+        "status": "reviewed",
+        "decided": "research"
       }
     },
     "mr:0624-iosephus-yuan-zaide": {
@@ -24682,6 +24743,11 @@
         "status": "reviewed",
         "decided": "research",
         "note": "Firmilianus, governor of Palestine 308-310, who condemned Valentina and Thea (Eusebius, Martyrs of Palestine 8; Wikipedia, Firmilian)."
+      },
+      "Valentina": {
+        "wikidata": "Q113623202",
+        "status": "reviewed",
+        "decided": "research"
       }
     },
     "mr:0726-andreas-phu-yen": {
@@ -25440,6 +25506,13 @@
       "Iosephus Yuan Gengyin": {
         "wikidata": "Q4533485",
         "status": "auto"
+      }
+    },
+    "mr:0730-iulitta-caesareae": {
+      "Iulitta": {
+        "wikidata": "Q85863429",
+        "status": "reviewed",
+        "decided": "research"
       }
     },
     "mr:0730-leopoldus-mandic": {
@@ -27571,6 +27644,14 @@
       "Maximilianus Maria Kolbe": {
         "wikidata": "Q153850",
         "status": "auto"
+      }
+    },
+    "mr:0814-octingenti-martyres-hydrunti": {
+      "Antonius Primaldus": {
+        "wikidata": "Q20604373",
+        "status": "reviewed",
+        "decided": "research",
+        "note": "Antonio Primaldo, the old tailor who exhorted the martyrs of Otranto, 1480 (part of Q1615843)."
       }
     },
     "mr:0814-sanctus-de-urbino": {
@@ -31418,6 +31499,14 @@
         "wikidata": "Q172471",
         "status": "reviewed",
         "decided": "jev"
+      }
+    },
+    "mr:0906-bega-cumbriae": {
+      "Bega": {
+        "wikidata": "Q519437",
+        "status": "reviewed",
+        "decided": "research",
+        "note": "typed legendary figure on Wikidata; the saint of St Bees, Cumbria"
       }
     },
     "mr:0906-bertrandus-de-garrigues": {
@@ -35367,6 +35456,26 @@
       "Vincentius Shiwozuka": {
         "wikidata": "Q24036028",
         "status": "reviewed"
+      }
+    },
+    "mr:0929-michael-gabriel-et-raphael-archangeli": {
+      "Michael Archangelus": {
+        "wikidata": "Q45581",
+        "status": "reviewed",
+        "decided": "research",
+        "note": "archangel, not a human"
+      },
+      "Gabriel Archangelus": {
+        "wikidata": "Q81989",
+        "status": "reviewed",
+        "decided": "research",
+        "note": "archangel, not a human"
+      },
+      "Raphael Archangelus": {
+        "wikidata": "Q56951",
+        "status": "reviewed",
+        "decided": "research",
+        "note": "archangel, not a human"
       }
     },
     "mr:0929-nicolaus-de-furca-palena": {
@@ -46387,14 +46496,6 @@
       "Zoticus": {
         "wikidata": "Q3464125",
         "status": "reviewed"
-      }
-    },
-    "mr:0814-octingenti-martyres-hydrunti": {
-      "Antonius Primaldus": {
-        "wikidata": "Q20604373",
-        "status": "reviewed",
-        "decided": "research",
-        "note": "Antonio Primaldo, the old tailor who exhorted the martyrs of Otranto, 1480 (part of Q1615843)."
       }
     }
   }

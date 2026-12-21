@@ -4072,6 +4072,32 @@
       "fr": "Marie des Anges"
     }
   },
+  "Q45581": {
+    "description": {
+      "en": "archangel in Jewish, Christian, and Islamic teachings",
+      "it": "arcangelo della religione ebraica e cristiana",
+      "fr": "archange dans le judaïsme, le christianisme et l'islam",
+      "de": "Erzengel in Judentum, Christentum und Islam",
+      "es": "personaje de las religiones abrahámicas",
+      "pt": "arcanjo nas doutrinas religiosas judaicas, cristãs e islâmicas"
+    },
+    "born": null,
+    "died": null,
+    "image": {
+      "file": "Mikharkhangel.jpg",
+      "author": "Anonymous Byzantine painter (395-1453 AD) Public domain image",
+      "license": "Public domain",
+      "license_url": null
+    },
+    "wikipedia": {
+      "en": "Michael (archangel)",
+      "it": "Michele (arcangelo)",
+      "fr": "Michel (archange)",
+      "de": "Erzengel Michael",
+      "es": "Arcángel Miguel",
+      "pt": "Miguel (arcanjo)"
+    }
+  },
   "Q46418": {
     "description": {
       "en": "Roman emperor (317-361)",
@@ -4958,6 +4984,32 @@
       "de": "Brun (Köln)",
       "es": "Bruno I de Colonia",
       "pt": "Bruno I, Arcebispo de Colônia"
+    }
+  },
+  "Q56951": {
+    "description": {
+      "en": "archangel featuring in Book of Tobit",
+      "it": "angelo della religione ebraica e cristiana",
+      "fr": "archange",
+      "de": "Erzengel Raphael aus dem Buch Tobit",
+      "es": "arcángel de las religiones judía, cristiana y musulmana",
+      "pt": "arcanjo portador da cura de Deus"
+    },
+    "born": null,
+    "died": null,
+    "image": {
+      "file": "St Gabriel La Martorana Palermo 2008-08-27.jpg",
+      "author": "Jastrow",
+      "license": "CC BY 2.5",
+      "license_url": "https://creativecommons.org/licenses/by/2.5"
+    },
+    "wikipedia": {
+      "en": "Raphael (archangel)",
+      "it": "Raffaele (arcangelo)",
+      "fr": "Raphaël (archange)",
+      "de": "Erzengel Raphael",
+      "es": "Arcángel Rafael",
+      "pt": "Rafael (arcanjo)"
     }
   },
   "Q57520": {
@@ -7072,6 +7124,32 @@
       "de": "Telesphorus",
       "es": "Telesforo (papa)",
       "pt": "Papa Telésforo"
+    }
+  },
+  "Q81989": {
+    "description": {
+      "en": "angel in Abrahamic religions",
+      "it": "arcangelo della religione ebraica e cristiana",
+      "fr": "ange mentionné dans la Bible et le Coran, principal messager de Dieu",
+      "de": "Erzengel der Verkündigung",
+      "es": "uno de los tres arcángeles principales dentro de las religiones judía, cristiana e islámica",
+      "pt": "anjo mensageiro de Deus"
+    },
+    "born": null,
+    "died": null,
+    "image": {
+      "file": "Georgia Kintsvisi fresco.jpg",
+      "author": "uploader Koperczak (talk) 06:28, 24 March 2009 (UTC)",
+      "license": "Public domain",
+      "license_url": null
+    },
+    "wikipedia": {
+      "en": "Gabriel",
+      "it": "Gabriele (arcangelo)",
+      "fr": "Gabriel (archange)",
+      "de": "Erzengel Gabriel",
+      "es": "Arcángel Gabriel",
+      "pt": "Gabriel (anjo)"
     }
   },
   "Q82339": {
@@ -39614,6 +39692,27 @@
       "de": "Simeon von Trier"
     }
   },
+  "Q519437": {
+    "description": {
+      "en": "medieval Irish saint",
+      "it": "principessa irlandese",
+      "fr": "princesse irlandaise",
+      "de": "irische Königstochter"
+    },
+    "born": null,
+    "died": null,
+    "image": {
+      "file": "St Bega stained glass.JPG",
+      "author": "Doug Sim",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    "wikipedia": {
+      "en": "Saint Bega",
+      "de": "Bega von Cumberland",
+      "es": "Bega de Cumberland (santa)"
+    }
+  },
   "Q520413": {
     "description": {
       "en": "French abbot and saint",
@@ -62385,6 +62484,33 @@
       "en": "Secundus of Abula",
       "de": "Secundus von Abula",
       "es": "Segundo (varón apostólico)"
+    }
+  },
+  "Q1392918": {
+    "description": {
+      "en": "legendary first bishop of Aix",
+      "fr": "saint catholique français",
+      "de": "legendärer erster Bischof von Aix",
+      "pt": "primeiro bispo de Aix"
+    },
+    "born": null,
+    "died": {
+      "year": 1,
+      "precision": "century",
+      "circa": false
+    },
+    "image": {
+      "file": "Aix-Notre-Dame de la Seds-bjs180816-03.jpg",
+      "author": "Bjs",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "wikipedia": {
+      "en": "Maximinus of Aix",
+      "it": "Massimino d'Aix",
+      "fr": "Maximin d'Aix",
+      "de": "Maximinus von Aix",
+      "pt": "Maximino de Aix"
     }
   },
   "Q1393825": {
@@ -85228,6 +85354,26 @@
       "it": "Paterno di Avranches",
       "fr": "Paterne d'Avranches",
       "es": "Paterno de Scissy"
+    }
+  },
+  "Q3371130": {
+    "description": {
+      "en": "one of the Vietnamese Martyrs (Andrew Dũng-Lạc and companions)",
+      "it": "uno dei martiri del Vietnam"
+    },
+    "born": {
+      "year": 1792,
+      "precision": "year",
+      "circa": false
+    },
+    "died": {
+      "year": 1862,
+      "precision": "year",
+      "circa": false
+    },
+    "image": null,
+    "wikipedia": {
+      "fr": "Paul Duong"
     }
   },
   "Q3372512": {
@@ -128383,6 +128529,38 @@
       "it": "Emanuele Torras Sais"
     }
   },
+  "Q30691241": {
+    "description": {
+      "en": "Catholic saint from the 3rd century AD",
+      "it": "martire cristiano dell'antica Roma",
+      "fr": "martyr et saint chrétien",
+      "de": "Heiliger",
+      "es": "mártir y santo del siglo III"
+    },
+    "born": {
+      "year": 250,
+      "precision": "century",
+      "circa": false
+    },
+    "died": {
+      "year": 270,
+      "precision": "year",
+      "circa": false
+    },
+    "image": {
+      "file": "Unterloiben Kirche7.jpg",
+      "author": "BSonne",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    "wikipedia": {
+      "en": "Quirinus of Tegernsee",
+      "it": "Quirino di Tegernsee",
+      "fr": "Quirin de Tegernsee",
+      "de": "Quirinus von Tegernsee",
+      "es": "Quirino de Roma"
+    }
+  },
   "Q30727128": {
     "description": {
       "fr": "sainte savoyarde"
@@ -132340,6 +132518,19 @@
       "es": "Eustracio Taumaturgo"
     }
   },
+  "Q85863429": {
+    "description": {
+      "en": "Christian saint martyred in 303"
+    },
+    "born": {
+      "year": 250,
+      "precision": "century",
+      "circa": false
+    },
+    "died": null,
+    "image": null,
+    "wikipedia": {}
+  },
   "Q85969351": {
     "description": {
       "en": "Christian martyr",
@@ -133222,6 +133413,19 @@
     "wikipedia": {
       "fr": "Ambroise (abbé d'Agaune)"
     }
+  },
+  "Q96588125": {
+    "description": {
+      "en": "bishop of the Roman Catholic church",
+      "it": "vescovo cattolico",
+      "fr": "évêque catholique",
+      "de": "Bischof der römisch-katholischen Kirche",
+      "es": "obispo católico"
+    },
+    "born": null,
+    "died": null,
+    "image": null,
+    "wikipedia": {}
   },
   "Q96739804": {
     "description": {},
@@ -135636,6 +135840,22 @@
     "image": null,
     "wikipedia": {}
   },
+  "Q113623202": {
+    "description": {
+      "en": "martyr",
+      "fr": "martyre"
+    },
+    "born": null,
+    "died": {
+      "year": 308,
+      "precision": "year",
+      "circa": false
+    },
+    "image": null,
+    "wikipedia": {
+      "fr": "Valentine (martyre)"
+    }
+  },
   "Q113680791": {
     "description": {
       "en": "beatified French Catholic priest",
@@ -136651,6 +136871,15 @@
     "died": null,
     "image": null,
     "wikipedia": {}
+  },
+  "Q124000953": {
+    "description": {},
+    "born": null,
+    "died": null,
+    "image": null,
+    "wikipedia": {
+      "es": "San Walabonso"
+    }
   },
   "Q124021728": {
     "description": {
@@ -153493,6 +153722,67 @@
       "precision": "year",
       "circa": true
     },
+    "image": null,
+    "wikipedia": {}
+  },
+  "Q142854646": {
+    "description": {
+      "en": "lay martyr of Angers, shot at Avrillé in 1794",
+      "it": "laica e martire francese, fucilata ad Avrillé nel 1794",
+      "fr": "laïque martyre d'Angers, fusillée à Avrillé en 1794"
+    },
+    "born": null,
+    "died": null,
+    "image": null,
+    "wikipedia": {}
+  },
+  "Q142854647": {
+    "description": {
+      "en": "martyr in Africa under Decius, companion of Mappalicus, starved in prison",
+      "it": "martire in Africa sotto Decio, compagno di Mappalico, morto di fame in carcere"
+    },
+    "born": null,
+    "died": null,
+    "image": null,
+    "wikipedia": {}
+  },
+  "Q142854648": {
+    "description": {
+      "en": "martyr on the Via Nomentana, Rome, with Eventius and Alexander",
+      "it": "martire sulla via Nomentana a Roma, con Evenzio e Alessandro"
+    },
+    "born": null,
+    "died": null,
+    "image": null,
+    "wikipedia": {}
+  },
+  "Q142854649": {
+    "description": {
+      "en": "priest and martyr at Alexandria in Egypt, with Ortasius and Serapion",
+      "it": "sacerdote e martire ad Alessandria d'Egitto, con Ortasio e Serapione"
+    },
+    "born": null,
+    "died": null,
+    "image": null,
+    "wikipedia": {}
+  },
+  "Q142854650": {
+    "description": {
+      "en": "priest and martyr of Carthage under Valerian, companion of Lucius and Montanus",
+      "it": "sacerdote e martire a Cartagine sotto Valeriano, compagno di Lucio e Montano"
+    },
+    "born": null,
+    "died": null,
+    "image": null,
+    "wikipedia": {}
+  },
+  "Q142854652": {
+    "description": {
+      "en": "martyr at the Seven Doves on the Via Salaria Vetus, with John",
+      "it": "martire ad Septem Palumbas sulla via Salaria vecchia, con Giovanni"
+    },
+    "born": null,
+    "died": null,
     "image": null,
     "wikipedia": {}
   }
