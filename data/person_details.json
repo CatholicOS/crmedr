@@ -18099,7 +18099,7 @@
     "born": {
       "year": 100,
       "precision": "century",
-      "circa": false
+      "circa": true
     },
     "died": {
       "year": 127,
@@ -42779,7 +42779,7 @@
     "born": {
       "year": 1600,
       "precision": "decade",
-      "circa": false
+      "circa": true
     },
     "died": {
       "year": 1636,
@@ -54587,7 +54587,7 @@
     "born": {
       "year": 400,
       "precision": "century",
-      "circa": false
+      "circa": true
     },
     "died": {
       "year": 450,
@@ -81025,7 +81025,7 @@
     "born": {
       "year": 350,
       "precision": "century",
-      "circa": false
+      "circa": true
     },
     "died": {
       "year": 457,
@@ -86174,11 +86174,7 @@
       "precision": "century",
       "circa": false
     },
-    "died": {
-      "year": 301,
-      "precision": "century",
-      "circa": true
-    },
+    "died": null,
     "image": {
       "file": "Sv. Rufus z Capui (cropped).jpg",
       "author": "Magister Dei Gratia",
@@ -111113,11 +111109,7 @@
       "it": "vescovo cattolico italiano",
       "de": "katholischer Priester und katholischer Bischof (559–630)"
     },
-    "born": {
-      "year": 650,
-      "precision": "century",
-      "circa": false
-    },
+    "born": null,
     "died": {
       "year": 630,
       "precision": "year",
@@ -119385,7 +119377,7 @@
     "born": {
       "year": 294,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "died": {
       "year": 310,
@@ -119985,7 +119977,7 @@
     "born": {
       "year": 301,
       "precision": "century",
-      "circa": false
+      "circa": true
     },
     "died": {
       "year": 370,
@@ -120752,7 +120744,7 @@
     "born": {
       "year": 1180,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "died": {
       "year": 1237,

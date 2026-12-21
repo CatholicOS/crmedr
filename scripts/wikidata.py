@@ -10,6 +10,7 @@ See docs/superpowers/specs/2026-10-01-gazetteer-design.md.
 import hashlib
 import http.client
 import json
+import math
 import os
 import re
 import tempfile
@@ -380,13 +381,28 @@ def life_date(claims, prop):
     return dict(best[0], circa=True) if gap > 0 else best[0]
 
 
-SPAN = {"year": 0, "decade": 10, "century": 100}
 FAR = 25
 
 
+def life_range(died):
+    """(first, last, circa) of a person_details life date; there is no year 0."""
+    year, precision = died["year"], died.get("precision", "year")
+    if precision == "decade":  # any year of the decade stands for it: 205 is the 200s
+        start = abs(year) // 10 * 10
+        first, last = (start, start + 9) if year > 0 else (-start - 9, -start)
+    elif precision == "century":
+        n = math.ceil(abs(year) / 100)
+        first, last = (100 * (n - 1) + 1, 100 * n) if year > 0 else (-100 * n, -100 * (n - 1) - 1)
+    else:
+        first = last = year
+    return first, last, bool(died.get("circa"))
+
+
 def _gap(a, b):
-    """How many years two dates disagree by, each read within its precision."""
-    return max(0, abs(a["year"] - b["year"]) - max(SPAN[a["precision"]], SPAN[b["precision"]]))
+    """How many years apart two dates are, each read as the interval of its precision (a century
+    stored as 400 is 301-400); 0 when the intervals meet."""
+    (a1, a2, _), (b1, b2, _) = life_range(a), life_range(b)
+    return max(0, max(a1, b1) - min(a2, b2))
 
 
 class Wikidata:

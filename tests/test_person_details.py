@@ -73,6 +73,13 @@ class LifeDateTest(unittest.TestCase):
         claims = {"P569": [claim("+1214-04-25T00:00:00Z", 11), claim("+1215-00-00T00:00:00Z")]}
         self.assertEqual(wd.life_date(claims, "P569"), {"year": 1214, "precision": "year", "circa": True})
 
+    def test_a_century_is_read_as_its_interval(self):
+        # 400 at century precision is 301-400: 450 is 50 years past it, too far to be the same date.
+        claims = {"P570": [claim("+0450-00-00T00:00:00Z"), claim("+0400-00-00T00:00:00Z", 7)]}
+        self.assertIsNone(wd.life_date(claims, "P570"))
+        near = {"P570": [claim("+0420-00-00T00:00:00Z"), claim("+0400-00-00T00:00:00Z", 7)]}
+        self.assertEqual(wd.life_date(near, "P570"), {"year": 420, "precision": "year", "circa": True})
+
     def test_values_that_agree_within_their_precision_keep_the_first(self):
         claims = {"P570": [claim("+0304-00-00T00:00:00Z"), claim("+0304-01-01T00:00:00Z", 11),
                            claim("+0400-00-00T00:00:00Z", 7)]}

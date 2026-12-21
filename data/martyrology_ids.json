@@ -122888,11 +122888,9 @@
         }
       ],
       "date": {
-        "from": 301,
-        "to": 400,
-        "circa": true,
+        "to": 1630,
         "basis": "death",
-        "source": "wikidata"
+        "source": "edition"
       },
       "same_eulogy": [
         "mr:1112-rufus-avenionis"
