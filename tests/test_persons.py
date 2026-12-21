@@ -60,7 +60,7 @@ class SubjectNamesTest(unittest.TestCase):
                          ["Paulus Apostolus"])
 
     def test_groups_name_no_one(self):
-        self.assertEqual(pt.subject_names("mr:1228-innocentes", "Sancti Innocentes"), [])
+        self.assertEqual(pt.subject_names("mr:1228-sancti-innocentes", "Sancti Innocentes"), [])
         self.assertEqual(pt.subject_names("mr:0309-quadraginta-milites-sebastes",
                                           "Sancti Quadraginta Milites Sebastes"), [])
 

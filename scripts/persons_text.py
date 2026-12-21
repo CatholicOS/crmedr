@@ -57,7 +57,7 @@ GROUP_IDS = {
     "mr:1021-virgines-coloniae-agrippinae", "mr:1115-viginti-martyres-hipponis-regii",
     "mr:1119-quadraginta-martyres-heracleae", "mr:1206-martyres-africae",
     "mr:1217-quinquaginta-milites-eleutheropolis", "mr:1222-triginta-martyres-romae",
-    "mr:1222-quadraginta-tres-monachi-raithi", "mr:1228-innocentes",
+    "mr:1222-quadraginta-tres-monachi-raithi", "mr:1228-sancti-innocentes",
 }
 
 # An ID whose slug opens with a number or a group word names a group

@@ -261,7 +261,7 @@
 | 27 | 3 | `mr:1227-theodorus-graptus` |  | TR | dies_natalis |  | 2004 Italian: Translation error: "Hisarlik" where the Latin has "Apaméæ in Bithýnia" (Apamea, today Mudanya). |
 | 27 | 4 | `mr:1227-alaphridus-parte` | * | ES | dies_natalis |  | 2004 English: Translation error: "Liendo" where the Latin "Bléndii" denotes Santander. |
 | 27 | 5 | `mr:1227-iosephus-maria-corbin-ferrer` | * | ES | dies_natalis |  | 2004 Italian: Translation error: the title "martire" is omitted after "Giuseppe Maria Corbin Ferrer"; the Latin has "mártyris". 2004 English: Translation error: "Liendo" where the Latin "Bléndium" denotes Santander. |
-| 28 | (1) | `mr:1228-innocentes` |  | PS | dies_natalis |  |  |
+| 28 | (1) | `mr:1228-sancti-innocentes` |  | PS | dies_natalis |  |  |
 | 28 | 2 | `mr:1228-theonas-alexandriae` |  | EG | dies_natalis |  |  |
 | 28 | 3 | `mr:1228-antonius-lirini` |  | FR | commemoratio |  |  |
 | 28 | 4 | `mr:1228-matthias-de-nazareis` | * | IT | dies_natalis |  |  |

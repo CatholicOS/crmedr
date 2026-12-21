@@ -47973,20 +47973,20 @@
         "source": "curated"
       }
     ],
-    "mr:1228-innocentes": [
-      {
-        "role": "death",
-        "la": "Béthlehem Iudæ",
-        "it": "Betlemme di Giuda",
-        "source": "curated"
-      }
-    ],
     "mr:1228-matthias-de-nazareis": [
       {
         "role": "death",
         "la": "Matilícæ in Picéno Itáliæ",
         "it": "A Matelica nelle Marche",
         "source": "lead"
+      }
+    ],
+    "mr:1228-sancti-innocentes": [
+      {
+        "role": "death",
+        "la": "Béthlehem Iudæ",
+        "it": "Betlemme di Giuda",
+        "source": "curated"
       }
     ],
     "mr:1228-theonas-alexandriae": [

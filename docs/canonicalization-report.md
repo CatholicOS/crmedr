@@ -7,7 +7,7 @@ corrected against the Vatican print where noted). **All IDs are drafts for commi
 
 `mr:MMDD-slug` — MMDD anchors the entry's placement in the editio altera 2004;
 the slug is the Latin nominative lemma of the first-named subject, ASCII-folded,
-lowercase, honorific-free (no sanctus/beatus). The day is part of the identity: `MMDD`
+lowercase, honorific-free (no sanctus/beatus; one exception, where *sancti* is part of the name: mr:1228-sancti-innocentes, see Special identity decisions). The day is part of the identity: `MMDD`
 is the day an edition prints the eulogy. Each edition's position within the day (entry
 number, asterisk, unnumbered) is a per-edition attribute, not part of the identity; a
 eulogy printed on another day has its own ID there, linked by `same_eulogy` (#49).
@@ -140,6 +140,8 @@ priests and clerics put to the sword before him: mr:0417-simeon-seleuciae →
 mr:0417-simeon-bar-sabas-et-socii (Sancti Simeon bar Sabas et socii). Its person is Simeon bar Sabas
 (Q2166439). The next eulogy, mr:0417-plurimi-martyres-persidis, keeps its ID: it commemorates the many
 martyrs *post óbitum sancti Symeónis*, so Symeon there is a person mentioned, not its subject.
+
+**The Holy Innocents** (curator, 2026-12-21, from the bare-names review): mr:1228-innocentes → mr:1228-sancti-innocentes. They are not canonized saints, and *sancti* here is not the honorific of a saint or blessed: it means "holy" and is part of their name, the Holy Innocents (*Festum sanctórum Innocéntium mártyrum*), so the slug keeps it, and they need no place. The old ID is not kept as deprecated: deprecated IDs are those of eulogies of earlier editions that the 2004 edition no longer holds.
 
 **Deprecated twins** (curator, 2026-11-01, from the bare-names drafts of #74): a deprecated ID that is a bare
 name takes the discriminator of its current `same_eulogy` twin, 207 of them (mr:0714-henricus →
