@@ -259,6 +259,7 @@
       ],
       "date": {
         "year": 667,
+        "circa": true,
         "basis": "death",
         "source": "wikidata"
       }
@@ -609,6 +610,7 @@
       "date": {
         "from": 379,
         "to": 389,
+        "circa": true,
         "source": "wikidata"
       },
       "unnumbered": true,
@@ -840,6 +842,7 @@
       ],
       "date": {
         "year": 826,
+        "circa": true,
         "basis": "death",
         "source": "wikidata"
       }
@@ -1088,6 +1091,7 @@
       ],
       "date": {
         "year": 320,
+        "circa": true,
         "basis": "death",
         "source": "wikidata"
       }
@@ -1338,6 +1342,7 @@
       ],
       "date": {
         "year": 491,
+        "circa": true,
         "basis": "death",
         "source": "wikidata"
       },
@@ -1485,6 +1490,7 @@
       ],
       "date": {
         "year": 733,
+        "circa": true,
         "basis": "death",
         "source": "wikidata"
       },
@@ -1707,9 +1713,9 @@
         }
       ],
       "date": {
-        "year": 460,
+        "to": 1630,
         "basis": "death",
-        "source": "wikidata"
+        "source": "edition"
       }
     },
     {
@@ -2196,6 +2202,7 @@
       ],
       "date": {
         "year": 582,
+        "circa": true,
         "basis": "death",
         "source": "wikidata"
       },
@@ -3223,9 +3230,10 @@
         }
       ],
       "date": {
-        "to": 1630,
+        "from": 501,
+        "to": 600,
         "basis": "death",
-        "source": "edition"
+        "source": "wikidata"
       }
     },
     {
@@ -4584,6 +4592,7 @@
       ],
       "date": {
         "year": 690,
+        "circa": true,
         "basis": "death",
         "source": "wikidata"
       }
@@ -4618,6 +4627,7 @@
       ],
       "date": {
         "year": 1167,
+        "circa": true,
         "basis": "death",
         "source": "wikidata"
       }
@@ -5354,6 +5364,7 @@
       ],
       "date": {
         "year": 515,
+        "circa": true,
         "basis": "death",
         "source": "wikidata"
       },
@@ -6202,6 +6213,7 @@
       ],
       "date": {
         "year": 650,
+        "circa": true,
         "basis": "death",
         "source": "wikidata"
       }
@@ -7195,6 +7207,7 @@
       ],
       "date": {
         "year": 393,
+        "circa": true,
         "source": "wikidata"
       },
       "same_eulogy": [
@@ -7306,11 +7319,6 @@
           "country": "FR"
         }
       ],
-      "date": {
-        "year": 539,
-        "basis": "death",
-        "source": "wikidata"
-      },
       "edition_notes": {
         "martyrologium_romanum_2004_en_unofficial": "Translation error: \"the monastery of Corbie\" where the Latin has \"monastérii Corbionénsis\" (Corbion). Translation error: \"the district of Dunois\" where the Latin has \"pago Dorcasíno\" (the district of Dreux)."
       }
@@ -7493,6 +7501,7 @@
       ],
       "date": {
         "year": 287,
+        "circa": true,
         "basis": "death",
         "source": "wikidata"
       },
@@ -7547,6 +7556,7 @@
       ],
       "date": {
         "year": 310,
+        "circa": true,
         "basis": "death",
         "source": "wikidata"
       }
@@ -7838,6 +7848,7 @@
       ],
       "date": {
         "year": 304,
+        "circa": true,
         "basis": "deposition",
         "source": "wikidata"
       },
@@ -8448,6 +8459,7 @@
       ],
       "date": {
         "year": 1591,
+        "circa": true,
         "basis": "death",
         "source": "wikidata"
       }
@@ -9247,6 +9259,7 @@
       ],
       "date": {
         "year": 389,
+        "circa": true,
         "basis": "death",
         "source": "wikidata"
       }
@@ -9866,6 +9879,7 @@
       ],
       "date": {
         "year": 140,
+        "circa": true,
         "source": "wikidata"
       }
     },
@@ -13092,6 +13106,7 @@
       ],
       "date": {
         "year": 699,
+        "circa": true,
         "basis": "death",
         "source": "wikidata"
       }
@@ -13400,6 +13415,7 @@
       ],
       "date": {
         "year": 533,
+        "circa": true,
         "basis": "death",
         "source": "wikidata"
       }
@@ -15777,6 +15793,7 @@
       ],
       "date": {
         "year": 547,
+        "circa": true,
         "basis": "deposition",
         "source": "wikidata"
       },
@@ -17638,6 +17655,7 @@
       ],
       "date": {
         "year": 756,
+        "circa": true,
         "basis": "death",
         "source": "wikidata"
       }
@@ -17887,6 +17905,7 @@
       ],
       "date": {
         "year": 422,
+        "circa": true,
         "basis": "death",
         "source": "wikidata"
       },
@@ -18000,6 +18019,7 @@
       "date": {
         "from": 1262,
         "to": 1310,
+        "circa": true,
         "basis": "death",
         "source": "wikidata"
       },
@@ -18295,6 +18315,7 @@
       ],
       "date": {
         "year": 1285,
+        "circa": true,
         "basis": "death",
         "source": "wikidata"
       }
@@ -20380,6 +20401,7 @@
       ],
       "date": {
         "year": 779,
+        "circa": true,
         "basis": "death",
         "source": "wikidata"
       }
@@ -21330,6 +21352,7 @@
       ],
       "date": {
         "year": 464,
+        "circa": true,
         "basis": "deposition",
         "source": "wikidata"
       }
@@ -24175,6 +24198,7 @@
       ],
       "date": {
         "year": 647,
+        "circa": true,
         "basis": "death",
         "source": "wikidata"
       }
@@ -24209,6 +24233,7 @@
       ],
       "date": {
         "year": 845,
+        "circa": true,
         "basis": "death",
         "source": "wikidata"
       },
@@ -26125,6 +26150,7 @@
       ],
       "date": {
         "year": 1107,
+        "circa": true,
         "basis": "death",
         "source": "wikidata"
       }
@@ -26539,10 +26565,9 @@
         }
       ],
       "date": {
-        "year": 305,
-        "circa": true,
+        "to": 1630,
         "basis": "death",
-        "source": "wikidata"
+        "source": "edition"
       }
     },
     {
@@ -26905,12 +26930,7 @@
             "PS"
           ]
         }
-      ],
-      "date": {
-        "year": 1154,
-        "basis": "death",
-        "source": "wikidata"
-      }
+      ]
     },
     {
       "id": "mr:0317-ioannes-sarkander",
@@ -29642,11 +29662,9 @@
         }
       ],
       "date": {
-        "from": 1501,
-        "to": 1600,
-        "circa": true,
+        "year": 1593,
         "basis": "death",
-        "source": "estimate"
+        "source": "wikidata"
       }
     },
     {
@@ -30371,6 +30389,7 @@
       ],
       "date": {
         "year": 593,
+        "circa": true,
         "basis": "deposition",
         "source": "wikidata"
       }
@@ -30707,6 +30726,7 @@
       ],
       "date": {
         "year": 1198,
+        "circa": true,
         "basis": "death",
         "source": "wikidata"
       }
@@ -31544,6 +31564,7 @@
       ],
       "date": {
         "year": 304,
+        "circa": true,
         "basis": "death",
         "source": "wikidata"
       },
@@ -31636,6 +31657,7 @@
       ],
       "date": {
         "year": 619,
+        "circa": true,
         "basis": "death",
         "source": "wikidata"
       }
@@ -32366,6 +32388,7 @@
       ],
       "date": {
         "year": 304,
+        "circa": true,
         "basis": "death",
         "source": "wikidata"
       }
@@ -32989,6 +33012,7 @@
       ],
       "date": {
         "year": 304,
+        "circa": true,
         "basis": "death",
         "source": "wikidata"
       },
@@ -33819,6 +33843,7 @@
       ],
       "date": {
         "year": 820,
+        "circa": true,
         "basis": "death",
         "source": "wikidata"
       }
@@ -36203,6 +36228,7 @@
       "date": {
         "from": 201,
         "to": 300,
+        "circa": true,
         "basis": "death",
         "source": "wikidata"
       }
@@ -37047,6 +37073,7 @@
       ],
       "date": {
         "year": 1305,
+        "circa": true,
         "basis": "death",
         "source": "wikidata"
       }
@@ -37199,6 +37226,7 @@
       ],
       "date": {
         "year": 341,
+        "circa": true,
         "basis": "death",
         "source": "wikidata"
       },
@@ -37635,6 +37663,7 @@
       "date": {
         "from": 341,
         "to": 344,
+        "circa": true,
         "basis": "death",
         "source": "wikidata"
       }
@@ -38341,6 +38370,7 @@
       ],
       "date": {
         "year": 168,
+        "circa": true,
         "basis": "death",
         "source": "wikidata"
       },
@@ -39583,6 +39613,7 @@
       ],
       "date": {
         "year": 387,
+        "circa": true,
         "basis": "death",
         "source": "wikidata"
       }
@@ -41685,6 +41716,7 @@
       ],
       "date": {
         "year": 400,
+        "circa": true,
         "basis": "death",
         "source": "wikidata"
       },
@@ -41756,6 +41788,7 @@
       ],
       "date": {
         "year": 1171,
+        "circa": true,
         "basis": "death",
         "source": "wikidata"
       }
@@ -42893,6 +42926,7 @@
       ],
       "date": {
         "year": 1256,
+        "circa": true,
         "basis": "death",
         "source": "wikidata"
       }
@@ -43871,6 +43905,7 @@
       ],
       "date": {
         "year": 259,
+        "circa": true,
         "source": "wikidata"
       },
       "item": {
@@ -44343,7 +44378,12 @@
           "label": "Marchiennes",
           "country": "FR"
         }
-      ]
+      ],
+      "date": {
+        "year": 701,
+        "basis": "death",
+        "source": "wikidata"
+      }
     },
     {
       "id": "mr:0505-sacerdos-lemovicum",
@@ -46355,6 +46395,7 @@
       ],
       "date": {
         "year": 878,
+        "circa": true,
         "basis": "death",
         "source": "wikidata"
       }
@@ -46619,6 +46660,7 @@
       ],
       "date": {
         "year": 288,
+        "circa": true,
         "basis": "death",
         "source": "wikidata"
       },
@@ -47063,6 +47105,7 @@
       ],
       "date": {
         "year": 105,
+        "circa": true,
         "basis": "death",
         "source": "wikidata"
       }
@@ -47088,6 +47131,7 @@
       ],
       "date": {
         "year": 645,
+        "circa": true,
         "basis": "death",
         "source": "wikidata"
       }
@@ -47570,6 +47614,7 @@
       ],
       "date": {
         "year": 303,
+        "circa": true,
         "basis": "death",
         "source": "wikidata"
       },
@@ -47632,6 +47677,7 @@
       ],
       "date": {
         "year": 491,
+        "circa": true,
         "basis": "death",
         "source": "wikidata"
       }
@@ -48760,8 +48806,8 @@
         }
       ],
       "date": {
-        "year": 304,
-        "source": "wikidata"
+        "to": 1630,
+        "source": "edition"
       }
     },
     {
@@ -49985,6 +50031,7 @@
       ],
       "date": {
         "year": 778,
+        "circa": true,
         "basis": "death",
         "source": "wikidata"
       }
@@ -50853,6 +50900,7 @@
       ],
       "date": {
         "year": 259,
+        "circa": true,
         "basis": "death",
         "source": "wikidata"
       },
@@ -52051,6 +52099,7 @@
       ],
       "date": {
         "year": 189,
+        "circa": true,
         "basis": "death",
         "source": "wikidata"
       }
@@ -52100,9 +52149,10 @@
         }
       ],
       "date": {
-        "to": 1630,
+        "from": 1,
+        "to": 100,
         "basis": "death",
-        "source": "edition"
+        "source": "wikidata"
       }
     },
     {
@@ -52186,6 +52236,7 @@
       ],
       "date": {
         "year": 607,
+        "circa": true,
         "basis": "death",
         "source": "wikidata"
       },
@@ -53705,6 +53756,7 @@
       ],
       "date": {
         "year": 681,
+        "circa": true,
         "basis": "death",
         "source": "wikidata"
       }
@@ -56277,6 +56329,7 @@
       ],
       "date": {
         "year": 384,
+        "circa": true,
         "basis": "death",
         "source": "wikidata"
       }
@@ -56695,9 +56748,9 @@
         }
       ],
       "date": {
-        "to": 1630,
+        "year": 823,
         "basis": "death",
-        "source": "edition"
+        "source": "wikidata"
       }
     },
     {
@@ -58928,6 +58981,7 @@
       ],
       "date": {
         "year": 1069,
+        "circa": true,
         "basis": "death",
         "source": "wikidata"
       }
@@ -61020,8 +61074,8 @@
         }
       ],
       "date": {
-        "from": 1,
-        "to": 100,
+        "year": 73,
+        "circa": true,
         "basis": "death",
         "source": "wikidata"
       }
@@ -63485,6 +63539,7 @@
       ],
       "date": {
         "year": 535,
+        "circa": true,
         "basis": "death",
         "source": "wikidata"
       }
@@ -63881,7 +63936,13 @@
           "label": "Carthage",
           "country": "TN"
         }
-      ]
+      ],
+      "date": {
+        "from": 201,
+        "to": 300,
+        "basis": "death",
+        "source": "wikidata"
+      }
     },
     {
       "id": "mr:0627-zoilus-cordubae",
@@ -65669,6 +65730,7 @@
       ],
       "date": {
         "year": 863,
+        "circa": true,
         "basis": "death",
         "source": "wikidata"
       }
@@ -67154,6 +67216,7 @@
       ],
       "date": {
         "year": 518,
+        "circa": true,
         "basis": "death",
         "source": "wikidata"
       }
@@ -68025,9 +68088,9 @@
         }
       ],
       "date": {
-        "year": 40,
+        "to": 1630,
         "basis": "death",
-        "source": "wikidata"
+        "source": "edition"
       },
       "same_eulogy": [
         "mr:0403-pancratius-tauromenii"
@@ -69660,6 +69723,7 @@
       "date": {
         "from": 300,
         "to": 303,
+        "circa": true,
         "basis": "death",
         "source": "wikidata"
       },
@@ -70268,6 +70332,7 @@
       ],
       "date": {
         "year": 749,
+        "circa": true,
         "basis": "death",
         "source": "wikidata"
       }
@@ -71325,6 +71390,7 @@
       ],
       "date": {
         "year": 1060,
+        "circa": true,
         "basis": "death",
         "source": "wikidata"
       },
@@ -71747,6 +71813,7 @@
       ],
       "date": {
         "year": 303,
+        "circa": true,
         "basis": "death",
         "source": "wikidata"
       }
@@ -71826,6 +71893,7 @@
       ],
       "date": {
         "year": 700,
+        "circa": true,
         "basis": "death",
         "source": "wikidata"
       }
@@ -72712,6 +72780,7 @@
       "date": {
         "from": 135,
         "to": 138,
+        "circa": true,
         "source": "wikidata"
       },
       "edition_notes": {
@@ -73513,6 +73582,7 @@
       ],
       "date": {
         "year": 75,
+        "circa": true,
         "source": "wikidata"
       },
       "unnumbered": true
@@ -73602,6 +73672,7 @@
       ],
       "date": {
         "year": 380,
+        "circa": true,
         "basis": "death",
         "source": "wikidata"
       },
@@ -74693,6 +74764,7 @@
       ],
       "date": {
         "year": 75,
+        "circa": true,
         "source": "wikidata"
       }
     },
@@ -75819,6 +75891,7 @@
       ],
       "date": {
         "year": 608,
+        "circa": true,
         "basis": "death",
         "source": "wikidata"
       }
@@ -77424,6 +77497,7 @@
       "date": {
         "from": 301,
         "to": 400,
+        "circa": true,
         "basis": "death",
         "source": "wikidata"
       }
@@ -78361,6 +78435,7 @@
       ],
       "date": {
         "year": 1235,
+        "circa": true,
         "source": "wikidata"
       }
     },
@@ -79358,7 +79433,13 @@
           "label": "Marchiennes",
           "country": "FR"
         }
-      ]
+      ],
+      "date": {
+        "from": 601,
+        "to": 700,
+        "basis": "death",
+        "source": "wikidata"
+      }
     },
     {
       "id": "mr:0801-ethelwoldus-vintoniae",
@@ -79434,6 +79515,7 @@
       ],
       "date": {
         "year": 1347,
+        "circa": true,
         "basis": "death",
         "source": "wikidata"
       }
@@ -80007,6 +80089,7 @@
       ],
       "date": {
         "year": 1205,
+        "circa": true,
         "source": "wikidata"
       }
     },
@@ -80883,6 +80966,7 @@
       ],
       "date": {
         "year": 335,
+        "circa": true,
         "basis": "death",
         "source": "wikidata"
       },
@@ -80961,6 +81045,7 @@
       ],
       "date": {
         "year": 544,
+        "circa": true,
         "basis": "death",
         "source": "wikidata"
       }
@@ -81273,7 +81358,7 @@
         }
       ],
       "date": {
-        "year": 1128,
+        "year": 1132,
         "basis": "death",
         "source": "wikidata"
       }
@@ -81659,6 +81744,7 @@
       ],
       "date": {
         "year": 660,
+        "circa": true,
         "basis": "death",
         "source": "wikidata"
       },
@@ -82529,6 +82615,7 @@
       ],
       "date": {
         "year": 1942,
+        "circa": true,
         "basis": "death",
         "source": "wikidata"
       },
@@ -84334,6 +84421,7 @@
       "date": {
         "from": 662,
         "to": 666,
+        "circa": true,
         "basis": "death",
         "source": "wikidata"
       },
@@ -84810,6 +84898,7 @@
       ],
       "date": {
         "year": 357,
+        "circa": true,
         "basis": "death",
         "source": "wikidata"
       }
@@ -84870,6 +84959,7 @@
       ],
       "date": {
         "year": 1087,
+        "circa": true,
         "basis": "death",
         "source": "wikidata"
       },
@@ -85131,6 +85221,7 @@
       ],
       "date": {
         "year": 400,
+        "circa": true,
         "basis": "death",
         "source": "wikidata"
       },
@@ -85159,6 +85250,7 @@
       ],
       "date": {
         "year": 430,
+        "circa": true,
         "source": "wikidata"
       }
     },
@@ -87332,6 +87424,7 @@
       ],
       "date": {
         "year": 1310,
+        "circa": true,
         "basis": "death",
         "source": "wikidata"
       }
@@ -87670,9 +87763,10 @@
         }
       ],
       "date": {
-        "to": 1630,
+        "from": 401,
+        "to": 500,
         "basis": "death",
-        "source": "edition"
+        "source": "wikidata"
       }
     },
     {
@@ -87705,6 +87799,7 @@
       ],
       "date": {
         "year": 684,
+        "circa": true,
         "basis": "death",
         "source": "wikidata"
       }
@@ -89399,11 +89494,9 @@
         }
       ],
       "date": {
-        "from": 1701,
-        "to": 1800,
-        "circa": true,
+        "year": 1794,
         "basis": "death",
-        "source": "estimate"
+        "source": "wikidata"
       }
     },
     {
@@ -91668,6 +91761,7 @@
       ],
       "date": {
         "year": 126,
+        "circa": true,
         "source": "wikidata"
       }
     },
@@ -92243,6 +92337,7 @@
       ],
       "date": {
         "year": 668,
+        "circa": true,
         "basis": "death",
         "source": "wikidata"
       }
@@ -94304,8 +94399,8 @@
         }
       ],
       "date": {
-        "year": -1273,
-        "source": "wikidata"
+        "to": 1630,
+        "source": "edition"
       }
     },
     {
@@ -94328,7 +94423,8 @@
         }
       ],
       "date": {
-        "year": 177,
+        "year": 178,
+        "circa": true,
         "basis": "death",
         "source": "wikidata"
       }
@@ -94404,6 +94500,7 @@
       ],
       "date": {
         "year": 825,
+        "circa": true,
         "basis": "death",
         "source": "wikidata"
       }
@@ -95183,6 +95280,7 @@
       ],
       "date": {
         "year": 756,
+        "circa": true,
         "basis": "death",
         "source": "wikidata"
       }
@@ -95548,6 +95646,7 @@
       ],
       "date": {
         "year": 705,
+        "circa": true,
         "basis": "death",
         "source": "wikidata"
       }
@@ -96589,12 +96688,7 @@
           "label": "Castile",
           "country": "ES"
         }
-      ],
-      "date": {
-        "year": 1175,
-        "basis": "death",
-        "source": "wikidata"
-      }
+      ]
     },
     {
       "id": "mr:0909-emma-uffing",
@@ -98047,6 +98141,7 @@
       ],
       "date": {
         "year": 625,
+        "circa": true,
         "basis": "death",
         "source": "wikidata"
       }
@@ -101368,6 +101463,7 @@
       ],
       "date": {
         "year": 420,
+        "circa": true,
         "basis": "death",
         "source": "wikidata"
       }
@@ -101445,12 +101541,7 @@
           "label": "Ireland",
           "country": "IE"
         }
-      ],
-      "date": {
-        "year": 640,
-        "basis": "death",
-        "source": "wikidata"
-      }
+      ]
     },
     {
       "id": "mr:0921-gerulphus-trunchinii",
@@ -101788,6 +101879,7 @@
       ],
       "date": {
         "year": 655,
+        "circa": true,
         "basis": "death",
         "source": "wikidata"
       }
@@ -104464,6 +104556,7 @@
       ],
       "date": {
         "year": 658,
+        "circa": true,
         "basis": "death",
         "source": "wikidata"
       }
@@ -105434,6 +105527,7 @@
       ],
       "date": {
         "year": 329,
+        "circa": true,
         "basis": "death",
         "source": "wikidata"
       },
@@ -105892,6 +105986,7 @@
       ],
       "date": {
         "year": 566,
+        "circa": true,
         "basis": "death",
         "source": "wikidata"
       }
@@ -105958,12 +106053,7 @@
             "GB"
           ]
         }
-      ],
-      "date": {
-        "year": 677,
-        "basis": "death",
-        "source": "wikidata"
-      }
+      ]
     },
     {
       "id": "mr:1001-geraldus-edwards",
@@ -106334,6 +106424,7 @@
       ],
       "date": {
         "year": 725,
+        "circa": true,
         "basis": "death",
         "source": "wikidata"
       }
@@ -107455,6 +107546,7 @@
       ],
       "date": {
         "year": 904,
+        "circa": true,
         "source": "wikidata"
       },
       "same_eulogy": [
@@ -108899,8 +108991,8 @@
         }
       ],
       "date": {
-        "year": -1638,
-        "source": "wikidata"
+        "to": 1630,
+        "source": "edition"
       }
     },
     {
@@ -109009,13 +109101,7 @@
           "label": "Aquitaine",
           "country": "FR"
         }
-      ],
-      "date": {
-        "from": 701,
-        "to": 800,
-        "basis": "death",
-        "source": "wikidata"
-      }
+      ]
     },
     {
       "id": "mr:1009-domninus-tiferni-tiberini",
@@ -110026,6 +110112,7 @@
       "date": {
         "from": 997,
         "to": 1020,
+        "circa": true,
         "basis": "death",
         "source": "wikidata"
       }
@@ -111069,6 +111156,7 @@
       ],
       "date": {
         "year": 389,
+        "circa": true,
         "source": "wikidata"
       }
     },
@@ -111092,9 +111180,9 @@
         }
       ],
       "date": {
-        "year": 537,
+        "to": 1630,
         "basis": "death",
-        "source": "wikidata"
+        "source": "edition"
       },
       "edition_notes": {
         "martyrologium_romanum_2004_en_unofficial": "Translation error: \"prisoners\" where the Latin has \"ægrótis\" (the sick)."
@@ -111118,7 +111206,13 @@
           "label": "Châlons-en-Champagne",
           "country": "FR"
         }
-      ]
+      ],
+      "date": {
+        "from": 401,
+        "to": 500,
+        "basis": "death",
+        "source": "wikidata"
+      }
     },
     {
       "id": "mr:1014-venantius-lunae",
@@ -113818,6 +113912,7 @@
       ],
       "date": {
         "year": 617,
+        "circa": true,
         "basis": "death",
         "source": "wikidata"
       },
@@ -114288,6 +114383,7 @@
       ],
       "date": {
         "year": 876,
+        "circa": true,
         "basis": "death",
         "source": "wikidata"
       }
@@ -116040,6 +116136,7 @@
       ],
       "date": {
         "year": 105,
+        "circa": true,
         "basis": "death",
         "source": "wikidata"
       },
@@ -116192,6 +116289,7 @@
       ],
       "date": {
         "year": 1270,
+        "circa": true,
         "source": "wikidata"
       },
       "edition_notes": {
@@ -116696,6 +116794,7 @@
       ],
       "date": {
         "year": 360,
+        "circa": true,
         "basis": "death",
         "source": "wikidata"
       },
@@ -117747,6 +117846,7 @@
       ],
       "date": {
         "year": 610,
+        "circa": true,
         "basis": "death",
         "source": "wikidata"
       },
@@ -119963,12 +120063,7 @@
           "label": "Jerusalem",
           "country": "PS"
         }
-      ],
-      "date": {
-        "year": 1046,
-        "basis": "death",
-        "source": "wikidata"
-      }
+      ]
     },
     {
       "id": "mr:1106-theobaldus-dorati",
@@ -120873,6 +120968,7 @@
       ],
       "date": {
         "year": 529,
+        "circa": true,
         "basis": "death",
         "source": "wikidata"
       }
@@ -121346,9 +121442,9 @@
         }
       ],
       "date": {
-        "year": 627,
+        "to": 1630,
         "basis": "death",
-        "source": "wikidata"
+        "source": "edition"
       }
     },
     {
@@ -121527,6 +121623,7 @@
       ],
       "date": {
         "year": 309,
+        "circa": true,
         "basis": "death",
         "source": "wikidata"
       }
@@ -122791,10 +122888,9 @@
         }
       ],
       "date": {
-        "from": 301,
-        "to": 400,
+        "to": 1630,
         "basis": "death",
-        "source": "wikidata"
+        "source": "edition"
       },
       "same_eulogy": [
         "mr:1112-rufus-avenionis"
@@ -123377,6 +123473,7 @@
       ],
       "date": {
         "year": 878,
+        "circa": true,
         "basis": "death",
         "source": "wikidata"
       }
@@ -123693,6 +123790,7 @@
       ],
       "date": {
         "year": 1302,
+        "circa": true,
         "source": "wikidata"
       },
       "unnumbered": true,
@@ -124402,6 +124500,7 @@
       ],
       "date": {
         "year": 1302,
+        "circa": true,
         "basis": "death",
         "source": "wikidata"
       }
@@ -125134,6 +125233,7 @@
       ],
       "date": {
         "year": 1298,
+        "circa": true,
         "basis": "death",
         "source": "wikidata"
       }
@@ -125719,6 +125819,7 @@
       ],
       "date": {
         "year": 306,
+        "circa": true,
         "basis": "death",
         "source": "wikidata"
       },
@@ -126446,6 +126547,7 @@
       ],
       "date": {
         "year": 698,
+        "circa": true,
         "basis": "death",
         "source": "wikidata"
       },
@@ -129349,13 +129451,7 @@
           "label": "Abbaye Saint-Honorat de Lérins",
           "country": "FR"
         }
-      ],
-      "date": {
-        "year": 432,
-        "circa": true,
-        "basis": "death",
-        "source": "wikidata"
-      }
+      ]
     },
     {
       "id": "mr:1201-domnolus-parisiensis",
@@ -130120,6 +130216,7 @@
       ],
       "date": {
         "year": 650,
+        "circa": true,
         "basis": "deposition",
         "source": "wikidata"
       },
@@ -131096,6 +131193,7 @@
       ],
       "date": {
         "year": 405,
+        "circa": true,
         "source": "wikidata"
       }
     },
@@ -132452,6 +132550,7 @@
       ],
       "date": {
         "year": 420,
+        "circa": true,
         "basis": "death",
         "source": "wikidata"
       }
@@ -132772,6 +132871,7 @@
       ],
       "date": {
         "year": 251,
+        "circa": true,
         "source": "wikidata"
       },
       "edition_notes": {
@@ -132826,7 +132926,8 @@
         }
       ],
       "date": {
-        "year": 549,
+        "year": 548,
+        "circa": true,
         "basis": "death",
         "source": "wikidata"
       }
@@ -133010,6 +133111,7 @@
       ],
       "date": {
         "year": 1308,
+        "circa": true,
         "source": "wikidata"
       }
     },
@@ -134079,6 +134181,7 @@
       ],
       "date": {
         "year": 866,
+        "circa": true,
         "basis": "death",
         "source": "wikidata"
       }
@@ -134422,6 +134525,7 @@
       ],
       "date": {
         "year": 658,
+        "circa": true,
         "basis": "death",
         "source": "wikidata"
       }
@@ -134538,6 +134642,7 @@
       ],
       "date": {
         "year": 1168,
+        "circa": true,
         "basis": "death",
         "source": "wikidata"
       }
@@ -136949,6 +137054,7 @@
       ],
       "date": {
         "year": 1319,
+        "circa": true,
         "basis": "death",
         "source": "wikidata"
       }
@@ -137595,6 +137701,7 @@
       ],
       "date": {
         "year": 407,
+        "circa": true,
         "source": "wikidata"
       }
     },
@@ -137628,6 +137735,7 @@
       ],
       "date": {
         "year": 490,
+        "circa": true,
         "basis": "death",
         "source": "wikidata"
       },
