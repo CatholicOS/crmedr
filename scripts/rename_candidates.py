@@ -445,9 +445,15 @@ def rejected(record, mrid, ctx):
     return _build(record, mrid, ctx.labels.get("la", {}).get(mrid), ctx)[1]
 
 
+# One-word IDs a curator keeps as they are: no discriminator is proposed for them.
+KEEP_BARE = {
+    "mr:1228-innocentes": "the Holy Innocents are unique enough to need no place (curator, 2026-12-21)",
+}
+
+
 def is_bare(mrid):
-    """A slug of one name token after mr:MMDD-, no hyphen."""
-    return "-" not in mrid[8:]
+    """A slug of one name token after mr:MMDD-, no hyphen, that no curator kept (KEEP_BARE)."""
+    return "-" not in mrid[8:] and mrid not in KEEP_BARE
 
 
 def _record_of(mrid, group):
