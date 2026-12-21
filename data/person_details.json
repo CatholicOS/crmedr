@@ -46511,31 +46511,6 @@
       "pt": "Mário de Avenches"
     }
   },
-  "Q691810": {
-    "description": {
-      "en": "Christian story of Mary visiting Elizabeth",
-      "it": "episodio biblico",
-      "fr": "histoire chrétienne de Marie visitant Élisabeth",
-      "de": "biblische Geschichte von Marias Besuch bei Elisabet",
-      "pt": "Episódio do Novo Testamento da visita da Virgem Maria a sua prima Santa Isabel"
-    },
-    "born": null,
-    "died": null,
-    "image": {
-      "file": "Giotto, Lower Church Assisi, The Visitation 01.jpg",
-      "author": "Giotto",
-      "license": "Public domain",
-      "license_url": null
-    },
-    "wikipedia": {
-      "en": "Visitation (Christianity)",
-      "it": "Visitazione della Beata Vergine Maria",
-      "fr": "Visitation de la Vierge Marie",
-      "de": "Mariä Heimsuchung",
-      "es": "Visitación de la Virgen",
-      "pt": "Visitação"
-    }
-  },
   "Q693727": {
     "description": {
       "en": "Tuscan saint and merchant",
@@ -131584,6 +131559,22 @@
     },
     "wikipedia": {
       "it": "Gaudioso di Brescia"
+    }
+  },
+  "Q65679763": {
+    "description": {
+      "en": "feast day"
+    },
+    "born": null,
+    "died": null,
+    "image": {
+      "file": "Fiesta de la Visitacion - Castronuevo de Esgueva.jpg",
+      "author": "Iglesia en Valladolid",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0"
+    },
+    "wikipedia": {
+      "en": "Feast of the Visitation"
     }
   },
   "Q66372387": {
