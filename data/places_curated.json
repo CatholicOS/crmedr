@@ -2884,7 +2884,7 @@
   ],
   "mr:0318-salvator-grionesos": [
     {
-      "role": "birth",
+      "role": "religious_life",
       "la": "Horta",
       "it": "Horta"
     }
@@ -13256,47 +13256,47 @@
   ],
   "mr:1128-papinianus-vitensis-et-mansuetus-urusitanus": [
     {
-      "role": "mention",
+      "role": "ministry",
       "la": "Bennefénsis",
       "it": "Bennefa"
     },
     {
-      "role": "mention",
+      "role": "ministry",
       "la": "Byzaciénsis",
       "it": "Bizacio"
     },
     {
-      "role": "mention",
+      "role": "ministry",
       "la": "Girbitánus",
       "it": "Djerba"
     },
     {
-      "role": "mention",
+      "role": "ministry",
       "la": "Hadrumetánus",
       "it": "Sousse"
     },
     {
-      "role": "mention",
+      "role": "ministry",
       "la": "Midilénsis",
       "it": "Mdila"
     },
     {
-      "role": "mention",
+      "role": "ministry",
       "la": "Oëénsis",
       "it": "Tripoli"
     },
     {
-      "role": "mention",
+      "role": "ministry",
       "la": "Sabraténsis",
       "it": "Sabrata"
     },
     {
-      "role": "mention",
+      "role": "ministry",
       "la": "Sufetánus",
       "it": "Sufes"
     },
     {
-      "role": "mention",
+      "role": "ministry",
       "la": "Teudalénsis",
       "it": "Teudala"
     }

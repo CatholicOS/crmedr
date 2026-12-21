@@ -27283,7 +27283,7 @@
           "country": "IT"
         },
         {
-          "role": "birth",
+          "role": "religious_life",
           "la": "Horta",
           "it": "Horta",
           "source": "curated",
@@ -128230,7 +128230,7 @@
           "country": "TN"
         },
         {
-          "role": "mention",
+          "role": "ministry",
           "la": "Bennefénsis",
           "it": "Bennefa",
           "source": "curated",
@@ -128239,7 +128239,7 @@
           "country": "TN"
         },
         {
-          "role": "mention",
+          "role": "ministry",
           "la": "Byzaciénsis",
           "it": "Bizacio",
           "source": "curated",
@@ -128248,7 +128248,7 @@
           "country": "TN"
         },
         {
-          "role": "mention",
+          "role": "ministry",
           "la": "Girbitánus",
           "it": "Djerba",
           "source": "curated",
@@ -128257,7 +128257,7 @@
           "country": "TN"
         },
         {
-          "role": "mention",
+          "role": "ministry",
           "la": "Hadrumetánus",
           "it": "Sousse",
           "source": "curated",
@@ -128266,13 +128266,13 @@
           "country": "TN"
         },
         {
-          "role": "mention",
+          "role": "ministry",
           "la": "Midilénsis",
           "it": "Mdila",
           "source": "curated"
         },
         {
-          "role": "mention",
+          "role": "ministry",
           "la": "Oëénsis",
           "it": "Tripoli",
           "source": "curated",
@@ -128281,7 +128281,7 @@
           "country": "LY"
         },
         {
-          "role": "mention",
+          "role": "ministry",
           "la": "Sabraténsis",
           "it": "Sabrata",
           "source": "curated",
@@ -128290,7 +128290,7 @@
           "country": "LY"
         },
         {
-          "role": "mention",
+          "role": "ministry",
           "la": "Sufetánus",
           "it": "Sufes",
           "source": "curated",
@@ -128299,7 +128299,7 @@
           "country": "TN"
         },
         {
-          "role": "mention",
+          "role": "ministry",
           "la": "Teudalénsis",
           "it": "Teudala",
           "source": "curated"

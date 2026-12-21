@@ -34373,7 +34373,7 @@
           "qid": "Q603155",
           "roles": [
             {
-              "role": "birth"
+              "role": "religious_life"
             }
           ]
         }
@@ -171991,7 +171991,7 @@
           "qid": "Q188938",
           "roles": [
             {
-              "role": "mention"
+              "role": "ministry"
             }
           ]
         },
@@ -172013,7 +172013,7 @@
           "qid": "Q1018744",
           "roles": [
             {
-              "role": "mention"
+              "role": "ministry"
             }
           ]
         },
@@ -172035,7 +172035,7 @@
           "qid": null,
           "roles": [
             {
-              "role": "mention"
+              "role": "ministry"
             }
           ]
         },
@@ -172057,7 +172057,7 @@
           "qid": "Q971090",
           "roles": [
             {
-              "role": "mention"
+              "role": "ministry"
             }
           ]
         },
@@ -172079,7 +172079,7 @@
           "qid": "Q3579",
           "roles": [
             {
-              "role": "mention"
+              "role": "ministry"
             }
           ]
         },
@@ -172101,7 +172101,7 @@
           "qid": "Q192918",
           "roles": [
             {
-              "role": "mention"
+              "role": "ministry"
             }
           ]
         },
@@ -172123,7 +172123,7 @@
           "qid": "Q180717",
           "roles": [
             {
-              "role": "mention"
+              "role": "ministry"
             }
           ]
         },
@@ -172167,7 +172167,7 @@
           "qid": "Q817825",
           "roles": [
             {
-              "role": "mention"
+              "role": "ministry"
             }
           ]
         },
@@ -172189,7 +172189,7 @@
           "qid": null,
           "roles": [
             {
-              "role": "mention"
+              "role": "ministry"
             }
           ]
         }
@@ -219167,7 +219167,7 @@
           "qid": "Q603155",
           "roles": [
             {
-              "role": "birth"
+              "role": "religious_life"
             }
           ]
         }
@@ -356738,7 +356738,7 @@
           "qid": "Q188938",
           "roles": [
             {
-              "role": "mention"
+              "role": "ministry"
             }
           ]
         },
@@ -356760,7 +356760,7 @@
           "qid": "Q1018744",
           "roles": [
             {
-              "role": "mention"
+              "role": "ministry"
             }
           ]
         },
@@ -356782,7 +356782,7 @@
           "qid": null,
           "roles": [
             {
-              "role": "mention"
+              "role": "ministry"
             }
           ]
         },
@@ -356804,7 +356804,7 @@
           "qid": "Q971090",
           "roles": [
             {
-              "role": "mention"
+              "role": "ministry"
             }
           ]
         },
@@ -356826,7 +356826,7 @@
           "qid": "Q3579",
           "roles": [
             {
-              "role": "mention"
+              "role": "ministry"
             }
           ]
         },
@@ -356848,7 +356848,7 @@
           "qid": "Q192918",
           "roles": [
             {
-              "role": "mention"
+              "role": "ministry"
             }
           ]
         },
@@ -356870,7 +356870,7 @@
           "qid": "Q180717",
           "roles": [
             {
-              "role": "mention"
+              "role": "ministry"
             }
           ]
         },
@@ -356914,7 +356914,7 @@
           "qid": "Q817825",
           "roles": [
             {
-              "role": "mention"
+              "role": "ministry"
             }
           ]
         },
@@ -356936,7 +356936,7 @@
           "qid": null,
           "roles": [
             {
-              "role": "mention"
+              "role": "ministry"
             }
           ]
         }

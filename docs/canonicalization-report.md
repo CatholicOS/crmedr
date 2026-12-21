@@ -1572,6 +1572,17 @@ mention in `data/mentions.json` lists in `roles` every item on its printed span.
 places report lists, as candidates, places the gazetteer knows that a eulogy names
 where no item records them.
 
+**A place inside a person's name** (curator, 2026-12-21, from the overlaps review). A place printed inside a
+name (*Antóniæ de Floréntia*, *Secúndus Abulæ*, *Urbánus Girbitánus*) is a place mention, and marked inside the
+person's mark, when it names a real tie between the person and the place: birth or the family's origin,
+upbringing, a religious house, a see or ministry, death. A name that only resembles a place, a surname or an
+estate with no tie to the person in the sources, gets no place mention: marking it could assert what is not
+so. The 53 marks inside names in both editions (October 2026 review) were checked one by one; each names a real
+tie, and two roles were corrected: Horta is the friary where Salvator Grionesos lived (`religious_life`); he was
+born at Santa Coloma de Farners. The sees of the nine bishops exiled with Papinianus and Mansuetus (28 November)
+are their own sees, commemorated with them (`ministry`, not `mention`). Not yet marked: Vita and Urusi, the sees
+of Papinianus and Mansuetus, which the gazetteer lacks; and Teudala and Mdila have no Wikidata item.
+
 ## Post-2004 official variations
 
 The Dicastery's page for the Martyrologium Romanum
