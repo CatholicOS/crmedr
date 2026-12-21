@@ -552,9 +552,10 @@
    "source": "wikidata"
   },
   "mr:0109-marcellinus-anconae": {
-   "to": 1630,
+   "from": 501,
+   "to": 600,
    "basis": "death",
-   "source": "edition"
+   "source": "wikidata"
   },
   "mr:0110-aegidius-di-bello": {
    "year": 1518,
@@ -4775,11 +4776,9 @@
    "source": "wikidata"
   },
   "mr:0325-iacobus-bird": {
-   "from": 1501,
-   "to": 1600,
-   "circa": true,
+   "year": 1593,
    "basis": "death",
-   "source": "estimate"
+   "source": "wikidata"
   },
   "mr:0325-lucia-filippini": {
    "year": 1732,
@@ -7234,6 +7233,11 @@
    "basis": "death",
    "source": "edition"
   },
+  "mr:0505-maurontus-marcianae": {
+   "year": 701,
+   "basis": "death",
+   "source": "wikidata"
+  },
   "mr:0505-maximus-hierosolymitanus": {
    "year": 350,
    "source": "wikidata"
@@ -8528,9 +8532,10 @@
    "source": "wikidata"
   },
   "mr:0526-felicissima-tuderti": {
-   "to": 1630,
+   "from": 1,
+   "to": 100,
    "basis": "death",
-   "source": "edition"
+   "source": "wikidata"
   },
   "mr:0526-franciscus-patrizi": {
    "year": 1328,
@@ -9225,9 +9230,9 @@
    "source": "wikidata"
   },
   "mr:0606-alexander-bononiensis": {
-   "to": 1630,
+   "year": 823,
    "basis": "death",
-   "source": "edition"
+   "source": "wikidata"
   },
   "mr:0606-artemius-et-paulina": {
    "year": 302,
@@ -9956,8 +9961,8 @@
    "source": "wikidata"
   },
   "mr:0618-leontius-tripoli": {
-   "from": 1,
-   "to": 100,
+   "year": 73,
+   "circa": true,
    "basis": "death",
    "source": "wikidata"
   },
@@ -10399,6 +10404,12 @@
   },
   "mr:0627-cyrillus-alexandriae": {
    "year": 444,
+   "basis": "death",
+   "source": "wikidata"
+  },
+  "mr:0627-guddenes-carthaginensis": {
+   "from": 201,
+   "to": 300,
    "basis": "death",
    "source": "wikidata"
   },
@@ -12965,6 +12976,12 @@
    "basis": "death",
    "source": "wikidata"
   },
+  "mr:0801-ionatus-marcianae": {
+   "from": 601,
+   "to": 700,
+   "basis": "death",
+   "source": "wikidata"
+  },
   "mr:0801-iosephus-de-miguel-arahal": {
    "year": 1936,
    "basis": "death",
@@ -13262,7 +13279,7 @@
    "source": "wikidata"
   },
   "mr:0806-octavianus-savonis": {
-   "year": 1128,
+   "year": 1132,
    "basis": "death",
    "source": "wikidata"
   },
@@ -13463,6 +13480,7 @@
   },
   "mr:0809-editha-stein": {
    "year": 1942,
+   "circa": true,
    "basis": "death",
    "source": "wikidata"
   },
@@ -14357,9 +14375,10 @@
    "source": "wikidata"
   },
   "mr:0820-maximus-cainonis": {
-   "to": 1630,
+   "from": 401,
+   "to": 500,
    "basis": "death",
-   "source": "edition"
+   "source": "wikidata"
   },
   "mr:0820-philibertus-nigri-monasterii": {
    "year": 684,
@@ -14582,11 +14601,9 @@
    "source": "wikidata"
   },
   "mr:0824-andreas-fardeau": {
-   "from": 1701,
-   "to": 1800,
-   "circa": true,
+   "year": 1794,
    "basis": "death",
-   "source": "estimate"
+   "source": "wikidata"
   },
   "mr:0824-audoenus-rothomagensis": {
    "year": 686,
@@ -15470,7 +15487,7 @@
    "source": "wikidata"
   },
   "mr:0904-marcellus-cabilloni": {
-   "year": 177,
+   "year": 178,
    "basis": "death",
    "source": "wikidata"
   },
@@ -18200,6 +18217,12 @@
    "circa": true,
    "basis": "death",
    "source": "estimate"
+  },
+  "mr:1014-manechildis-catalaunensis": {
+   "from": 401,
+   "to": 500,
+   "basis": "death",
+   "source": "wikidata"
   },
   "mr:1014-romanus-lysko": {
    "year": 1949,
@@ -21161,12 +21184,6 @@
    "basis": "death",
    "source": "wikidata"
   },
-  "mr:1201-leontius-fori-iulii": {
-   "year": 432,
-   "circa": true,
-   "basis": "death",
-   "source": "wikidata"
-  },
   "mr:1201-nahum-propheta": {
    "from": -700,
    "to": -601,
@@ -21687,7 +21704,7 @@
    "source": "wikidata"
   },
   "mr:1212-finnianus-clonardiae": {
-   "year": 549,
+   "year": 548,
    "basis": "death",
    "source": "wikidata"
   },

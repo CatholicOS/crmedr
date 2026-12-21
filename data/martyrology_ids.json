@@ -3223,9 +3223,10 @@
         }
       ],
       "date": {
-        "to": 1630,
+        "from": 501,
+        "to": 600,
         "basis": "death",
-        "source": "edition"
+        "source": "wikidata"
       }
     },
     {
@@ -29642,11 +29643,9 @@
         }
       ],
       "date": {
-        "from": 1501,
-        "to": 1600,
-        "circa": true,
+        "year": 1593,
         "basis": "death",
-        "source": "estimate"
+        "source": "wikidata"
       }
     },
     {
@@ -44343,7 +44342,12 @@
           "label": "Marchiennes",
           "country": "FR"
         }
-      ]
+      ],
+      "date": {
+        "year": 701,
+        "basis": "death",
+        "source": "wikidata"
+      }
     },
     {
       "id": "mr:0505-sacerdos-lemovicum",
@@ -52100,9 +52104,10 @@
         }
       ],
       "date": {
-        "to": 1630,
+        "from": 1,
+        "to": 100,
         "basis": "death",
-        "source": "edition"
+        "source": "wikidata"
       }
     },
     {
@@ -56695,9 +56700,9 @@
         }
       ],
       "date": {
-        "to": 1630,
+        "year": 823,
         "basis": "death",
-        "source": "edition"
+        "source": "wikidata"
       }
     },
     {
@@ -61020,8 +61025,8 @@
         }
       ],
       "date": {
-        "from": 1,
-        "to": 100,
+        "year": 73,
+        "circa": true,
         "basis": "death",
         "source": "wikidata"
       }
@@ -63881,7 +63886,13 @@
           "label": "Carthage",
           "country": "TN"
         }
-      ]
+      ],
+      "date": {
+        "from": 201,
+        "to": 300,
+        "basis": "death",
+        "source": "wikidata"
+      }
     },
     {
       "id": "mr:0627-zoilus-cordubae",
@@ -79358,7 +79369,13 @@
           "label": "Marchiennes",
           "country": "FR"
         }
-      ]
+      ],
+      "date": {
+        "from": 601,
+        "to": 700,
+        "basis": "death",
+        "source": "wikidata"
+      }
     },
     {
       "id": "mr:0801-ethelwoldus-vintoniae",
@@ -81273,7 +81290,7 @@
         }
       ],
       "date": {
-        "year": 1128,
+        "year": 1132,
         "basis": "death",
         "source": "wikidata"
       }
@@ -82529,6 +82546,7 @@
       ],
       "date": {
         "year": 1942,
+        "circa": true,
         "basis": "death",
         "source": "wikidata"
       },
@@ -87670,9 +87688,10 @@
         }
       ],
       "date": {
-        "to": 1630,
+        "from": 401,
+        "to": 500,
         "basis": "death",
-        "source": "edition"
+        "source": "wikidata"
       }
     },
     {
@@ -89399,11 +89418,9 @@
         }
       ],
       "date": {
-        "from": 1701,
-        "to": 1800,
-        "circa": true,
+        "year": 1794,
         "basis": "death",
-        "source": "estimate"
+        "source": "wikidata"
       }
     },
     {
@@ -94328,7 +94345,7 @@
         }
       ],
       "date": {
-        "year": 177,
+        "year": 178,
         "basis": "death",
         "source": "wikidata"
       }
@@ -111118,7 +111135,13 @@
           "label": "Châlons-en-Champagne",
           "country": "FR"
         }
-      ]
+      ],
+      "date": {
+        "from": 401,
+        "to": 500,
+        "basis": "death",
+        "source": "wikidata"
+      }
     },
     {
       "id": "mr:1014-venantius-lunae",
@@ -129349,13 +129372,7 @@
           "label": "Abbaye Saint-Honorat de Lérins",
           "country": "FR"
         }
-      ],
-      "date": {
-        "year": 432,
-        "circa": true,
-        "basis": "death",
-        "source": "wikidata"
-      }
+      ]
     },
     {
       "id": "mr:1201-domnolus-parisiensis",
@@ -132826,7 +132843,7 @@
         }
       ],
       "date": {
-        "year": 549,
+        "year": 548,
         "basis": "death",
         "source": "wikidata"
       }

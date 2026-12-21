@@ -3446,8 +3446,8 @@
       "circa": false
     },
     "image": {
-      "file": "Ignatius of Antioch.jpg",
-      "author": "Authors of Menologion of Basil II (circa 985 AC, Constantinople), Byzantine manuscript illuminators[1]: Pantoleon with Georgios, Michael the Younger, Michael of Blachernae, Symeon, Symeon of Blachernae, Menas, and Nestor (Online on Vatican site)",
+      "file": "Hosios Loukas (south west chapel, south side) - Ignatios.jpg",
+      "author": "Anonymous",
       "license": "Public domain",
       "license_url": null
     },
@@ -3567,7 +3567,7 @@
       "en": "4th-century Christian bishop and saint",
       "it": "santo della Chiesa cattolica, della Chiesa ortodossa e di diverse altre confessioni cristiane, figura di origine di Babbo Natale",
       "fr": "saint chrétien, communément connu sous le nom de saint Nicolas (vers 270-343)",
-      "de": "Heiliger der Ost- und Westkirche",
+      "de": "christlicher Heiliger",
       "es": "santo católico",
       "pt": "Santo da Igreja Católica conhecido por dar origem ao Papai Noel"
     },
@@ -3732,7 +3732,7 @@
   },
   "Q44794": {
     "description": {
-      "en": "Patriarch of Alexandria",
+      "en": "Patriarch of Alexandria from 313 to 326",
       "it": "vescovo egiziano",
       "fr": "patriarche d'Alexandrie",
       "de": "Bischof von Alexandria, 19. Papst nach Zählung der Koptischen Kirche",
@@ -4048,7 +4048,8 @@
     "description": {
       "en": "Italian religious",
       "it": "religiosa italiana",
-      "fr": "carmélite italienne, mystique du XVIIIe siècle"
+      "fr": "carmélite italienne, mystique du XVIIIe siècle",
+      "de": "Nonne und Ordensangehörige (1661–1717)"
     },
     "born": {
       "year": 1661,
@@ -4572,8 +4573,8 @@
       "es": "monje del Reino Unido"
     },
     "born": {
-      "year": 800,
-      "precision": "century",
+      "year": 728,
+      "precision": "year",
       "circa": false
     },
     "died": {
@@ -4603,9 +4604,9 @@
       "pt": "Rei de Israel entre 37 a.C. e 4 a.C."
     },
     "born": {
-      "year": -74,
+      "year": -73,
       "precision": "year",
-      "circa": true
+      "circa": false
     },
     "died": {
       "year": -4,
@@ -4671,7 +4672,7 @@
     "born": {
       "year": 675,
       "precision": "year",
-      "circa": true
+      "circa": false
     },
     "died": {
       "year": 749,
@@ -4679,8 +4680,8 @@
       "circa": false
     },
     "image": {
-      "file": "Ioann Damaskin ikona.jpg",
-      "author": null,
+      "file": "Athonite Fresco Icon of Saint John of Damascus.jpg",
+      "author": "Unknown author",
       "license": "Public domain",
       "license_url": null
     },
@@ -4732,7 +4733,8 @@
       "it": "granduca di Polonia",
       "fr": "princeps de Pologne (1243-1279)",
       "de": "Herzog von Polen",
-      "es": "Gran Duque de Polonia (1237 - 1279)"
+      "es": "Gran Duque de Polonia (1237 - 1279)",
+      "pt": "Grão-Duque da Polónia"
     },
     "born": {
       "year": 1226,
@@ -4796,7 +4798,7 @@
     "description": {
       "en": "Queen of Poland (1384–1399)",
       "it": "regina di Polonia (r. 1384-1399), santa",
-      "fr": "reine de Pologne (1382-1399)",
+      "fr": "reine de Pologne (1382-1399), sainte",
       "de": "Tochter des Königs von Polen und Ungarn Ludwig I.",
       "es": "Reina de Polonia (1384-1399)",
       "pt": "rainha da Polônia em direito próprio"
@@ -4837,7 +4839,7 @@
     "born": {
       "year": 1362,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "died": {
       "year": 1434,
@@ -5152,6 +5154,7 @@
       "en": "Spanish missionary (1542-1597)",
       "it": "missionario spagnolo",
       "fr": "missionnaire espagnol",
+      "de": "spanischer Missionar (1542–1597)",
       "es": "misionero español",
       "pt": "missionário espanhol"
     },
@@ -5213,6 +5216,7 @@
       "en": "Franciscan (friar minor) and reformer",
       "it": "religioso e sacerdote spagnolo",
       "fr": "saint chrétien",
+      "de": "Katholischer Priester des Römischen Ritus (1390–1456)",
       "es": "santo de la Iglesia Católica"
     },
     "born": {
@@ -5267,7 +5271,8 @@
       "it": "vescovo cattolico, religioso e santo tedesco",
       "fr": "dominicain, savant, philosophe et théologien germanique",
       "de": "deutscher Gelehrter und Bischof sowie Kirchenlehrer und Schutzpatron der Naturwissenschaftler",
-      "es": "obispo y doctor de la Iglesia, teólogo, filósofo y polímata medieval alemán"
+      "es": "obispo y doctor de la Iglesia, teólogo, filósofo y polímata medieval alemán",
+      "pt": "frade dominicano, filósofo e bispo de Ratisbona"
     },
     "born": {
       "year": 1200,
@@ -5496,7 +5501,7 @@
   },
   "Q61620": {
     "description": {
-      "en": "Luxembourgian noble and saint (978–1039)",
+      "en": "Luxembourgian-German noble, Empress of the Holy Roman Empire and saint (978–1039)",
       "it": "imperatrice consorte del Sacro Romano Impero, regina consorte d'Italia e dei Franchi Orientali",
       "fr": "impératrice allemande, épouse de Henri II",
       "de": "Gemahlin Kaiser Heinrichs II., Regentin des Heiligen Römischen Reiches, Heilige der katholischen Kirche",
@@ -6038,7 +6043,7 @@
   "Q68508": {
     "description": {
       "en": "King of Scotland from 1058 to 1093",
-      "it": "re di Scozia (r. 1058-1093)",
+      "it": "re di Scozia (r. 1058–1093)",
       "fr": "roi d'Écosse de 1058 à 1093",
       "de": "König von Schottland",
       "es": "rey de Escocia"
@@ -6234,6 +6239,7 @@
     "description": {
       "en": "English Catholic priest and martyr",
       "fr": "prêtre catholique anglais et martyr chrétien",
+      "de": "katholischer Priester und katholischer Theologe (1535–1573)",
       "es": "sacerdote y mártir católico inglés"
     },
     "born": {
@@ -6415,10 +6421,10 @@
   },
   "Q76749": {
     "description": {
-      "en": "Jewish-German Catholic nun, theologian and philosopher (1891–1942)",
+      "en": "Jewish-German Catholic nun, theologian and philosopher, victim of the Holocaust (1891–1942)",
       "it": "religiosa e filosofa tedesca (1891-1942)",
       "fr": "carmélite allemande d'origine juive, mystique, morte à Auschwitz",
-      "de": "deutsch-jüdische Philosophin und Autorin, katholische Nonne, Opfer des Holocaust (1891-1942)",
+      "de": "deutsch-jüdische Philosophin, Theologin und Autorin, katholische Nonne, Opfer des Holocaust (1891–1942)",
       "es": "religiosa alemana",
       "pt": "santa carmelita"
     },
@@ -6430,7 +6436,7 @@
     "died": {
       "year": 1942,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "image": {
       "file": "Edith Stein (ca. 1938-1939).jpg",
@@ -6768,8 +6774,8 @@
   },
   "Q79972": {
     "description": {
-      "en": "King of Scotland from 1567 to 1625, King of England and Ireland from 1603 to 1625 (1566-1625)",
-      "it": "re di Scozia (r. 1567-1625), d'Inghilterra e d'Irlanda (r. 1603-1625)",
+      "en": "King of Scotland from 1567 to 1625, King of England and Ireland from 1603 to 1625 (1566–1625)",
+      "it": "re di Scozia (r. 1567–1625), d'Inghilterra e d'Irlanda (r. 1603–1625)",
       "fr": "roi d'Écosse de 1567 à 1625, roi d'Angleterre et d'Irlande de 1603 à 1625",
       "de": "König von Schottland, England und Irland",
       "es": "rey de Escocia (1567-1625) e Inglaterra (1603-1625)",
@@ -6836,9 +6842,9 @@
   },
   "Q80513": {
     "description": {
-      "en": "Roman Catholic saint, martyr and patron saint of music",
-      "it": "martire santa patrona della musica, degli strumentisti e dei cantanti",
-      "fr": "sainte chrétienne patronne des musiciens",
+      "en": "Roman Catholic saint, martyr and patron saint of music (ca. 180 - ca. 200)",
+      "it": "martire santa patrona della musica, degli strumentisti e dei cantanti (ca. 180 - ca. 200)",
+      "fr": "sainte chrétienne patronne des musiciens (ca. 180 - ca. 200)",
       "de": "römische Märtyrerin, christliche Heilige und Patronin der Musik",
       "es": "santa cristiana y patrona de la música",
       "pt": "santa cristã, padroeira dos músicos"
@@ -6936,7 +6942,7 @@
       "en": "notable as betrayer of Jesus, one of Jesus's original twelve disciples",
       "it": "apostolo di Gesù",
       "fr": "apôtre traître de Jésus de Nazareth selon le Nouveau Testament",
-      "de": "in der Bibel der Verräter Jesu",
+      "de": "biblischer Verräter Jesu",
       "es": "uno de los Doce Apóstoles de Jesús, recordado por haberlo traicionado",
       "pt": "antigo apóstolo e responsável por trair Jesus"
     },
@@ -7030,8 +7036,8 @@
   },
   "Q81506": {
     "description": {
-      "en": "King of England, Scotland, and Ireland from 1625 to 1649 (1600-1649)",
-      "it": "re d'Inghilterra, Scozia e Irlanda (r. 1625-1649)",
+      "en": "King of England, Scotland, and Ireland from 1625 to 1649 (1600–1649)",
+      "it": "re d'Inghilterra, Scozia e Irlanda (r. 1625–1649)",
       "fr": "roi d'Angleterre, d'Écosse et d'Irlande de 1625 à 1649",
       "de": "König von England, Schottland und Irland (1600–1649)",
       "es": "rey de Inglaterra, Escocia e Irlanda desde 1625 hasta 1649",
@@ -7258,7 +7264,7 @@
     "description": {
       "en": "king of Hungary (1095-1116)",
       "it": "re d'Ungheria (r. 1095-1116)",
-      "fr": "homme politique hongrois",
+      "fr": "roi de Hongrie (r. 1095-1116)",
       "de": "König von Ungarn",
       "es": "Décimo Rey del Reino de Hungría y Rey del Reino de Croacia y Dalmacia",
       "pt": "político húngaro"
@@ -7390,7 +7396,8 @@
     "description": {
       "en": "Spanish friar",
       "it": "sacerdote spagnolo",
-      "fr": "religieux"
+      "fr": "religieux",
+      "de": "Mönch und Presbyter (1530–1604)"
     },
     "born": {
       "year": 1530,
@@ -7740,7 +7747,8 @@
     "wikipedia": {
       "en": "Eata of Hexham",
       "fr": "Eata de Hexham",
-      "de": "Eata von Hexham"
+      "de": "Eata von Hexham",
+      "pt": "Eata de Hexham"
     }
   },
   "Q95012": {
@@ -7995,6 +8003,7 @@
     "description": {
       "en": "German priest",
       "it": "prete e predicatore itinerante tedesco",
+      "fr": "saint",
       "de": "deutscher Priester und Einsiedler",
       "es": "santo alemán de la Iglesia católica"
     },
@@ -8148,7 +8157,7 @@
       "en": "Head of the Catholic Church from 352 to 366",
       "it": "36° vescovo di Roma e papa della Chiesa cattolica dal 352 al 366",
       "fr": "36e pape de l'Église catholique, de 352 à 366",
-      "de": "Papst",
+      "de": "Papst (352 - 366)",
       "es": "36.º papa de la Iglesia Católica",
       "pt": "36º Papa da Igreja Católica"
     },
@@ -9061,7 +9070,8 @@
       "en": "Italian Roman Catholic priest (1804-1884)",
       "it": "sacerdote italiano",
       "fr": "saint catholique",
-      "de": "Heiliger der Römisch-katholischen Kirche"
+      "de": "Heiliger der Römisch-katholischen Kirche",
+      "pt": "padroeiro do futebol e dos jogadores"
     },
     "born": {
       "year": 1804,
@@ -9189,7 +9199,7 @@
   },
   "Q115719": {
     "description": {
-      "en": "monk and priest",
+      "en": "Monk and priest (c. 689–c. 759)",
       "it": "monaco, abate e missionario svizzero",
       "fr": "moine du VIIIe siècle",
       "de": "Gründer und erster Abt des Klosters St. Gallen, Heiliger"
@@ -9255,7 +9265,7 @@
     "description": {
       "en": "Swiss nun (1825-1888)",
       "it": "religiosa svizzera (1825-1888)",
-      "de": "Ordensschwester, Generaloberin"
+      "de": "Ordensschwester, Generaloberin (1825-1888)"
     },
     "born": {
       "year": 1825,
@@ -9594,10 +9604,10 @@
   },
   "Q122553": {
     "description": {
-      "en": "King of England, Scotland, and Ireland (1630-1685)",
-      "it": "re d'Inghilterra, Scozia e Irlanda (r. 1660-1685)",
+      "en": "King of England, Scotland, and Ireland (1630–1685)",
+      "it": "re d'Inghilterra, Scozia e Irlanda (r. 1660–1685)",
       "fr": "roi d'Angleterre, d'Écosse et d'Irlande de 1660 à 1685",
-      "de": "König von Schottland, England und Irland (1630-1685)",
+      "de": "König von Schottland, England und Irland (1630–1685)",
       "es": "rey de Inglaterra, Escocia e Irlanda entre 1660 y 1685",
       "pt": "Rei da Inglaterra, Escócia e Irlanda (1660–1685)"
     },
@@ -10125,7 +10135,7 @@
       "it": "re di Sicilia (r. 1198-1250), sovrano del Sacro Romano Impero (r. 1215-1250), re di Gerusalemme (r. 1225-1250)",
       "fr": "empereur du Saint-Empire au XIIIe siècle",
       "de": "König von Sizilien, römisch-deutscher König und Kaiser",
-      "es": "Emperador del Sacro Imperio Romano Germánico y undécimo Rey del Reino de Jerusalén"
+      "es": "Rey de Sicilia, Rey de los Romanos y Emperador"
     },
     "born": {
       "year": 1194,
@@ -11349,7 +11359,7 @@
       "en": "Pioneer in anatomy and geology, bishop (1638–1686)",
       "it": "naturalista, geologo e anatomista danese",
       "fr": "anatomiste, géologue et prélat danois (1638-1686)",
-      "de": "dänischer Arzt, Anatom und Geologe",
+      "de": "dänischer Arzt, Anatom und Geologe  (1638-1686)  (1638-1686)",
       "es": "pionero en anatomía y geología y obispo católico danés (1638-1686)"
     },
     "born": {
@@ -11369,7 +11379,7 @@
       "license_url": null
     },
     "wikipedia": {
-      "en": "Nicolas Steno",
+      "en": "Niels Steensen",
       "it": "Niccolò Stenone",
       "fr": "Nicolas Sténon",
       "de": "Nicolaus Steno",
@@ -11577,10 +11587,10 @@
   },
   "Q153024": {
     "description": {
-      "en": "Italian Augustinian nun",
-      "it": "religiosa e santa italiana",
+      "en": "Italian Augustinian nun and Catholic saint",
+      "it": "monaca agostiniana e santa cattolica italiana",
       "fr": "sainte et mystique catholique italienne, avocate des « causes désespérées », augustinienne",
-      "de": "Nonne, Heilige",
+      "de": "italienische Augustinerin und katholische Heilige",
       "es": "religiosa agustina, mística y santa italiana de la Iglesia católica",
       "pt": "santa e mística católica italiana"
     },
@@ -11680,7 +11690,8 @@
       "it": "filosofo e teologo britannico",
       "fr": "clerc et théologien anglais, écrivant en latin",
       "de": "Gelehrter und Berater Karls des Großen",
-      "es": "teólogo, religioso, filósofo, gramático, matemático, erudito y pedagogo anglosajón"
+      "es": "teólogo, religioso, filósofo, gramático, matemático, erudito y pedagogo anglosajón",
+      "pt": "erudito, religioso, poeta e professor da Nortúmbria no século VIII"
     },
     "born": {
       "year": 740,
@@ -12280,8 +12291,8 @@
       "pt": "180º Papa da Igreja Católica"
     },
     "born": {
-      "year": 1195,
-      "precision": "year",
+      "year": 1190,
+      "precision": "century",
       "circa": false
     },
     "died": {
@@ -12338,7 +12349,7 @@
   },
   "Q160714": {
     "description": {
-      "en": "Anglo-Saxon monk, bishop and missionary (c.658–739)",
+      "en": "7th–8th-century Anglo-Saxon missionary bishop, Catholic saint, Apostle of the Frisians and first bishop of Utrecht",
       "it": "vescovo inglese",
       "fr": "évêque chrétien",
       "de": "angelsächsischer Missionar, der das Kloster Echternach gründete",
@@ -12608,7 +12619,7 @@
       "en": "pope",
       "it": "38° vescovo di Roma e papa della Chiesa cattolica dal 384 al 399",
       "fr": "38e pape de l'Église catholique, de 384 à 399",
-      "de": "Papst",
+      "de": "Papst (384 - 399)",
       "es": "38.º papa de la Iglesia Católica",
       "pt": "38º Papa da Igreja Católica"
     },
@@ -12673,7 +12684,7 @@
   },
   "Q161775": {
     "description": {
-      "en": "Deacon, martyr, and saint",
+      "en": "deacon, martyr, and saint",
       "it": "primo martire cristiano",
       "fr": "martyr chrétien",
       "de": "Diakon der Gemeinde von Jerusalem und erster christlicher Märtyrer",
@@ -13018,10 +13029,10 @@
       "circa": false
     },
     "image": {
-      "file": "Tavoletta paleocristiana con san mena, da alessandria d'egitto.JPG",
-      "author": "sailko",
-      "license": "CC BY 2.5",
-      "license_url": "https://creativecommons.org/licenses/by/2.5"
+      "file": "S.Menas by E.Lambardos (17th c.).jpg",
+      "author": "Emmanuel Lambardos",
+      "license": "Public domain",
+      "license_url": null
     },
     "wikipedia": {
       "en": "Menas of Egypt",
@@ -13698,7 +13709,8 @@
     "description": {
       "en": "French nun and nurse of New France (1632-1668)",
       "it": "religiosa francese",
-      "fr": "religieuse française"
+      "fr": "religieuse française",
+      "de": "Krankenpflegerin (1632–1668)"
     },
     "born": {
       "year": 1632,
@@ -14310,9 +14322,9 @@
       "pt": "139º Papa da Igreja Católica"
     },
     "born": {
-      "year": 938,
-      "precision": "year",
-      "circa": true
+      "year": 940,
+      "precision": "decade",
+      "circa": false
     },
     "died": {
       "year": 1003,
@@ -14434,6 +14446,7 @@
   "Q172480": {
     "description": {
       "en": "Armenian saint",
+      "it": "katholikos di Armenia",
       "fr": "patriarche de l'Église arménienne, saint",
       "de": "armenischer Geistlicher, Heiliger, Katholikos von Armenien",
       "es": "catolicós y santo de Armenia"
@@ -14920,7 +14933,7 @@
     "born": null,
     "died": null,
     "image": {
-      "file": "Léon Bonnat - Job.jpg",
+      "file": "Job, par Léon Bonnat.jpg",
       "author": "Léon Bonnat",
       "license": "Public domain",
       "license_url": null
@@ -15036,7 +15049,7 @@
       "it": "vescovo e santo italiano",
       "fr": "évêque catholique",
       "de": "Bischof von Vercelli",
-      "es": "obispo católico"
+      "es": "obispo católico italiano, venerado como santo por la Iglesia católica"
     },
     "born": {
       "year": 283,
@@ -15276,10 +15289,10 @@
       "circa": false
     },
     "image": {
-      "file": "Francisco de Zurbarán, Saint Lucy, c. 1625-1630, NGA 12209.jpg",
-      "author": "Francisco de Zurbarán",
-      "license": "CC0",
-      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+      "file": "Santa Lúcia de Siracusa.png",
+      "author": "Weiszflog Irmãos",
+      "license": "Public domain",
+      "license_url": null
     },
     "wikipedia": {
       "en": "Saint Lucy",
@@ -15293,6 +15306,7 @@
   "Q183254": {
     "description": {
       "en": "Roman Catholic bishop",
+      "fr": "évêque, saint",
       "de": "Bischof von Aquileia, Märtyrer, Heiliger"
     },
     "born": null,
@@ -15383,7 +15397,7 @@
   "Q183452": {
     "description": {
       "en": "Byzantine Emperor (425–491)",
-      "it": "imperatore romano d'Oriente (r. 474-491)",
+      "it": "imperatore romano d'Oriente (r. 474-475, 476-491)",
       "fr": "empereur byzantin de 474 à 491",
       "de": "oströmischer Kaiser von 474-491",
       "es": "Emperador romano de oriente (474-475, 476-491)"
@@ -16416,18 +16430,14 @@
   },
   "Q193507": {
     "description": {
-      "en": "saint in the Catholic and Orthodox church",
-      "it": "santo della Chiesa cattolica e della Chiesa ortodossa",
-      "fr": "saint catholique",
-      "de": "frühchristlicher Märtyrer und Heiliger",
-      "es": "santo mártir",
-      "pt": "Santo da Igreja Católica"
+      "en": "Legendary figure venerated by several Christian denominations as a martyr and saint",
+      "it": "Figura leggendaria venerata da diverse confessioni cristiane come martire e santo",
+      "fr": "Personnage légendaire vénéré par plusieurs confessions chrétiennes en tant que martyr et saint",
+      "de": "Legendäre Persönlichkeit, die von mehreren christlichen Konfessionen als Märtyrer und Heiliger verehrt wird",
+      "es": "Figura legendaria venerada por varias confesiones cristianas como mártir y santo",
+      "pt": "Figura lendária venerada por várias denominações cristãs como mártir e santo"
     },
-    "born": {
-      "year": 300,
-      "precision": "century",
-      "circa": false
-    },
+    "born": null,
     "died": {
       "year": 251,
       "precision": "year",
@@ -16650,7 +16660,7 @@
     "description": {
       "en": "pope",
       "it": "75° vescovo di Roma e papa della Chiesa cattolica dal 654 al 657",
-      "fr": "75e pape de l’Église catholique, de 654 à 657",
+      "fr": "auteur francophone",
       "de": "Papst",
       "es": "75.º papa de la Iglesia Católica",
       "pt": "75º Papa da Igreja Católica"
@@ -16784,7 +16794,7 @@
   },
   "Q200977": {
     "description": {
-      "en": "monk, priest and martyr in Egypt",
+      "en": "Christian monk, priest and martyr (c.330-405)",
       "it": "Monaco",
       "fr": "saint orthodoxe et copte",
       "de": "Einsiedler, Priester und Märtyrer",
@@ -16983,9 +16993,9 @@
   },
   "Q204891": {
     "description": {
-      "en": "Italian archbishop, canonized 2011",
-      "it": "arcivescovo cattolico italiano (1865-1931)",
-      "fr": "archevèque catholique italien",
+      "en": "Italian Roman Catholic bishop and saint, founder of the Xaverian Missionaries (1865-1931)",
+      "it": "arcivescovo, fondatore e santo cattolico italiano (1865-1931)",
+      "fr": "archevèque, fondateur et saint catholique italien (1865-1931)",
       "de": "italienischer römisch-katholischer Erzbischof",
       "es": "arzobispo católico italiano",
       "pt": "arcebispo católico italiano"
@@ -17284,7 +17294,7 @@
       "fr": "mère de Dieu : titre attribué à Marie dans les Églises d'Orient",
       "de": "Ehrentitel für Maria, die Mutter Jesu Christi",
       "es": "palabra griega arcaica para hacer referencia a María por su maternidad divina",
-      "pt": "título dado a Nossa Senhora"
+      "pt": "Mãe de Deus: título atribuído a Maria em algumas Igrejas Cristãs"
     },
     "born": null,
     "died": null,
@@ -17308,7 +17318,8 @@
       "en": "Irish monastic saint",
       "it": "abate irlandese",
       "fr": "un de ces saints moines du christianisme irlandais dont la légende a occulté l'histoire (vers 484-578)",
-      "de": "irischer Heiliger"
+      "de": "irischer Heiliger",
+      "es": "monje evangelizador irlandés del siglo VI"
     },
     "born": {
       "year": 486,
@@ -17373,6 +17384,7 @@
     "description": {
       "en": "Paraguayan priest (1596-1628)",
       "it": "missionario e gesuita spagnolo (1596-1628)",
+      "de": "spanischer Ordenspriester und Missionar (1596–1628)",
       "es": "Paraguayan sacerdote (1596-1628)",
       "pt": "jesuíta, missionário e mártir cristão"
     },
@@ -17670,9 +17682,9 @@
   },
   "Q216946": {
     "description": {
-      "en": "Italian Catholic prelate (1538–1584)",
-      "it": "arcivescovo e cardinale italiano, santo della Chiesa cattolica",
-      "fr": "évêque italien du XVIe siècle, cardinal de l'Église, saint",
+      "en": "Italian Roman Catholic prelate and saint (1538–1584)",
+      "it": "arcivescovo, cardinale e santo cattolico italiano (1538–1584)",
+      "fr": "archévêque, cardinal et saint catholique italien (1538–1584)",
       "de": "Erzbischof von Mailand, Kardinal und Heiliger der katholischen Kirche (1538–1584)",
       "es": "cardenal italiano (1538-1584) arzobispo de Milán, venerado como santo"
     },
@@ -17998,6 +18010,7 @@
     "description": {
       "en": "Catholic saint (1340-1393)",
       "it": "presbitero e santo ceco",
+      "fr": "saint catholique",
       "de": "römisch-katholischer Priester und Märtyrer (1340–1393)",
       "es": "religioso checo del s. XIV"
     },
@@ -18662,7 +18675,8 @@
       "it": "religiosa e santa ungherese",
       "fr": "sainte catholique",
       "de": "polnische Herzogin (1224-1292)",
-      "es": "Gran duquesa y Reina consorte de Polonia"
+      "es": "Gran duquesa y Reina consorte de Polonia",
+      "pt": "princesa e santa católica húngara"
     },
     "born": {
       "year": 1224,
@@ -19115,7 +19129,8 @@
       "license_url": null
     },
     "wikipedia": {
-      "en": "Elizabeth of Portugal",
+      "en": "Isabel of Aragon, Queen of Portugal",
+      "it": "Isabella d'Aragona (regina del Portogallo 1271)",
       "fr": "Élisabeth de Portugal",
       "de": "Elisabeth von Portugal",
       "es": "Isabel de Portugal (santa)",
@@ -19124,7 +19139,7 @@
   },
   "Q235863": {
     "description": {
-      "en": "Patron saint of Paris (c.419/422 - c.502/512)",
+      "en": "patron saint of Paris (c.419/422 - c.502/512)",
       "it": "santa francese del V secolo",
       "fr": "sainte française, patronne de la ville de Paris, du diocèse de Nanterre et des gendarmes",
       "de": "Jungfrau, Heilige Schutzpatronin von Paris",
@@ -19198,9 +19213,9 @@
       "pt": "religiosa da Igreja Católica"
     },
     "born": {
-      "year": 1868,
+      "year": 1869,
       "precision": "year",
-      "circa": false
+      "circa": true
     },
     "died": {
       "year": 1947,
@@ -19715,7 +19730,7 @@
   },
   "Q238983": {
     "description": {
-      "en": "Italian-American Catholic nun, misionary and saint (1850-1917)",
+      "en": "Italian-American Catholic nun, missionary and saint (1850-1917)",
       "it": "religiosa e missionaria italiana, santa della Chiesa cattolica",
       "de": "italienischstämmige US-amerikanische Heilige und Schutzpatronin der Auswanderer Italiens",
       "es": "religiosa ítaloestadounidense, santa de la Iglesia Católica",
@@ -19811,7 +19826,7 @@
   "Q239122": {
     "description": {
       "en": "Italian saint (1878-1903)",
-      "it": "santa italiana",
+      "it": "santa italiana (1878-1903)",
       "fr": "sainte catholique",
       "de": "italienische Heilige und Mystikerin",
       "es": "Santa pasionista italiana",
@@ -21198,6 +21213,7 @@
     "description": {
       "en": "Christian saint and martyr",
       "it": "santi cristiani",
+      "fr": "sainte romaine qui subit le martyre avec ses sept fils",
       "de": "christliche Märtyrin, Heilige",
       "es": "Santa y Mártir cristiana"
     },
@@ -21452,6 +21468,7 @@
       "en": "Byzantine saint",
       "it": "monaco bizantino",
       "fr": "moine byzantin",
+      "de": "Kirchenamtsträger und Mönch (760–824)",
       "es": "monje bizantino (760-824)"
     },
     "born": {
@@ -21767,7 +21784,7 @@
     "description": {
       "en": "Christian saint",
       "it": "badessa e santa franca",
-      "fr": "sainte catholique",
+      "fr": "Arustocrate et abbesse carolingienne",
       "de": "Tochter des fränkischen Hausmeiers Pippins des Älteren, Stammmütter der Karolinger"
     },
     "born": {
@@ -21801,7 +21818,7 @@
       "it": "santa romana",
       "fr": "sainte chrétienne",
       "de": "Märtyrin und Heilige",
-      "es": "santa"
+      "es": "aristócrata romana convertida al cristianismo"
     },
     "born": {
       "year": 325,
@@ -21861,7 +21878,7 @@
     "description": {
       "en": "French Catholic Religious Sister and missionary in the United States",
       "it": "religiosa e santa francese",
-      "fr": "religieuse française, partie aux USA, canonisée",
+      "fr": "religieuse française, partie aux États-Unis, canonisée",
       "de": "französische Nonne, Missionarin und Heilige"
     },
     "born": {
@@ -22618,10 +22635,10 @@
       "circa": false
     },
     "image": {
-      "file": "Liguori.jpg",
-      "author": "www.introibo.fr",
-      "license": "CC BY-SA 3.0",
-      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/"
+      "file": "AlphonsusLiguori.jpg",
+      "author": "N.N.",
+      "license": "Public domain",
+      "license_url": null
     },
     "wikipedia": {
       "en": "Alphonsus Liguori",
@@ -22690,7 +22707,7 @@
     "wikipedia": {
       "en": "Saint Lea",
       "it": "Lea di Roma",
-      "fr": "Sainte Léa",
+      "fr": "Léa de Rome",
       "de": "Lea von Rom",
       "es": "Lea de Roma"
     }
@@ -23111,7 +23128,8 @@
   "Q281427": {
     "description": {
       "en": "Maltese beatified nun (1806–1855)",
-      "it": "religiosa italiana naturalizzata maltese"
+      "it": "religiosa italiana naturalizzata maltese",
+      "de": "Mystikerin und Nonne (1806–1855)"
     },
     "born": {
       "year": 1806,
@@ -23173,6 +23191,7 @@
     "description": {
       "en": "Umayyad caliph",
       "it": "califfo della dinastia omayyade",
+      "fr": "calife omeyyade du début du VIIIe siècle",
       "de": "Kalif der Umayyaden",
       "es": "califa omeya"
     },
@@ -23589,7 +23608,7 @@
       "en": "Frankish noble",
       "it": "santa e monaca tedesca",
       "de": "Mitbegründerin des Klosters Echternach",
-      "es": "noble y santa católica"
+      "es": "noble y santa católica del pueblo franco"
     },
     "born": {
       "year": 700,
@@ -23858,8 +23877,8 @@
       "circa": false
     },
     "image": {
-      "file": "Santa Lutgarda-Goya.JPG",
-      "author": "Francisco Goya",
+      "file": "Gaspar de Crayer - Christ appearing to Saint Lutgarde.jpg",
+      "author": "Gaspar de Crayer",
       "license": "Public domain",
       "license_url": null
     },
@@ -25186,7 +25205,7 @@
     "wikipedia": {
       "en": "Saint Casimir",
       "it": "Casimiro di Cracovia",
-      "fr": "Saint Casimir",
+      "fr": "Casimir Jagellon",
       "de": "Kasimir (Heiliger)",
       "es": "Casimiro el Santo",
       "pt": "Casimiro de Cracóvia"
@@ -25532,8 +25551,8 @@
       "es": "rey de los visigodos"
     },
     "born": {
-      "year": 559,
-      "precision": "year",
+      "year": 560,
+      "precision": "decade",
       "circa": false
     },
     "died": {
@@ -26752,7 +26771,7 @@
   },
   "Q318974": {
     "description": {
-      "en": "saint and martyr",
+      "en": "3th-century Hispano-Roman deacon and martyr, Catholic saint, martyred at Valencia during Diocletian’s persecution",
       "it": "diacono, martire e santo spagnolo",
       "fr": "saint et martyr chrétien",
       "de": "Diakon und Märtyrer",
@@ -27654,7 +27673,7 @@
     },
     "wikipedia": {
       "en": "John the Evangelist",
-      "it": "Giovanni evangelista",
+      "it": "Giovanni (evangelista)",
       "fr": "Jean l'Évangéliste",
       "de": "Johannes (Evangelist)",
       "es": "Juan el Evangelista",
@@ -27719,6 +27738,7 @@
     },
     "wikipedia": {
       "en": "Abraham Kidunaia",
+      "fr": "Abraham Kidunaia",
       "de": "Abraham von Kiduna"
     }
   },
@@ -27791,7 +27811,7 @@
       "en": "Lebanese Maronite monk and saint (1828–1898)",
       "it": "monaco e presbitero libanese (1828–1898)",
       "fr": "prêtre et moine-ermite libanais de l'Église maronite, canonisé saint catholique",
-      "de": "Mönch und Heiliger der katholischen Kirche",
+      "de": "Mönch und Heiliger der römisch-katholischen Kirche (1828–1898)",
       "es": "santo Maronita Libanés"
     },
     "born": {
@@ -28740,7 +28760,6 @@
       "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     "wikipedia": {
-      "en": "Séverin of Paris",
       "it": "Severino di Parigi",
       "fr": "Séverin de Paris",
       "de": "Severinus von Paris"
@@ -30535,7 +30554,7 @@
   },
   "Q374056": {
     "description": {
-      "en": "Portuguese nobleman",
+      "en": "14th to 15th-century Portuguese military commander and Carmelite friar, Catholic saint, Constable of Portugal",
       "it": "militare e religioso portoghese",
       "fr": "noble portugais",
       "de": "portugiesischer Heerführer und Karmelit, Laienbruder und Seliger",
@@ -31572,6 +31591,7 @@
   "Q390480": {
     "description": {
       "en": "Christian saint and martyr",
+      "it": "santa martire cristiana",
       "de": "Märtyrerin"
     },
     "born": {
@@ -32126,6 +32146,7 @@
     "description": {
       "en": "catholic saint",
       "it": "monaca tedesca",
+      "fr": "sainte",
       "de": "Schweizer Heilige"
     },
     "born": {
@@ -32338,7 +32359,8 @@
       "it": "imperatore vietnamita (1791–1841)",
       "fr": "deuxième empereur de la dynastie des Nguyễn du Vietnam (1791–1841)",
       "de": "Kaiser der vietnamesischen Nguyễn-Dynastie",
-      "es": "Segundo emperador de la dinastía Nguyễn de Vietnam (1791–1841)"
+      "es": "Segundo emperador de la dinastía Nguyễn de Vietnam (1791–1841)",
+      "pt": "segundo imperador da dinastia Nguyễn na história do Vietnã (1820 – 1841)"
     },
     "born": {
       "year": 1791,
@@ -32361,7 +32383,8 @@
       "it": "Minh Mạng",
       "fr": "Minh Mạng",
       "de": "Minh Mạng",
-      "es": "Minh Mạng"
+      "es": "Minh Mạng",
+      "pt": "Minh Mạng"
     }
   },
   "Q434424": {
@@ -33700,7 +33723,7 @@
       "en": "Noble and Religious of the Good Shepherd, best known for having influenced Pope Leo XIII to make the consecration of the world to the Sacred Heart of Jesus. (1863–1899)",
       "it": "religiosa tedesca",
       "fr": "religieuse du Bon-Pasteur",
-      "de": "Schwestern vom Guten Hirten",
+      "de": "deutsche Ordensschwester, römisch-katholische Selige",
       "es": "religiosa y noble alemana perteneciente a la orden del Buen Pastor",
       "pt": "religiosa do Bom Pastor"
     },
@@ -33764,6 +33787,7 @@
   "Q442290": {
     "description": {
       "en": "Scottish hermit and martyr (died c. 645)",
+      "fr": "saint",
       "de": "Heiliger"
     },
     "born": {
@@ -34033,6 +34057,7 @@
   "Q444949": {
     "description": {
       "en": "German saint",
+      "fr": "sainte",
       "de": "Heilige"
     },
     "born": {
@@ -36720,6 +36745,7 @@
     "description": {
       "en": "Syro-Malabar Catholic Franciscan Religious Sister",
       "it": "religiosa indiana",
+      "fr": "religieuse indienne (1910-1943)",
       "de": "indische Ordensschwester"
     },
     "born": {
@@ -36940,7 +36966,8 @@
       "en": "Vietnamese emperor (1829–1883)",
       "it": "quarto imperatore del Vietnam (1829-1883)",
       "fr": "empereur vietnamien",
-      "de": "vietnamesischer Kaiser, vierter Kaiser der Nguyễn-Dynastie (1847–1883)"
+      "de": "vietnamesischer Kaiser, vierter Kaiser der Nguyễn-Dynastie (1847–1883)",
+      "pt": "quarto imperador da dinastia Nguyễn na história do Vietnã (1847 – 1883)"
     },
     "born": {
       "year": 1829,
@@ -37100,6 +37127,7 @@
     "description": {
       "en": "Russian saint",
       "it": "missionario, vescovo ortodosso e santo russo",
+      "fr": "saint orthodoxe",
       "de": "Bischof von Klein-Perm",
       "es": "obispo ruso (1340-1396), venerado como santo"
     },
@@ -37737,7 +37765,7 @@
   },
   "Q470855": {
     "description": {
-      "en": "Italian saint and mystic",
+      "en": "Italian saint and mystic (1245–1305)",
       "it": "religioso e presbitero italiano",
       "fr": "moine augustin, saint catholique",
       "de": "Mönch und Prediger",
@@ -38388,6 +38416,7 @@
     "description": {
       "en": "Vietnamese Catholic martyr (1795–1839)",
       "it": "presbitero vietnamita",
+      "fr": "prêtre catholique vietnamien",
       "de": "vietnamesischer katholischer Priester"
     },
     "born": {
@@ -38902,6 +38931,7 @@
     "description": {
       "en": "Redemptorist, saint of the Catholic Church (1751–1820)",
       "it": "redentorista, santo della Chiesa cattolica (1751–1820)",
+      "fr": "Prêtre tchèque influent à Vienne (Autriche)",
       "de": "österreichischer Prediger, Mitglied im Orden der Redemptoristen, Stadtpatron von Wien",
       "es": "Patrón de la ciudad de Viena y de los panaderos"
     },
@@ -39693,9 +39723,9 @@
   },
   "Q521405": {
     "description": {
-      "en": "Italian Roman Catholic bishop and saint (1789 –   1846)",
-      "it": "vescovo e santo cattolico italiano (1789 –   1846)",
-      "fr": "évêque et saint catholique italien (1789 – 1846)",
+      "en": "Italian Roman Catholic bishop and saint (1789–1846)",
+      "it": "vescovo e santo cattolico italiano (1789-1846)",
+      "fr": "évêque et saint catholique italien (1789-1846)",
       "de": "italienischer Bischof, Ordensgründer und Heiliger",
       "es": "obispo italiano"
     },
@@ -39817,7 +39847,6 @@
       "it": "Eusebia Palomino Yenes",
       "fr": "Eusebia Palomino Yenes",
       "de": "Eusebia Palomino Yenes",
-      "es": "Eusebia Palomino Yenes",
       "pt": "Eusebia Palomino Yenes"
     }
   },
@@ -39825,6 +39854,7 @@
     "description": {
       "en": "Roman Catholic Saint",
       "it": "vescovo e santo italiano",
+      "fr": "premier évêque de Pavie",
       "de": "legendärer Bischof von Pavia"
     },
     "born": {
@@ -40311,7 +40341,8 @@
     "description": {
       "en": "French presbyter",
       "it": "sacerdote francese",
-      "fr": "prêtre catholique et martyr"
+      "fr": "prêtre catholique et martyr",
+      "de": "französischer katholischer Priester (1709–1794)"
     },
     "born": {
       "year": 1709,
@@ -40437,7 +40468,7 @@
     "description": {
       "en": "Frankish Count of Treves who became Archbishop of Treves and Bishop or Laon and Reims.",
       "it": "vescovo franco",
-      "fr": "comte de trêves",
+      "fr": "comte de Trèves, archevêque de Trèves",
       "de": "Klostergründer in Mettlach und Bischof in Trier, Reims und Laon",
       "es": "arzobispo de Tréveris"
     },
@@ -40861,7 +40892,7 @@
     },
     "wikipedia": {
       "en": "Ursus of Solothurn",
-      "it": "Urso (martire legione tebana)",
+      "it": "Urso e Vittore",
       "fr": "Ours de Soleure",
       "de": "Ursus von Solothurn",
       "pt": "Urso de Soleura"
@@ -40932,7 +40963,7 @@
     "description": {
       "en": "apostle of the British Kingdom of Strathclyde in the late 6th century",
       "it": "vescovo e santo scozzese",
-      "fr": "apôtre du royaume de Strathclyde",
+      "fr": "saint patron de la ville de Glasgow ainsi que de l'Écosse ; considéré comme le premier évêque de Glasgow",
       "de": "Patron der Stadt Glasgow sowie Schottlands; gilt als erster Bischof Glasgows",
       "es": "apóstol del reino britano de Strathclyde, santo patrón y fundador de la ciudad de Glasgow, Escocia"
     },
@@ -41074,7 +41105,7 @@
       "it": "presbitero e santo italiano (1872-1940)",
       "fr": "saint et prêtre catholique italien, fondateur d'un ordre religieux",
       "de": "italienischer Priester, der heiliggesprochen wurde",
-      "es": "sacedorte italiano, defensor social y fundador religioso"
+      "es": "sacerdote, defensor social y fundador religioso italiano (1872-1940)"
     },
     "born": {
       "year": 1872,
@@ -41158,7 +41189,7 @@
   },
   "Q550505": {
     "description": {
-      "en": "Bishop of Paris",
+      "en": "bishop of Paris",
       "it": "vescovo di Parigi",
       "fr": "homme d'Église de l'époque mérovingienne, saint",
       "de": "Heiliger, Priester, Kirchen- und Klostergründer"
@@ -41488,7 +41519,7 @@
       "it": "vescovo cattolico armeno",
       "fr": "saint, évêque de Tongres",
       "de": "Bischof von Tongeren (4. Jh.), sog. Eisheiliger",
-      "es": "santo",
+      "es": "obispo armenio del siglo IV, venerado como santo por la Iglesia católica, la Iglesia ortodoxa y la Comunión anglicana",
       "pt": "Santo católico e ortodoxo Oriental"
     },
     "born": {
@@ -41512,6 +41543,7 @@
       "it": "Servazio di Tongres",
       "fr": "Servais de Tongres",
       "de": "Servatius von Tongern",
+      "es": "Servacio de Tongres",
       "pt": "Servácio de Tongeren"
     }
   },
@@ -42662,7 +42694,8 @@
     "description": {
       "en": "Italian religious sister",
       "it": "religiosa italiana",
-      "fr": "religieuse italienne"
+      "fr": "religieuse italienne",
+      "de": "Nonne (1801–1857)"
     },
     "born": {
       "year": 1801,
@@ -42985,7 +43018,8 @@
   "Q590001": {
     "description": {
       "en": "Benedictine abbot",
-      "it": "abate e santo"
+      "it": "abate e santo",
+      "de": "französischer Ordensangehöriger (–1095)"
     },
     "born": {
       "year": 1020,
@@ -43273,9 +43307,14 @@
       "en": "Spanish priest",
       "it": "arcivescovo cattolico spagnolo",
       "fr": "archevêque de Tolède",
-      "de": "spanischer Priester"
+      "de": "spanischer Priester",
+      "es": "obispo, escritor y santo de la Iglesia católica de la Hispania visigoda"
     },
-    "born": null,
+    "born": {
+      "year": 600,
+      "precision": "century",
+      "circa": false
+    },
     "died": {
       "year": 657,
       "precision": "year",
@@ -43322,6 +43361,7 @@
     "description": {
       "en": "French missionary (1829–1861)",
       "it": "sacerdote e missionario francese",
+      "de": "französischer Missionar und katholischer Priester (1829–1861)",
       "es": "misionero francés"
     },
     "born": {
@@ -43427,7 +43467,8 @@
   "Q601185": {
     "description": {
       "en": "Italian religious (1778–1866)",
-      "it": "religioso italiano"
+      "it": "religioso italiano",
+      "de": "Ordensangehöriger und Mönch (1778–1866)"
     },
     "born": {
       "year": 1778,
@@ -43765,6 +43806,8 @@
     "description": {
       "en": "Italian nun",
       "it": "religiosa italiana",
+      "fr": "bienheureuse",
+      "de": "Nonne und Ordensangehörige (1255–1280)",
       "es": "religiosa italiana"
     },
     "born": {
@@ -44081,7 +44124,7 @@
       "circa": true
     },
     "died": {
-      "year": 549,
+      "year": 548,
       "precision": "year",
       "circa": false
     },
@@ -44240,7 +44283,8 @@
   "Q629561": {
     "description": {
       "en": "Polish Catholic priest, blessed of the Catholic Church (1888−1942)",
-      "it": "sacerdote cattolico polacco, beato della Chiesa cattolica (1888−1942)"
+      "it": "sacerdote cattolico polacco, beato della Chiesa cattolica (1888−1942)",
+      "de": "polnischer Kanoniker und katholischer Priester (1888–1942)"
     },
     "born": {
       "year": 1888,
@@ -44964,7 +45008,7 @@
     },
     "wikipedia": {
       "en": "Viktor of Xanten",
-      "it": "Vittore di Xanten",
+      "it": "Vittore e Malloso",
       "fr": "Victor de Xanten",
       "de": "Viktor von Xanten",
       "es": "Víctor de Xanten",
@@ -45101,7 +45145,8 @@
   "Q654525": {
     "description": {
       "en": "English Brigittine monk and Roman Catholic Martyr",
-      "it": "monaco brigidino e martire cattolico inglese"
+      "it": "monaco brigidino e martire cattolico inglese",
+      "de": "Mönch (1492–1535)"
     },
     "born": {
       "year": 1492,
@@ -45499,7 +45544,8 @@
     "description": {
       "en": "Bishop of Nola and saint",
       "it": "primo vescovo di Nola",
-      "fr": "évêque de Nole"
+      "fr": "évêque de Nole",
+      "de": "Bischof (–95)"
     },
     "born": null,
     "died": {
@@ -45551,7 +45597,8 @@
   "Q666061": {
     "description": {
       "en": "Dominican friar venerated as a saint and martyr by the Roman Catholic Church",
-      "it": "religioso e missionario vietnamita"
+      "it": "religioso e missionario vietnamita",
+      "de": "katholischer Priester (1732–1773)"
     },
     "born": {
       "year": 1732,
@@ -45611,7 +45658,8 @@
     "description": {
       "en": "Christian martyr",
       "it": "martire",
-      "fr": "diacre"
+      "fr": "diacre",
+      "de": "Diakon (–305)"
     },
     "born": {
       "year": 250,
@@ -45799,12 +45847,12 @@
       "pt": "personagem bíblico"
     },
     "born": {
-      "year": -1851,
+      "year": -1896,
       "precision": "year",
       "circa": false
     },
     "died": {
-      "year": -1671,
+      "year": -1886,
       "precision": "year",
       "circa": false
     },
@@ -45986,7 +46034,8 @@
   "Q678498": {
     "description": {
       "en": "English martyr",
-      "it": "sacerdote e martire inglese"
+      "it": "sacerdote e martire inglese",
+      "de": "katholischer Priester (1636–1679)"
     },
     "born": {
       "year": 1636,
@@ -46596,7 +46645,8 @@
       "en": "German saint",
       "it": "monaco e missionario spagnolo",
       "fr": "moine et missionnaire du Haut Moyen Âge",
-      "de": "Klostergründer und Heiliger"
+      "de": "Klostergründer und Heiliger",
+      "es": "monje nómada perteneciente a la orden benedictina"
     },
     "born": {
       "year": 670,
@@ -49085,7 +49135,7 @@
   },
   "Q738752": {
     "description": {
-      "en": "Patriarch of Alexandria from 282 to 300",
+      "en": "Egyptian priest (0300-0300)",
       "it": "vescovo e santo egiziano",
       "fr": "patriarche d'Alexandrie",
       "de": "Bischof von Alexandria"
@@ -50347,7 +50397,6 @@
     "description": {
       "en": "Bishop of Aquileia",
       "it": "vescovo di Aquileia",
-      "fr": "évêque et saint catholique",
       "de": "Bischof von Aquileia"
     },
     "born": {
@@ -50602,7 +50651,7 @@
     "description": {
       "en": "Hermit, abbot, and bishop",
       "it": "vescovo e santo franco",
-      "fr": "évêque de Chartres et saint catholique de la France du VIe siècle",
+      "fr": "évêque de Chartres et saint catholique de la France du 6e siècle",
       "de": "Abt, Bischof von Chartres, Heiliger",
       "es": "obispo de Chartres y santo católico de la Francia del siglo VI"
     },
@@ -52679,9 +52728,7 @@
     }
   },
   "Q929602": {
-    "description": {
-      "fr": "prêtre jésuite français"
-    },
+    "description": {},
     "born": {
       "year": 1726,
       "precision": "year",
@@ -53690,7 +53737,6 @@
     "description": {
       "en": "male human biblical figure in Colossians 1:7, observer of the apostle Paul",
       "it": "vescovo",
-      "fr": "compagnon de Paul de Tarse",
       "de": "Gründer der frühchristlichen Gemeinde in Kolossai, an die sich der Kolosserbrief richtet, Bischof von Kolossai",
       "es": "predicador cristiano"
     },
@@ -54085,7 +54131,6 @@
   "Q965979": {
     "description": {
       "en": "Spanish saint",
-      "fr": "saint",
       "de": "legendärer früher Bischof in Spanien",
       "es": "varón apostólico y santo español"
     },
@@ -55582,7 +55627,6 @@
   "Q1074474": {
     "description": {
       "en": "Christian martyr",
-      "it": "santa martire cristiana",
       "de": "Märtyrerin"
     },
     "born": {
@@ -56433,8 +56477,7 @@
     "description": {
       "en": "Calabrian abbot",
       "it": "abate italiano",
-      "de": "Mönch (815–915)",
-      "es": "sacerdote y abad, uno de los fundadores del monacato greco-italiano"
+      "de": "Mönch (815–915)"
     },
     "born": {
       "year": 815,
@@ -57068,8 +57111,7 @@
     "description": {
       "en": "Benedictine monk",
       "it": "monaco italiano",
-      "fr": "religieux italien du Moyen-âge",
-      "de": "Mönch (1070–1139)"
+      "fr": "religieux italien du Moyen-âge"
     },
     "born": {
       "year": 1070,
@@ -57961,7 +58003,6 @@
       "en": "Bishop of Narni",
       "it": "vescovo italiano",
       "fr": "évêque de Narni",
-      "de": "katholischer Priester und katholischer Bischof (–558)",
       "es": "Obispo de la localidad de Narni entre los años 537 y 558"
     },
     "born": {
@@ -58483,12 +58524,7 @@
     },
     "born": null,
     "died": null,
-    "image": {
-      "file": "Portret van Macedonius Macedonius (titel op object) Historie der Kerken en ketteren (..) tot aan het jaar onses Heeren 1688 (serietitel), RP-P-1908-4478.jpg",
-      "author": "Rijksmuseum",
-      "license": "CC0",
-      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
-    },
+    "image": null,
     "wikipedia": {
       "en": "Macedonius I of Constantinople",
       "it": "Macedonio I",
@@ -58668,11 +58704,11 @@
   },
   "Q1269091": {
     "description": {
-      "en": "Welsh saint who settled down in Brittany (c. C.E. 485 — c. 565)",
+      "en": "Welsh saint who settled down in Brittany (c. C.E.485 — c. 565)",
       "it": "vescovo gallese",
       "fr": "un des sept saints fondateurs de Bretagne",
       "de": "bretonischer Heiliger um 500",
-      "es": "santo galés que se estableció en Bretaña (c. 485 - c. 565)"
+      "es": "Santa galesa que se estableció en Bretaña (c. 485 - c. 565)"
     },
     "born": {
       "year": 490,
@@ -60218,7 +60254,7 @@
   },
   "Q1314431": {
     "description": {
-      "en": "Mercian princess and abbess; patron saint of Oxford",
+      "en": "Anglo-Saxon noble and patron saint of Oxford, England",
       "de": "englische Äbtissin und Heilige"
     },
     "born": {
@@ -60238,7 +60274,7 @@
       "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     "wikipedia": {
-      "en": "Fritheswith",
+      "en": "Frithuswith",
       "it": "Fridesvida",
       "fr": "Frithuswith",
       "de": "Frideswida",
@@ -60615,8 +60651,7 @@
     },
     "image": null,
     "wikipedia": {
-      "de": "Engelbert Kolland",
-      "pt": "Engelbert Kolland"
+      "de": "Engelbert Kolland"
     }
   },
   "Q1342625": {
@@ -60946,7 +60981,7 @@
       "en": "Spanish saint (1812–1875)",
       "it": "presbitero spagnolo",
       "de": "spanischer Ordensgründer und heiliger der römisch-katholischen Kirche",
-      "es": "sacerdote y santo español"
+      "es": "24 de abril 1875"
     },
     "born": {
       "year": 1812,
@@ -61601,7 +61636,6 @@
   "Q1372209": {
     "description": {
       "en": "Bishop of Orleans",
-      "fr": "Évêque d'Orléans du VIIIe siècle",
       "de": "Bischof von Orléans"
     },
     "born": {
@@ -62320,7 +62354,8 @@
   },
   "Q1391756": {
     "description": {
-      "en": "Bishop of Aquileia",
+      "en": "bishop of Aquileia",
+      "it": "vescovo di Aquileia, vissuto tra il III e il IV secolo d.c.",
       "fr": "évêque d'Aquilée, martyr et saint chrétien",
       "de": "Heiliger"
     },
@@ -62349,7 +62384,7 @@
   },
   "Q1392380": {
     "description": {
-      "en": "Roman Catholic cardinal",
+      "en": "Roman Catholic cardinal (1166–1192)",
       "it": "vescovo cattolico, cardinale e santo belga (1166-1192)",
       "fr": "prélat catholique",
       "de": "Kardinal und Bischof von Lüttich",
@@ -62821,7 +62856,8 @@
     "description": {
       "en": "bizantine saint",
       "it": "santo venerato dalla chiesa cattolica",
-      "fr": "saint chrétien"
+      "fr": "saint chrétien",
+      "de": "Einsiedler (1075–1094)"
     },
     "born": {
       "year": 1075,
@@ -62908,7 +62944,8 @@
     "description": {
       "en": "Christian saint",
       "it": "monaco e santo italiano",
-      "fr": "saint chrétien"
+      "fr": "saint chrétien",
+      "de": "Mönch und Asket (900–990)"
     },
     "born": {
       "year": 900,
@@ -63077,7 +63114,8 @@
   "Q1410878": {
     "description": {
       "en": "Bishop of Milan",
-      "it": "vescovo e santo italiano"
+      "it": "vescovo e santo italiano",
+      "fr": "saint"
     },
     "born": {
       "year": 201,
@@ -63269,6 +63307,7 @@
       "en": "Italian priest and saint (1839–1910)",
       "it": "sacerdote e santo italiano",
       "fr": "prêtre et saint italien",
+      "de": "Presbyter (1839–1910)",
       "es": "sacerdote italiano"
     },
     "born": {
@@ -64435,7 +64474,8 @@
   "Q1619501": {
     "description": {
       "it": "santo e vescovo italiano",
-      "fr": "martyr et saint chrétien"
+      "fr": "martyr et saint chrétien",
+      "de": "Bischof (–250)"
     },
     "born": {
       "year": 201,
@@ -64635,10 +64675,10 @@
       "circa": false
     },
     "image": {
-      "file": "Saint Umbeline - Portugal - 17th century - wood.JPG",
-      "author": "José Luiz",
-      "license": "CC BY-SA 3.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+      "file": "Stamboom s. Humbelindis - Marienlof 06.jpg",
+      "author": "Unknown author",
+      "license": "Public domain",
+      "license_url": null
     },
     "wikipedia": {
       "en": "Humbeline of Jully",
@@ -65528,6 +65568,7 @@
     "description": {
       "en": "Italian Roman Catholic mystic (1774–1825)",
       "it": "mistica cattolica romana italiana (1774-1825)",
+      "de": "Nonne (1774–1825)",
       "es": "mística católica italiana"
     },
     "born": {
@@ -65587,6 +65628,7 @@
       "en": "Beatified Italian nun",
       "it": "religiosa italiana, beata",
       "fr": "religieuse italienne (1562 – 1617)",
+      "de": "Nonne und Ordensgründerin (1562–1617)",
       "pt": "freira italiana"
     },
     "born": {
@@ -65617,6 +65659,7 @@
     "description": {
       "en": "human biblical figure in Luke 2:36-38",
       "it": "profetessa che compare nel Vangelo secondo Luca",
+      "fr": "personnage féminin du Nouveau Testament",
       "de": "Prophetin im Neuen Testament",
       "pt": "personagem bíblica mencionada no Evangelho de Lucas"
     },
@@ -65648,7 +65691,8 @@
   "Q1774929": {
     "description": {
       "en": "Roman catholic saint",
-      "it": "santo venerato dalla Chiesa cattolica"
+      "it": "santo venerato dalla Chiesa cattolica",
+      "de": "Priester (–212)"
     },
     "born": {
       "year": 101,
@@ -65767,6 +65811,7 @@
   },
   "Q1801999": {
     "description": {
+      "en": "7th-century Christian hermit venerated in the Ortenau",
       "de": "Einsiedler, Mönch und Heiliger"
     },
     "born": null,
@@ -65782,6 +65827,7 @@
       "license_url": null
     },
     "wikipedia": {
+      "en": "Landelin of Ettenheimmünster",
       "fr": "Landelin d'Ettenheimmünster",
       "de": "Landelin von Ettenheimmünster"
     }
@@ -65837,7 +65883,8 @@
     "description": {
       "en": "Franciscan friar and priest (1838-1916)",
       "it": "religioso francese",
-      "fr": "prêtre franciscain, bienheureux"
+      "fr": "prêtre franciscain, bienheureux",
+      "de": "französischer katholischer Priester (1838–1916)"
     },
     "born": {
       "year": 1838,
@@ -66042,6 +66089,7 @@
       "en": "French archbishop",
       "it": "vescovo",
       "fr": "évêque d'Arles",
+      "de": "Erzbischof (–502)",
       "es": "arzobispo francés"
     },
     "born": {
@@ -66065,6 +66113,7 @@
       "en": "Frankish bishop and saint (456-532)",
       "it": "vescovo franco (456-532)",
       "fr": "évêque et saint franc (456-532)",
+      "de": "Schriftsteller und Presbyter (456–532)",
       "es": "obispo franco (456-532)"
     },
     "born": {
@@ -66257,7 +66306,8 @@
   "Q1868144": {
     "description": {
       "en": "Italian presbyter",
-      "it": "presbitero e missionario italiano"
+      "it": "presbitero e missionario italiano",
+      "de": "Missionar und katholischer Priester (1760–1816)"
     },
     "born": {
       "year": 1760,
@@ -66286,6 +66336,7 @@
   "Q1872819": {
     "description": {
       "en": "Catholic priest, missionary and saint",
+      "fr": "saint",
       "de": "Priester und Missionar"
     },
     "born": {
@@ -66919,7 +66970,8 @@
   "Q1919844": {
     "description": {
       "en": "Roman Catholic bishop and saint",
-      "it": "vescovo francese"
+      "it": "vescovo francese",
+      "de": "katholischer Priester und Bischof (–475)"
     },
     "born": {
       "year": 401,
@@ -66973,7 +67025,8 @@
   },
   "Q1925216": {
     "description": {
-      "en": "Christian Hispano-Roman clergyman (died 259)"
+      "en": "Christian Hispano-Roman clergyman (died 259)",
+      "de": "katholischer Diakon (–259)"
     },
     "born": {
       "year": 200,
@@ -67244,7 +67297,8 @@
     "description": {
       "en": "Friar Minor (1828–1905)",
       "it": "francescano belga",
-      "fr": "prêtre belge"
+      "fr": "prêtre belge",
+      "de": "belgischer katholischer Priester (1828–1905)"
     },
     "born": {
       "year": 1828,
@@ -67275,6 +67329,7 @@
       "en": "abbot and saint",
       "it": "abate franco",
       "fr": "abbé de Saint-Omer, saint",
+      "de": "Historiker und Mönch (615–698)",
       "es": "abad de Saint-Omer, santo católico"
     },
     "born": {
@@ -67456,7 +67511,8 @@
     "description": {
       "en": "Bishop of Novara",
       "it": "vescovo e santo italiano",
-      "fr": "évêque de Novare"
+      "fr": "évêque de Novare",
+      "de": "katholischer Priester (327–418)"
     },
     "born": {
       "year": 327,
@@ -67877,7 +67933,8 @@
     "description": {
       "en": "French presbyter (1762-1843)",
       "it": "sacerdote francese",
-      "fr": "prêtre français"
+      "fr": "prêtre français",
+      "de": "französischer Pädagoge und Presbyter (1762–1843)"
     },
     "born": {
       "year": 1762,
@@ -67905,7 +67962,8 @@
   "Q2016928": {
     "description": {
       "en": "Italian Dominican friar and blessed",
-      "it": "presbitero, religioso e beato italiano"
+      "it": "presbitero, religioso e beato italiano",
+      "de": "Ordensangehöriger und Presbyter (1430–1493)"
     },
     "born": {
       "year": 1430,
@@ -68307,7 +68365,8 @@
   },
   "Q2043452": {
     "description": {
-      "en": "French Roman Catholic missionary to Vietnam (1824-1852)"
+      "en": "French Roman Catholic missionary to Vietnam (1824-1852)",
+      "de": "französischer Missionar und katholischer Priester (1824–1852)"
     },
     "born": {
       "year": 1824,
@@ -68849,7 +68908,8 @@
   },
   "Q2061588": {
     "description": {
-      "en": "French missionary, martyr, saint of the Catholic Church (1839–1866)"
+      "en": "French missionary, martyr, saint of the Catholic Church (1839–1866)",
+      "de": "französischer Missionar und katholischer Priester (1839–1866)"
     },
     "born": {
       "year": 1839,
@@ -68878,7 +68938,8 @@
     "description": {
       "en": "Belgian monk and nobleman",
       "it": "monaco belga",
-      "fr": "ermite et moine"
+      "fr": "ermite et moine",
+      "de": "Ritter und Mönch (892–962)"
     },
     "born": {
       "year": 892,
@@ -68906,7 +68967,8 @@
   "Q2067236": {
     "description": {
       "en": "English martyr",
-      "it": "Presbitero e martire inglese"
+      "it": "Presbitero e martire inglese",
+      "de": "katholischer Priester (1567–1591)"
     },
     "born": {
       "year": 1567,
@@ -68961,7 +69023,8 @@
   "Q2068996": {
     "description": {
       "en": "English Roman Catholic saint",
-      "it": "presbitero e martire inglese"
+      "it": "presbitero e martire inglese",
+      "fr": "prêtre catholique anglais"
     },
     "born": {
       "year": 1563,
@@ -69042,7 +69105,8 @@
   },
   "Q2069194": {
     "description": {
-      "en": "Catholic martyr of World War II (1881–1942)"
+      "en": "Catholic martyr of World War II (1881–1942)",
+      "de": "Nonne (1881–1942)"
     },
     "born": {
       "year": 1881,
@@ -69618,7 +69682,8 @@
   "Q2083567": {
     "description": {
       "en": "Anglo-Saxon Benedictine Abbess",
-      "fr": "religieuse et sainte anglo-saxonne"
+      "fr": "religieuse et sainte anglo-saxonne",
+      "de": "Nonne (–715)"
     },
     "born": null,
     "died": {
@@ -69781,6 +69846,7 @@
   "Q2094422": {
     "description": {
       "it": "religioso italiano",
+      "fr": "dominicain sicilien reconnu bienheureux par l'Église catholique",
       "de": "sizilianischer Seliger"
     },
     "born": {
@@ -69869,7 +69935,8 @@
   "Q2097085": {
     "description": {
       "en": "f\\Founder of the Congregation of Christian Doctrine of Florence.",
-      "it": "religioso italiano"
+      "it": "religioso italiano",
+      "de": "Prediger (1565–1619)"
     },
     "born": {
       "year": 1565,
@@ -70004,7 +70071,8 @@
   "Q2111951": {
     "description": {
       "en": "Italian artisan (1817-1836)",
-      "it": "artigiano e santo italiano"
+      "it": "artigiano e santo italiano",
+      "de": "Handwerker und Auszubildender (1817–1836)"
     },
     "born": {
       "year": 1817,
@@ -70053,8 +70121,8 @@
   "Q2115783": {
     "description": {},
     "born": {
-      "year": 1550,
-      "precision": "century",
+      "year": 1527,
+      "precision": "year",
       "circa": false
     },
     "died": {
@@ -70551,7 +70619,8 @@
     "description": {
       "en": "Christian martyr (†250)",
       "it": "martire venerato da Chiesa cattolica, Chiesa cristiana ortodossa",
-      "fr": "martyr chrétien du IIIe siècle"
+      "fr": "martyr chrétien du IIIe siècle",
+      "de": "Landwirt (–250)"
     },
     "born": {
       "year": 201,
@@ -70707,7 +70776,9 @@
     }
   },
   "Q2182633": {
-    "description": {},
+    "description": {
+      "de": "Anachoret und Soldat (–1243)"
+    },
     "born": null,
     "died": {
       "year": 1243,
@@ -70803,6 +70874,7 @@
     "description": {
       "en": "Polish Catholic priest",
       "fr": "prêtre catholique polonais",
+      "de": "polnischer katholischer Priester (1882–1941)",
       "es": "sacerdote católico polaco"
     },
     "born": {
@@ -71056,6 +71128,7 @@
     "description": {
       "en": "French missionary and martyr (1809–1837)",
       "it": "missionario francese",
+      "de": "französischer katholischer Missionar und katholischer Priester (1809–1837)",
       "es": "Misionero y mártir francés"
     },
     "born": {
@@ -71161,6 +71234,7 @@
     "description": {
       "en": "Spanish religious (1565-1624)",
       "fr": "religieuse et sainte espagnole",
+      "de": "Nonne (1565–1624)",
       "es": "Terciaria española de la Orden de la Merced"
     },
     "born": {
@@ -71274,6 +71348,7 @@
       "en": "Dominican tertiary and stigmatic (1476-1544)",
       "it": "mistica italiana",
       "fr": "mystique italienne du XVIe, dominicaine, béatifiée",
+      "de": "Mystikerin und Nonne (1476–1544)",
       "es": "religiosa italiana (1476-1544)"
     },
     "born": {
@@ -71305,6 +71380,7 @@
       "en": "Catholic Saint and bishop of Agrigento",
       "it": "vescovo e santo italiano",
       "fr": "évêque, saint",
+      "de": "katholischer Priester und Bischof (–1100)",
       "es": "obispo de Agrigento, venerado como santo por la Iglesia católica"
     },
     "born": {
@@ -71392,6 +71468,7 @@
     "description": {
       "en": "French saint (1815–1877)",
       "it": "religiosa francese",
+      "de": "französische Ordensgründerin und Ordensangehörige (1815–1877)",
       "es": "Monja francesa"
     },
     "born": {
@@ -71475,7 +71552,9 @@
   "Q2263241": {
     "description": {
       "en": "French saint and archbishop",
-      "it": "vescovo franco"
+      "it": "vescovo franco",
+      "de": "katholischer Priester und Schriftsteller (523–551)",
+      "es": "arzobispo de Arlés, santo francés"
     },
     "born": {
       "year": 523,
@@ -71787,6 +71866,7 @@
       "en": "Italian jurist (1859–1902)",
       "it": "giurista italiano (1859-1902)",
       "fr": "universitaire italien béatifié",
+      "de": "Hochschullehrer und Jurist (1859–1902)",
       "es": "jurista y beato italiano"
     },
     "born": {
@@ -72117,6 +72197,8 @@
     "description": {
       "en": "French beatified nun (1684-1759)",
       "it": "religiosa e beata francese",
+      "fr": "bienheureuse française catholique",
+      "de": "französische Ordensgründerin",
       "es": "Beata católica francesa co-fundadora de la Congregación religiosa Hijas de la Sabiduría"
     },
     "born": {
@@ -72271,7 +72353,8 @@
   },
   "Q2298532": {
     "description": {
-      "en": "Benedictine monastic and hermit"
+      "en": "Benedictine monastic and hermit",
+      "fr": "moine bénédictin"
     },
     "born": {
       "year": 1060,
@@ -72324,7 +72407,8 @@
   "Q2317204": {
     "description": {
       "en": "Spanish priest (1836–1909)",
-      "it": "sacerdote spagnolo"
+      "it": "sacerdote spagnolo",
+      "de": "spanischer katholischer Priester (1836–1909)"
     },
     "born": {
       "year": 1836,
@@ -72406,7 +72490,8 @@
     "description": {
       "en": "sixth-century bishop of Tongeren and Maastricht, revered as a Roman Catholic saint",
       "fr": "saint néerlandais de la religion catholique",
-      "de": "Bischof von Tongeren-Maastricht"
+      "de": "Bischof von Tongeren-Maastricht",
+      "es": "obispo franco de Tongres-Maastricht, venerado como santo por la Iglesia católica"
     },
     "born": {
       "year": 600,
@@ -72427,14 +72512,15 @@
     "wikipedia": {
       "en": "Monulph",
       "fr": "Monulphe de Maastricht",
-      "de": "Monulphus"
+      "de": "Monulphus",
+      "es": "Monulfo"
     }
   },
   "Q2326323": {
     "description": {
       "en": "Italian merchant, religious and Roman Catholic blessed (1304-1367)",
       "it": "mercante, religioso e beato cattolico italiano (1304-1367)",
-      "fr": "marchande, religieux et bienheureux catholique italien (1304-1367)",
+      "fr": "marchand, religieux et bienheureux catholique italien (1304-1367)",
       "de": "italienischer Seliger",
       "es": "(1304-1367)"
     },
@@ -72498,6 +72584,7 @@
       "en": "French teacher (1797–1867)",
       "it": "religioso francese",
       "fr": "enseignant français",
+      "de": "französischer Missionar und Lehrer (1797–1867)",
       "es": "profesor francés",
       "pt": "professor francês"
     },
@@ -72807,7 +72894,7 @@
       "it": "abate e vescovo",
       "fr": "évêque de Riez",
       "de": "Abt von Lérins, Bischof von Riez, Theologe",
-      "es": "c. 405/410. c. 490/495"
+      "es": "obispo de Riez (c. 405/410. c. 490/495)"
     },
     "born": {
       "year": 500,
@@ -72900,6 +72987,7 @@
       "en": "Bishop of Lyon",
       "it": "arcivescovo franco",
       "fr": "évêque de Lyon",
+      "de": "katholischer Priester (513–573)",
       "es": "obispo de Lyon (513-573)"
     },
     "born": {
@@ -72959,7 +73047,8 @@
   "Q2358257": {
     "description": {
       "en": "Egyptian saint",
-      "fr": "patriarche melkite"
+      "fr": "patriarche melkite",
+      "de": "Mönch und Presbyter (–608)"
     },
     "born": {
       "year": 501,
@@ -73077,6 +73166,7 @@
     "description": {
       "en": "patron saint of Jaca (Spain)",
       "it": "santa spagnola",
+      "fr": "sainte chrétienne",
       "de": "Heilige des 8. oder 9. Jahrhunderts",
       "es": "santa cristiana"
     },
@@ -73137,7 +73227,7 @@
       "it": "santo della Chiesa cattolica",
       "fr": "Évêque",
       "de": "Bischof von Passau",
-      "es": "Obispo católico"
+      "es": "obispo católico"
     },
     "born": {
       "year": 500,
@@ -73192,7 +73282,8 @@
   },
   "Q2377089": {
     "description": {
-      "en": "Belgian saint"
+      "en": "Belgian saint",
+      "de": "Aristokrat (740–748)"
     },
     "born": {
       "year": 740,
@@ -73215,7 +73306,9 @@
     }
   },
   "Q2377700": {
-    "description": {},
+    "description": {
+      "fr": "prêtre catholique"
+    },
     "born": {
       "year": 1734,
       "precision": "year",
@@ -73374,6 +73467,7 @@
     "description": {
       "en": "Italian friar",
       "it": "religioso italiano",
+      "de": "Theologe und Prediger (1295–1348)",
       "pt": "frade e escritor italiano"
     },
     "born": {
@@ -73404,7 +73498,8 @@
     "description": {
       "en": "French Jesuit ann martyr (1726-1792)",
       "it": "sacerdote cattolico francese (1726-1792)",
-      "fr": "jésuite français martyr"
+      "fr": "jésuite français martyr",
+      "de": "französischer katholischer Priester und katholischer Theologe (1726–1792)"
     },
     "born": {
       "year": 1726,
@@ -73730,7 +73825,7 @@
     "wikipedia": {
       "en": "Saint Hervé",
       "it": "Erveo di Bretagna",
-      "fr": "Saint Hervé",
+      "fr": "Hervé de Bretagne",
       "de": "Hervé (Heiliger)"
     }
   },
@@ -73951,7 +74046,8 @@
   },
   "Q2424430": {
     "description": {
-      "en": "Bishop of Arbela"
+      "en": "Bishop of Arbela",
+      "fr": "évêque antique"
     },
     "born": null,
     "died": {
@@ -74322,6 +74418,7 @@
       "en": "Procopius of Scythopolis",
       "it": "Procopio di Scitopoli",
       "fr": "Procope de Scythopolis",
+      "de": "Prokopios von Skythopolis",
       "es": "Procopio de Escitópolis",
       "pt": "Procópio de Citópolis"
     }
@@ -74377,7 +74474,8 @@
     "description": {
       "en": "Ukrainian nun (1869-1919)",
       "it": "religiosa ucraina",
-      "fr": "none ukrainienne"
+      "fr": "none ukrainienne",
+      "de": "Nonne (1869–1919)"
     },
     "born": {
       "year": 1869,
@@ -74441,6 +74539,7 @@
     "description": {
       "en": "nun (1906–1945)",
       "it": "religiosa spagnola",
+      "de": "spanische Nonne und Ordensangehörige (1906–1945)",
       "es": "Monja española"
     },
     "born": {
@@ -74581,7 +74680,8 @@
   "Q2480213": {
     "description": {
       "en": "deacon of Tarragona, martyred with Bishop Fructuosus (died 259)",
-      "it": "diacono di Tarragona, martire con il vescovo Fruttuoso (morto nel 259)"
+      "it": "diacono di Tarragona, martire con il vescovo Fruttuoso (morto nel 259)",
+      "de": "katholischer Diakon (–259)"
     },
     "born": null,
     "died": {
@@ -74750,7 +74850,8 @@
   "Q2486334": {
     "description": {
       "en": "Italian Dominican missionary in Asia",
-      "it": "domenicano italiano missionario"
+      "it": "domenicano italiano missionario",
+      "de": "Missionar (1598–1634)"
     },
     "born": {
       "year": 1598,
@@ -74839,7 +74940,8 @@
     "description": {
       "en": "Passionist lay brother, beatified (1881–1916)",
       "it": "religioso belga",
-      "fr": "frère passioniste belge, béatifié"
+      "fr": "frère passioniste belge, béatifié",
+      "de": "belgischer Bruder (1881–1916)"
     },
     "born": {
       "year": 1881,
@@ -75300,7 +75402,8 @@
     "description": {
       "en": "bishop of Lyon",
       "it": "vescovo di Lione",
-      "fr": "évêque de Lyon"
+      "fr": "évêque de Lyon",
+      "de": "katholischer Priester und katholischer Bischof (–490)"
     },
     "born": {
       "year": 450,
@@ -75417,7 +75520,8 @@
     "description": {
       "en": "Italian saint",
       "it": "vescovo italiano",
-      "fr": "saint"
+      "fr": "saint",
+      "de": "katholischer Priester und Bischof (709–789)"
     },
     "born": {
       "year": 709,
@@ -75568,7 +75672,8 @@
   "Q2546932": {
     "description": {
       "en": "Italian nun (1878-1905)",
-      "it": "religiosa italiana"
+      "it": "religiosa italiana",
+      "de": "Nonne und Missionarin (1878–1905)"
     },
     "born": {
       "year": 1878,
@@ -75726,7 +75831,8 @@
   "Q2565483": {
     "description": {
       "en": "Breton saint",
-      "fr": "saint breton"
+      "fr": "saint breton",
+      "de": "Mönch (540–617)"
     },
     "born": {
       "year": 540,
@@ -75752,7 +75858,8 @@
   "Q2565740": {
     "description": {
       "en": "French jesuit, missionary, martyr, Catholic saint (1847-1900)",
-      "fr": "jésuite, missionnaire en Chine de 1882 à 1900, béatifié en 1955"
+      "fr": "jésuite, missionnaire en Chine de 1882 à 1900, béatifié en 1955",
+      "de": "französischer Missionar und katholischer Priester (1847–1900)"
     },
     "born": {
       "year": 1847,
@@ -76093,7 +76200,7 @@
     "description": {
       "en": "Belgian saint",
       "fr": "moine bénédictin belge, considéré comme l’apôtre de la Hesbaye",
-      "es": "sacerdote cristiano, fundador de una abadía que lleva su nombre"
+      "es": "sacerdote cristiano belga, venerado como santo por diversas confesiones cristianas"
     },
     "born": {
       "year": 629,
@@ -76255,7 +76362,8 @@
   "Q2599965": {
     "description": {
       "en": "martyr and saint",
-      "it": "martire e santo, co-patrono di Catania"
+      "it": "martire e santo, co-patrono di Catania",
+      "de": "Diakon (–304)"
     },
     "born": {
       "year": 250,
@@ -78369,7 +78477,8 @@
   "Q2720853": {
     "description": {
       "en": "Catholic executed during the Spanish Civil War (1914–1937)",
-      "fr": "catholique fusillé pendant la guerre civile espagnole"
+      "fr": "catholique fusillé pendant la guerre civile espagnole",
+      "de": "spanischer Student und Chemieingenieur (1914–1937)"
     },
     "born": {
       "year": 1914,
@@ -78457,7 +78566,9 @@
     }
   },
   "Q2726638": {
-    "description": {},
+    "description": {
+      "fr": "sainte"
+    },
     "born": null,
     "died": {
       "year": 734,
@@ -78639,6 +78750,7 @@
       "en": "Italian presbyter",
       "it": "presbitero e religioso italiano",
       "fr": "homme d'église italien",
+      "de": "Presbyter und katholischer Theologe (1651–1711)",
       "es": "Presbítero y religioso italiano de la Orden de los Frailes Menores Conventuales."
     },
     "born": {
@@ -78667,6 +78779,7 @@
     "description": {
       "en": "Italian presbyter (1841–1935)",
       "it": "sacerdote italiano",
+      "de": "Ordensgründer und katholischer Priester (1841–1935)",
       "es": "Presbitero italiano"
     },
     "born": {
@@ -78849,6 +78962,7 @@
       "en": "Italian Carthusian monk",
       "it": "beato certosino del XII secolo",
       "fr": "ecclésiastique italien",
+      "de": "Presbyter (–1198)",
       "es": "Monje cartujo italiano"
     },
     "born": {
@@ -78934,6 +79048,7 @@
     "description": {
       "en": "Spanish priest and Capuchin friar (1896-1936)",
       "it": "sacerdote cappuccino spagnolo (1896-1936)",
+      "de": "spanischer Beichtvater und Prediger (1896–1936)",
       "es": "capuchino asesinado durante la Guerra Civil española"
     },
     "born": {
@@ -79314,7 +79429,8 @@
   },
   "Q2827908": {
     "description": {
-      "en": "7th-century abbot"
+      "en": "7th-century abbot",
+      "es": "monje benedictino, abad de Lérins y mártir"
     },
     "born": {
       "year": 630,
@@ -79600,6 +79716,7 @@
       "en": "Italian Capuchin priest (1669-1739)",
       "it": "sacerdote cappuccino italiano (1669-1739)",
       "fr": "capucin et saint catholique",
+      "de": "Ordenspriester und Bruder (1669–1739)",
       "es": "sacerdote capuchino italiano"
     },
     "born": {
@@ -79696,7 +79813,8 @@
   "Q2854019": {
     "description": {
       "en": "Italian presbyter",
-      "it": "sacerdote italiano"
+      "it": "sacerdote italiano",
+      "de": "katholischer Priester und katholischer Theologe (1592–1671)"
     },
     "born": {
       "year": 1592,
@@ -79721,7 +79839,9 @@
     }
   },
   "Q2857146": {
-    "description": {},
+    "description": {
+      "fr": "saint chrétien martyr à Césaré, fêté le 12 ou le 13 novembre"
+    },
     "born": {
       "year": 250,
       "precision": "century",
@@ -80104,6 +80224,7 @@
   "Q2899301": {
     "description": {
       "en": "French abbess",
+      "de": "Nonne (–723)",
       "es": "religiosa francesa"
     },
     "born": {
@@ -80131,7 +80252,8 @@
   "Q2899732": {
     "description": {
       "it": "religioso francese",
-      "fr": "religieux dominicain du XIIIe siècle"
+      "fr": "religieux dominicain du XIIIe siècle",
+      "de": "französischer Kleriker (–1230)"
     },
     "born": null,
     "died": {
@@ -80148,7 +80270,8 @@
   "Q2899778": {
     "description": {
       "en": "7th-century Italian saint",
-      "it": "monaco italiano"
+      "it": "monaco italiano",
+      "de": "Mönch (560–630)"
     },
     "born": {
       "year": 560,
@@ -80176,6 +80299,7 @@
     "description": {
       "en": "nun",
       "fr": "bienheureuse catholique d'Italie",
+      "de": "Nonne (1255–1292)",
       "es": "mística"
     },
     "born": {
@@ -80243,6 +80367,7 @@
   "Q2908130": {
     "description": {
       "en": "Italian Roman Catholic saint",
+      "de": "Märtyrer der ersten Jahrhunderte des Christentums",
       "es": "Santo católico"
     },
     "born": null,
@@ -80251,7 +80376,12 @@
       "precision": "year",
       "circa": false
     },
-    "image": null,
+    "image": {
+      "file": "AnastasijSalonskij-1.jpg",
+      "author": "NateBergin",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0"
+    },
     "wikipedia": {
       "en": "Anastasius the Fuller",
       "es": "Anastasio de Salona"
@@ -80531,7 +80661,9 @@
     "description": {
       "en": "4th-century Catholic bishop",
       "it": "vescovo di Agen, teologo",
-      "fr": "évêque d'Agen"
+      "fr": "évêque d'Agen",
+      "de": "Schriftsteller und Prälat (328–392)",
+      "es": "obispo católico francés del siglo IV"
     },
     "born": {
       "year": 328,
@@ -80552,7 +80684,8 @@
     "wikipedia": {
       "en": "Phoebadius of Agen",
       "it": "Febadio di Agen",
-      "fr": "Phébade d'Agen"
+      "fr": "Phébade d'Agen",
+      "es": "Febadio de Agen"
     }
   },
   "Q2958673": {
@@ -81002,7 +81135,8 @@
   },
   "Q3027427": {
     "description": {
-      "it": "religioso italiano"
+      "it": "religioso italiano",
+      "de": "Ordenspriester und Bruder (1839–1919)"
     },
     "born": {
       "year": 1839,
@@ -81319,7 +81453,8 @@
     "description": {
       "en": "Bishop of Bourges",
       "it": "vescovo franco",
-      "fr": "archevêque de Bourges aux 6e et 7e siècles de notre ère"
+      "fr": "archevêque de Bourges aux 6e et 7e siècles de notre ère",
+      "de": "Presbyter (551–624)"
     },
     "born": {
       "year": 551,
@@ -81946,7 +82081,8 @@
   },
   "Q3074048": {
     "description": {
-      "en": "4th-century Phrygian saint"
+      "en": "4th-century Phrygian saint",
+      "fr": "sainte chrétienne du IVe siècle"
     },
     "born": {
       "year": 338,
@@ -82080,7 +82216,8 @@
   },
   "Q3079733": {
     "description": {
-      "en": "Eastern Catholic saint"
+      "en": "Eastern Catholic saint",
+      "es": "santo católico oriental"
     },
     "born": null,
     "died": {
@@ -82096,7 +82233,8 @@
     },
     "wikipedia": {
       "en": "Malchus of Syria",
-      "fr": "Malchus de Maronie"
+      "fr": "Malchus de Maronie",
+      "es": "Malco de Siria"
     }
   },
   "Q3079827": {
@@ -82177,7 +82315,8 @@
       "en": "Salomea of Poland",
       "it": "Salomea di Polonia",
       "fr": "Salomé de Pologne",
-      "de": "Salomea von Polen"
+      "de": "Salomea von Polen",
+      "es": "Salomé de Polonia"
     }
   },
   "Q3083502": {
@@ -82207,12 +82346,13 @@
   "Q3086457": {
     "description": {
       "en": "Medieval bishop",
-      "fr": "prélat catholique, évêque de Rennes"
+      "fr": "prélat catholique, évêque de Rennes",
+      "de": "katholischer Priester und katholischer Bischof (456–530)"
     },
     "born": {
-      "year": 401,
-      "precision": "century",
-      "circa": false
+      "year": 456,
+      "precision": "year",
+      "circa": true
     },
     "died": {
       "year": 501,
@@ -82256,6 +82396,7 @@
       "en": "French teacher",
       "it": "religioso francese",
       "fr": "enseignant français",
+      "de": "französischer Laienbruder und Lehrer (1838–1890)",
       "es": "beato francés",
       "pt": "professor francês"
     },
@@ -82370,7 +82511,8 @@
   "Q3099647": {
     "description": {
       "en": "saint",
-      "fr": "une des trois saints les plus représentatifs de l'Église apostolique arménienne"
+      "fr": "une des trois saints les plus représentatifs de l'Église apostolique arménienne",
+      "de": "frühchristliche Märtyrerin"
     },
     "born": null,
     "died": {
@@ -82386,6 +82528,7 @@
     },
     "wikipedia": {
       "fr": "Gayané",
+      "de": "Gajane (Märtyrerin)",
       "pt": "Gaiana"
     }
   },
@@ -82547,7 +82690,8 @@
   "Q3107281": {
     "description": {
       "en": "19th-century Italian Catholic priest",
-      "it": "missionario italiano"
+      "it": "missionario italiano",
+      "de": "Missionar (1826–1855)"
     },
     "born": {
       "year": 1826,
@@ -82574,6 +82718,7 @@
   "Q3109231": {
     "description": {
       "en": "French saint",
+      "fr": "abbesse, sainte française",
       "es": "abadesa franca de la zona de Metz, considerada santa por la iglesia católica"
     },
     "born": {
@@ -82978,7 +83123,8 @@
   "Q3125328": {
     "description": {
       "en": "martyr",
-      "fr": "martyr et saint chrétien"
+      "fr": "martyr et saint chrétien",
+      "de": "Diakon (307–322)"
     },
     "born": {
       "year": 307,
@@ -83334,6 +83480,7 @@
       "en": "French writer",
       "it": "scrittore francese",
       "fr": "religieux et bienheureux catholique français",
+      "de": "französischer katholischer Priester und Mönch (1739–1792)",
       "es": "escritor francés",
       "pt": "escritor francês"
     },
@@ -83347,7 +83494,12 @@
       "precision": "year",
       "circa": false
     },
-    "image": null,
+    "image": {
+      "file": "Léo Taxil-Mystères de la Franc-Maçonnerie-gravure 75.jpg",
+      "author": "Gravure dessinée par Pierre Méjanel et gravée par François Pannemaker.",
+      "license": "Public domain",
+      "license_url": null
+    },
     "wikipedia": {
       "en": "Jacques-François Lefranc",
       "fr": "Jacques-François Lefranc",
@@ -83358,6 +83510,7 @@
     "description": {
       "en": "Haitian-French Jesuit priest and martyr",
       "fr": "prêtre jésuite français",
+      "de": "französischer katholischer Priester und katholischer Theologe (1740–1792)",
       "es": "mártir católico francés"
     },
     "born": {
@@ -83407,7 +83560,8 @@
   "Q3158519": {
     "description": {
       "en": "French missionary, martyr, saint of the Catholic Church (1803–1839)",
-      "fr": "prêtre missionnaire des MEP, mort marty à Séoul, canonisé"
+      "fr": "prêtre missionnaire des MEP, mort marty à Séoul, canonisé",
+      "de": "französischer Missionar und katholischer Priester (1803–1839)"
     },
     "born": {
       "year": 1803,
@@ -83761,6 +83915,7 @@
     "description": {
       "en": "French catholic priest, missionary, martyr, saint of the Catholic Church (1838-1866)",
       "fr": "prêtre catholique français",
+      "de": "französischer Missionar und katholischer Priester (1838–1866)",
       "es": "sacerdote católico francés"
     },
     "born": {
@@ -83897,7 +84052,8 @@
   "Q3219601": {
     "description": {
       "en": "Italian presbyter",
-      "it": "presbitero italiano"
+      "it": "presbitero italiano",
+      "de": "katholischer Priester und Mönch (1476–1535)"
     },
     "born": {
       "year": 1476,
@@ -84061,11 +84217,7 @@
       "fr": "évêque de Fréjus"
     },
     "born": null,
-    "died": {
-      "year": 432,
-      "precision": "year",
-      "circa": true
-    },
+    "died": null,
     "image": null,
     "wikipedia": {
       "en": "Leontius of Fréjus",
@@ -84081,9 +84233,9 @@
     },
     "born": null,
     "died": {
-      "year": 99,
-      "precision": "century",
-      "circa": false
+      "year": 73,
+      "precision": "year",
+      "circa": true
     },
     "image": null,
     "wikipedia": {
@@ -84130,6 +84282,7 @@
   "Q3280396": {
     "description": {
       "en": "Roman saint from what is now France (445 – c. 515)",
+      "fr": "saint",
       "es": "Santo cristiano del siglo VI"
     },
     "born": {
@@ -84154,6 +84307,7 @@
       "en": "bishop of Embrun and saint",
       "it": "vescovo di Embrun e santo",
       "fr": "évêque d'Embrun et saint",
+      "de": "katholischer Priester und Bischof (–374)",
       "es": "obispo de Embrun, Francia (f. 374)"
     },
     "born": {
@@ -84439,7 +84593,8 @@
     "description": {
       "en": "Bishop of Gortyna",
       "it": "vescovo di Gortina",
-      "fr": "écrivain chrétien, évêque de Gortyne"
+      "fr": "écrivain chrétien, évêque de Gortyne",
+      "de": "Bischof und Schriftsteller (–180)"
     },
     "born": null,
     "died": {
@@ -84458,7 +84613,8 @@
   "Q3295200": {
     "description": {
       "en": "French religious (1816-1883)",
-      "it": "religiosa francese"
+      "it": "religiosa francese",
+      "de": "französische Ordensangehörige (1816–1883)"
     },
     "born": {
       "year": 1816,
@@ -84498,7 +84654,8 @@
   },
   "Q3295528": {
     "description": {
-      "en": "French missionary, martyr, saint of the Catholic Church (1836–1866)"
+      "en": "French missionary, martyr, saint of the Catholic Church (1836–1866)",
+      "de": "französischer Missionar und katholischer Priester (1836–1866)"
     },
     "born": {
       "year": 1836,
@@ -84523,7 +84680,8 @@
   "Q3295690": {
     "description": {
       "en": "bishop of Vienne",
-      "fr": "saint et évêque de Vienne"
+      "fr": "saint et évêque de Vienne",
+      "de": "Bischof und Prälat (–107)"
     },
     "born": null,
     "died": {
@@ -84658,7 +84816,11 @@
       "precision": "year",
       "circa": false
     },
-    "died": null,
+    "died": {
+      "year": 701,
+      "precision": "year",
+      "circa": false
+    },
     "image": {
       "file": "Douai - Collégiale Saint-Pierre - Saint Maurand (2).jpg",
       "author": "Serge Ottaviani",
@@ -84874,7 +85036,11 @@
       "en": "Catholic saint"
     },
     "born": null,
-    "died": null,
+    "died": {
+      "year": 500,
+      "precision": "century",
+      "circa": false
+    },
     "image": null,
     "wikipedia": {
       "fr": "Ménehould"
@@ -85030,6 +85196,7 @@
       "en": "French priest and founder (1642–1678)",
       "it": "presbitero francese (1642–1678)",
       "fr": "prêtre français et fondateur d'une congrégation enseignant",
+      "de": "Theologe und katholischer Priester (1642–1678)",
       "es": "Sacerdote francés y fundador"
     },
     "born": {
@@ -85129,7 +85296,7 @@
       "circa": false
     },
     "died": {
-      "year": 1128,
+      "year": 1132,
       "precision": "year",
       "circa": false
     },
@@ -85161,7 +85328,8 @@
   },
   "Q3356699": {
     "description": {
-      "fr": "saint normand"
+      "fr": "saint normand",
+      "es": "monje y santo francés"
     },
     "born": {
       "year": 482,
@@ -85180,7 +85348,8 @@
       "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     "wikipedia": {
-      "fr": "Ortaire de Landelles"
+      "fr": "Ortaire de Landelles",
+      "es": "Ortario de Normandía"
     }
   },
   "Q3358460": {
@@ -85255,6 +85424,7 @@
       "en": "French Roman Catholic bishop",
       "it": "vescovo cattolico francese",
       "fr": "évêque catholique français",
+      "de": "katholischer Priester und katholischer Bischof (–562)",
       "es": "obispo católico francés"
     },
     "born": {
@@ -85392,7 +85562,9 @@
   "Q3383495": {
     "description": {
       "en": "French presbyter",
-      "it": "sacerdote francese"
+      "it": "sacerdote francese",
+      "fr": "prêtre catholique français béatifié",
+      "de": "französischer Presbyter und katholischer Theologe (1758–1796)"
     },
     "born": {
       "year": 1758,
@@ -85722,7 +85894,8 @@
   },
   "Q3402876": {
     "description": {
-      "en": "5th-century bishop of Clermont"
+      "en": "5th-century bishop of Clermont",
+      "de": "katholischer Priester und katholischer Bischof (625–676)"
     },
     "born": {
       "year": 625,
@@ -85938,7 +86111,8 @@
   "Q3429935": {
     "description": {
       "en": "bishop of Autun",
-      "it": "scrittore e vescovo romano"
+      "it": "scrittore e vescovo romano",
+      "de": "Schriftsteller (–334)"
     },
     "born": {
       "year": 250,
@@ -86376,7 +86550,8 @@
   },
   "Q3463948": {
     "description": {
-      "fr": "saint de l'Église catholique"
+      "fr": "saint de l'Église catholique",
+      "de": "katholischer Priester (540–584)"
     },
     "born": {
       "year": 540,
@@ -86426,7 +86601,8 @@
     "description": {
       "en": "Celtic bishop and saint",
       "it": "vescovo e abate francese",
-      "fr": "évêque et saint celtique"
+      "fr": "évêque et saint celtique",
+      "de": "Presbyter (535–575)"
     },
     "born": {
       "year": 535,
@@ -86818,7 +86994,8 @@
   },
   "Q3496527": {
     "description": {
-      "en": "Italian Roman Catholic saint"
+      "en": "Italian Roman Catholic saint",
+      "de": "Mönch und Presbyter (995–1060)"
     },
     "born": {
       "year": 995,
@@ -86846,7 +87023,8 @@
   "Q3503662": {
     "description": {
       "en": "Christian martyr",
-      "fr": "évêque de Dolikha, martyr et saint chrétien"
+      "fr": "évêque de Dolikha, martyr et saint chrétien",
+      "de": "Presbyter (330–379)"
     },
     "born": {
       "year": 330,
@@ -87111,7 +87289,9 @@
     }
   },
   "Q3525245": {
-    "description": {},
+    "description": {
+      "de": "Presbyter (1725–1792)"
+    },
     "born": {
       "year": 1725,
       "precision": "year",
@@ -87180,7 +87360,8 @@
     "description": {
       "en": "Byzantine saint",
       "it": "vescovo e santo bizantino",
-      "fr": "évêque d'Anastasiopolis"
+      "fr": "évêque d'Anastasiopolis",
+      "de": "Kleriker und Mönch (–613)"
     },
     "born": {
       "year": 501,
@@ -87424,6 +87605,7 @@
   },
   "Q3554214": {
     "description": {
+      "de": "Eremit und Heiliger",
       "es": "santo (537-620)"
     },
     "born": {
@@ -87439,6 +87621,7 @@
     "image": null,
     "wikipedia": {
       "fr": "Valéric de Bernage",
+      "de": "Valerius von Bernage",
       "es": "Valerio de Limoges"
     }
   },
@@ -87543,7 +87726,8 @@
   },
   "Q3557005": {
     "description": {
-      "fr": "premier évêque historique du Maine"
+      "fr": "premier évêque historique du Maine",
+      "de": "Bischof und Prälat (422–490)"
     },
     "born": {
       "year": 422,
@@ -87564,7 +87748,8 @@
     "description": {
       "en": "laywoman from Madagascar beatified by John Paul II",
       "it": "beata malgascia",
-      "fr": "laïque de Madagascar béatifié par Jean Paul II"
+      "fr": "laïque de Madagascar béatifié par Jean Paul II",
+      "de": "Philanthropin und Missionarin (1848–1894)"
     },
     "born": {
       "year": 1848,
@@ -87616,10 +87801,11 @@
   "Q3560097": {
     "description": {
       "en": "Christian saint",
-      "fr": "saint chrétien"
+      "fr": "saint chrétien",
+      "de": "Heiliger Ehrwürdiger"
     },
     "born": {
-      "year": 350,
+      "year": 600,
       "precision": "century",
       "circa": false
     },
@@ -87753,7 +87939,8 @@
   "Q3570161": {
     "description": {
       "en": "French abbot later canonised",
-      "fr": "saint catholique"
+      "fr": "saint catholique",
+      "de": "katholischer Priester (620–697)"
     },
     "born": {
       "year": 620,
@@ -87893,9 +88080,9 @@
   },
   "Q3592028": {
     "description": {
-      "en": "French catholic priest (1802-1861)",
-      "it": "vescovo cattolico francese",
-      "fr": "évêque catholique",
+      "en": "French Roman Catholic bishop and saint (1802-1861)",
+      "it": "vescovo e santo cattolico francese (1802-1861)",
+      "fr": "évêque et saint catholique français (1802-1861)",
       "de": "römisch-katholischer Bischof",
       "es": "obispo católico"
     },
@@ -88028,7 +88215,8 @@
     "description": {
       "en": "Italian Roman Catholic bishop and blessed ( – 1172/1177)",
       "it": "vescovo e beato cattolico italiano ( – 1172/1177)",
-      "fr": "évêque et bienheureux catholique italien ( – 1172/1177)"
+      "fr": "évêque et bienheureux catholique italien ( – 1172/1177)",
+      "de": "katholischer Priester und katholischer Bischof (–1177)"
     },
     "born": null,
     "died": {
@@ -88074,6 +88262,7 @@
       "en": "French missionary",
       "it": "sacerdote e missionario cappuccino francese",
       "fr": "missionnaire français",
+      "de": "französischer Missionar (1598–1638)",
       "es": "misionero francés",
       "pt": "missionário francês"
     },
@@ -88162,7 +88351,8 @@
     "description": {
       "en": "Italian religious",
       "it": "religioso italiano",
-      "fr": "saint de l'église catholique"
+      "fr": "saint de l'église catholique",
+      "de": "Ordensangehöriger (1025–1095)"
     },
     "born": {
       "year": 1025,
@@ -88242,7 +88432,8 @@
   "Q3612652": {
     "description": {
       "en": "Italian saint",
-      "it": "santo italiano"
+      "it": "santo italiano",
+      "de": "Diplomat (1070–1134)"
     },
     "born": {
       "year": 1070,
@@ -88286,6 +88477,7 @@
       "en": "Italian Roman Catholic bishop",
       "it": "vescovo cattolico italiano",
       "fr": "évêque catholique italien",
+      "de": "katholischer Priester (1003–1093)",
       "es": "Obispo de Nusco (m.1093)"
     },
     "born": {
@@ -88358,7 +88550,8 @@
     "description": {
       "en": "Italian Roman Catholic priest",
       "it": "religioso italiano",
-      "fr": "saint franciscain italien"
+      "fr": "saint franciscain italien",
+      "de": "katholischer Priester und Pfarrer (1194–1254)"
     },
     "born": {
       "year": 1194,
@@ -88438,7 +88631,8 @@
     "description": {
       "en": "Franciscan moral theologian",
       "it": "religioso, letterato e umanista italiano",
-      "fr": "moine et théologien Italien"
+      "fr": "moine et théologien Italien",
+      "de": "Schriftsteller und Mönch (1411–1495)"
     },
     "born": {
       "year": 1411,
@@ -88465,7 +88659,8 @@
   "Q3617222": {
     "description": {
       "en": "Italian presbyter",
-      "it": "presbitero e religioso italiano"
+      "it": "presbitero e religioso italiano",
+      "de": "Mönch und Presbyter (–1306)"
     },
     "born": {
       "year": 1230,
@@ -88589,7 +88784,8 @@
     "description": {
       "en": "Italian nun and founder (1800–1882)",
       "it": "religiosa e fondatrice italiana",
-      "fr": "religieuse et fondatrice italienne"
+      "fr": "religieuse et fondatrice italienne",
+      "de": "Nonne und Ordensangehörige (1800–1882)"
     },
     "born": {
       "year": 1800,
@@ -88824,6 +89020,7 @@
       "en": "Bishop of Naples",
       "it": "vescovo di Napoli",
       "fr": "évêque de Naples",
+      "de": "katholischer Priester und Bischof (830–872)",
       "es": "obispo italiano y santo"
     },
     "born": {
@@ -88895,7 +89092,8 @@
   "Q3633260": {
     "description": {
       "en": "Italian presbyter",
-      "it": "presbitero e religioso italiano"
+      "it": "presbitero e religioso italiano",
+      "de": "Mönch und Presbyter (1419–1492)"
     },
     "born": {
       "year": 1419,
@@ -88960,7 +89158,8 @@
     "description": {
       "en": "Blessed Italian Franciscan",
       "it": "beato francescano italiano (1385-1456)",
-      "fr": "bienheureux franciscains italien (1385-1456)"
+      "fr": "bienheureux franciscains italien (1385-1456)",
+      "de": "Bruder (1385–1456)"
     },
     "born": {
       "year": 1385,
@@ -89014,7 +89213,8 @@
   "Q3638125": {
     "description": {
       "en": "Italian priest and Capuchin friar (1560-1625)",
-      "it": "sacerdote cappuccino italiano (1560-1625)"
+      "it": "sacerdote cappuccino italiano (1560-1625)",
+      "fr": "prêtre capucin italien (1560-1625)"
     },
     "born": {
       "year": 1560,
@@ -89121,7 +89321,8 @@
   "Q3638742": {
     "description": {
       "en": "Italian chronicler",
-      "it": "religioso e scrittore italiano"
+      "it": "religioso e scrittore italiano",
+      "de": "Prediger und katholischer Theologe (1421–1503)"
     },
     "born": {
       "year": 1421,
@@ -89148,7 +89349,8 @@
     "description": {
       "en": "religious Italian, founder of the Ursuline Sisters of Mary Immaculate",
       "it": "religiosa italiana",
-      "fr": "religieuse italienne fondatrice d'ordre"
+      "fr": "religieuse italienne fondatrice d'ordre",
+      "de": "Nonne (1610–1679)"
     },
     "born": {
       "year": 1610,
@@ -89347,6 +89549,7 @@
     "description": {
       "en": "Italian Roman Catholic professed religious",
       "it": "monaca italiana",
+      "de": "Nonne und Priorin (1362–1420)",
       "es": "religiosa y beata italiana"
     },
     "born": {
@@ -89374,7 +89577,8 @@
   "Q3667518": {
     "description": {
       "en": "Italian saint",
-      "it": "religiosa italiana"
+      "it": "religiosa italiana",
+      "de": "Nonne und Ordensangehörige (1282–1346)"
     },
     "born": {
       "year": 1282,
@@ -89423,7 +89627,8 @@
     "description": {
       "en": "Italian Roman Catholic professed religious",
       "it": "religioso italiano",
-      "fr": "augustin italien, réformateur de l'ordre, XIIIe s."
+      "fr": "augustin italien, réformateur de l'ordre, XIIIe s.",
+      "de": "katholischer Priester (1235–1291)"
     },
     "born": {
       "year": 1235,
@@ -89451,7 +89656,8 @@
     "description": {
       "en": "Polish religious (1858-1926)",
       "it": "religiosa polacca",
-      "fr": "religieuse polonaise (1858-1926)"
+      "fr": "religieuse polonaise (1858-1926)",
+      "de": "polnische Nonne und Ordensangehörige (1858–1926)"
     },
     "born": {
       "year": 1858,
@@ -89479,6 +89685,7 @@
     "description": {
       "en": "Italian Dominican tertiary nun",
       "it": "monaca italiana",
+      "de": "italienische Ordensfrau und Mystikerin",
       "pt": "freira italiana notada por seu misticismo"
     },
     "born": {
@@ -89501,6 +89708,7 @@
       "en": "Columba of Rieti",
       "it": "Colomba da Rieti",
       "fr": "Colombe de Rieti",
+      "de": "Columba von Rieti",
       "pt": "Columba de Rieti"
     }
   },
@@ -89508,6 +89716,7 @@
     "description": {
       "en": "Benedictine monk",
       "it": "religioso italiano",
+      "de": "Ordensangehöriger (–1200)",
       "es": "religioso italiano"
     },
     "born": null,
@@ -89742,6 +89951,7 @@
       "en": "Argentine professed religious (1821-1885)",
       "it": "religiosa argentina (1821-1885)",
       "fr": "religieuse argentine",
+      "de": "argentinische Nonne und Ordensangehörige (1821–1885)",
       "es": "religiosa argentina"
     },
     "born": {
@@ -89802,7 +90012,8 @@
     "description": {
       "en": "Italian Roman Catholic religious and blessed",
       "it": "religioso e beato cattolico italiano",
-      "fr": "religieux et bienheureux catholique italien"
+      "fr": "religieux et bienheureux catholique italien",
+      "de": "Mitglied römisch-katholischer Orden und Gesellschaften und katholischer Priester (1180–1219)"
     },
     "born": {
       "year": 1180,
@@ -89871,6 +90082,7 @@
       "en": "Christian bishop and saint",
       "it": "vescovo e santo cattolico visigoto",
       "fr": "évêque et saint wisigoth",
+      "de": "katholischer Priester und katholischer Bischof (–633)",
       "es": "eclesiástico y hombre de Estado hispanovisigodo"
     },
     "born": {
@@ -89921,6 +90133,7 @@
   "Q3722913": {
     "description": {
       "it": "religioso e santo italiano",
+      "de": "Mönch (863–960)",
       "es": "santo por las Iglesia católica y ortodoxa"
     },
     "born": {
@@ -89942,7 +90155,8 @@
   "Q3722920": {
     "description": {
       "en": "Italian saint",
-      "it": "monaco italiano"
+      "it": "monaco italiano",
+      "de": "Mönch (822–903)"
     },
     "born": {
       "year": 822,
@@ -89973,6 +90187,7 @@
       "en": "Italian Franciscan tertiary (1790-1860)",
       "it": "religiosa italiana",
       "fr": "religieuse italienne du XIXe siècle, reconnue bienheureuse par l'Église catholique",
+      "de": "Ordensangehörige (1790–1860)",
       "es": "religiosa y beata italiana, fundadora de las Hermanas Franciscanas Isabelinas (1790-1860)"
     },
     "born": {
@@ -90212,7 +90427,8 @@
   },
   "Q3739416": {
     "description": {
-      "en": "Italian saint"
+      "en": "Italian saint",
+      "de": "Mönch (927–1000)"
     },
     "born": {
       "year": 927,
@@ -90258,7 +90474,8 @@
   "Q3740312": {
     "description": {
       "en": "6th century saint",
-      "it": "santa italiana"
+      "it": "santa italiana",
+      "fr": "sainte"
     },
     "born": {
       "year": 501,
@@ -90364,7 +90581,8 @@
   "Q3742628": {
     "description": {
       "en": "Italian presbyter (1821–1893)",
-      "it": "sacerdote italiano"
+      "it": "sacerdote italiano",
+      "de": "Presbyter (1821–1893)"
     },
     "born": {
       "year": 1821,
@@ -90585,7 +90803,8 @@
   "Q3750782": {
     "description": {
       "en": "Italian franciscan, blessed",
-      "it": "religioso e sacerdote italiano, beato"
+      "it": "religioso e sacerdote italiano, beato",
+      "de": "Ordenspriester (1251–1322)"
     },
     "born": {
       "year": 1251,
@@ -90608,6 +90827,7 @@
     "description": {
       "en": "Spanish religious (1881–1936)",
       "it": "religiosa spagnola",
+      "de": "spanische Nonne und Ordensangehörige (1881–1936)",
       "es": "religiosa española, beata, fundadora de la orden de las Hermanas de la Caridad del Sagrado Corazón de Jesús"
     },
     "born": {
@@ -90630,6 +90850,7 @@
       "en": "Spanish presbyter",
       "it": "sacerdote spagnolo",
       "fr": "prêtre dominicain espagnol, béatifié",
+      "de": "spanischer Presbyter (1644–1713)",
       "es": "religioso dominico español (1644-1713)"
     },
     "born": {
@@ -90737,7 +90958,8 @@
     "description": {
       "en": "Roman Catholic saint and bishop of Potenza (?-1119)",
       "it": "vescovo e santo cattolico italiano (?-1119)",
-      "fr": "évêque et saint catholique italien (?-1119)"
+      "fr": "évêque et saint catholique italien (?-1119)",
+      "de": "Bischof (–1119)"
     },
     "born": null,
     "died": {
@@ -90761,6 +90983,7 @@
       "en": "Italian bishop",
       "it": "vescovo e santo italiano",
       "fr": "évêque chrétien du début du VIe siècle",
+      "de": "Presbyter (–540)",
       "es": "obispo italiano"
     },
     "born": {
@@ -90855,7 +91078,8 @@
   "Q3762059": {
     "description": {
       "en": "Italian Catholic priest, physician and blessed (1834–1888)",
-      "it": "sacerdote e medico italiano"
+      "it": "sacerdote e medico italiano",
+      "de": "Chirurg und Presbyter (1834–1888)"
     },
     "born": {
       "year": 1834,
@@ -90883,7 +91107,8 @@
     "description": {
       "en": "Dominican priest and ascetic",
       "it": "sacerdote italiano",
-      "fr": "prêtre dominicain"
+      "fr": "prêtre dominicain",
+      "de": "katholischer Priester (1231–1314)"
     },
     "born": {
       "year": 1231,
@@ -90932,7 +91157,8 @@
     "description": {
       "en": "Italian Roman Catholic monk and abbot",
       "it": "monaco e abate cattolico italiano",
-      "fr": "moine et abbé catholique italien"
+      "fr": "moine et abbé catholique italien",
+      "de": "Prior und römisch-katholischer Mönch (1158–1248)"
     },
     "born": {
       "year": 1158,
@@ -90980,7 +91206,8 @@
   },
   "Q3765849": {
     "description": {
-      "it": "vescovo cattolico e santo italiano"
+      "it": "vescovo cattolico e santo italiano",
+      "de": "Presbyter (–1117)"
     },
     "born": null,
     "died": {
@@ -90995,7 +91222,7 @@
   },
   "Q3766297": {
     "description": {
-      "en": "Italian recluse and Blessed"
+      "en": "13th-14th-century Italian recluse, Catholic blessed, associated with Signa near Florence"
     },
     "born": {
       "year": 1266,
@@ -91238,7 +91465,8 @@
   "Q3768471": {
     "description": {
       "en": "Italian Friar Minor",
-      "it": "religioso e presbitero italiano"
+      "it": "religioso e presbitero italiano",
+      "de": "katholischer Priester und katholischer Theologe (1259–1322)"
     },
     "born": {
       "year": 1259,
@@ -91267,6 +91495,7 @@
       "en": "Italian bishop and saint",
       "it": "vescovo e santo italiano",
       "fr": "évêque et saint italien",
+      "de": "katholischer Priester und katholischer Theologe (–1095)",
       "es": "obispo y santo italiano"
     },
     "born": {
@@ -91321,7 +91550,8 @@
     },
     "image": null,
     "wikipedia": {
-      "it": "Girolamo Gherarducci"
+      "it": "Girolamo Gherarducci",
+      "es": "Girolamo Gherarducci"
     }
   },
   "Q3769257": {
@@ -91415,6 +91645,7 @@
     "description": {
       "en": "Spanish religious (1625-1696)",
       "it": "religiosa spagnola",
+      "de": "Ordensangehörige (1625–1696)",
       "es": "religiosa católica española (1625-1696)"
     },
     "born": {
@@ -91445,6 +91676,8 @@
     "description": {
       "en": "Italian presbyter (1843–1915)",
       "it": "sacerdote italiano",
+      "fr": "prêtre italien",
+      "de": "Presbyter (1843–1915)",
       "es": "presbítero italiano (1843-1915)"
     },
     "born": {
@@ -91648,8 +91881,8 @@
       "es": "obispo católico"
     },
     "born": {
-      "year": 1300,
-      "precision": "century",
+      "year": 1290,
+      "precision": "year",
       "circa": false
     },
     "died": {
@@ -91669,6 +91902,7 @@
     "description": {
       "en": "Portuguese Roman Catholic saint",
       "it": "religioso portoghese",
+      "de": "katholischer Priester (1187–1259)",
       "pt": "santo católico romano português"
     },
     "born": {
@@ -91698,7 +91932,9 @@
   "Q3776811": {
     "description": {
       "en": "Italian beatified (1883-1902)",
-      "it": "religioso e beato italiano (1883-1902)"
+      "it": "religioso e beato italiano (1883-1902)",
+      "fr": "religieux passioniste italien",
+      "de": "katholischer Priester (1883–1902)"
     },
     "born": {
       "year": 1883,
@@ -91781,7 +92017,8 @@
   "Q3779522": {
     "description": {
       "en": "Italian priest",
-      "it": "vescovo cattolico italiano"
+      "it": "vescovo cattolico italiano",
+      "de": "italienischer katholischer Priester (1004–1070)"
     },
     "born": {
       "year": 1004,
@@ -91949,7 +92186,8 @@
     "description": {
       "en": "Ugandan Roman Catholic martyr (1860–1885)",
       "it": "presbitero ugandese",
-      "fr": "martyr en Ouganda, saint catholique"
+      "fr": "martyr en Ouganda, saint catholique",
+      "de": "Haushofmeister (1860–1885)"
     },
     "born": {
       "year": 1860,
@@ -92008,7 +92246,8 @@
     "description": {
       "en": "Spanish Roman Catholic priest, founder and blessed (1831-1905)",
       "it": "presbitero, fondatore e beato cattolico spagnolo (1831-1905)",
-      "fr": "prêtre, fondateur et bienheureux catholique espagnol (1831-1905)"
+      "fr": "prêtre, fondateur et bienheureux catholique espagnol (1831-1905)",
+      "de": "spanischer Presbyter (1831–1905)"
     },
     "born": {
       "year": 1831,
@@ -92038,6 +92277,7 @@
       "en": "Spanish missionary",
       "it": "missionario spagnolo",
       "fr": "missionnaire espagnol",
+      "de": "spanischer Missionar (1563–1631)",
       "es": "misionero español",
       "pt": "missionário espanhol"
     },
@@ -92203,7 +92443,8 @@
   "Q3818636": {
     "description": {
       "en": "Archbishop of Milan, Saint",
-      "it": "arcivescovo italiano"
+      "it": "arcivescovo italiano",
+      "de": "Erzbischof (–685)"
     },
     "born": null,
     "died": {
@@ -92379,7 +92620,8 @@
     "description": {
       "en": "Italian Roman Catholic religious sister and blessed (1786-1859)",
       "it": "religiosa e beata cattolica italiana (1786-1859)",
-      "fr": "religieuse et bienheureuse catholique italienne (1786-1859)"
+      "fr": "religieuse et bienheureuse catholique italienne (1786-1859)",
+      "de": "Nonne und Ordensangehörige (1786–1859)"
     },
     "born": {
       "year": 1786,
@@ -92710,7 +92952,9 @@
   },
   "Q3826850": {
     "description": {
-      "it": "vescovo cattolico italiano"
+      "it": "vescovo cattolico italiano",
+      "fr": "saint",
+      "de": "katholischer Priester und katholischer Bischof (1124–1198)"
     },
     "born": {
       "year": 1124,
@@ -92755,7 +92999,9 @@
     }
   },
   "Q3828050": {
-    "description": {},
+    "description": {
+      "fr": "saint"
+    },
     "born": {
       "year": 201,
       "precision": "century",
@@ -92833,7 +93079,8 @@
   "Q3831629": {
     "description": {
       "en": "6th century saint",
-      "it": "religiosa italiana"
+      "it": "religiosa italiana",
+      "fr": "sainte"
     },
     "born": null,
     "died": {
@@ -92875,7 +93122,8 @@
   "Q3837003": {
     "description": {
       "en": "bishop of Sipontum and Saint",
-      "it": "santo venerato dalla Chiesa cattolica"
+      "it": "santo venerato dalla Chiesa cattolica",
+      "de": "Presbyter (440–545)"
     },
     "born": {
       "year": 440,
@@ -93187,7 +93435,11 @@
       "it": "vescovo italiano"
     },
     "born": null,
-    "died": null,
+    "died": {
+      "year": 600,
+      "precision": "century",
+      "circa": false
+    },
     "image": null,
     "wikipedia": {
       "it": "Marcellino di Ancona"
@@ -93197,7 +93449,8 @@
     "description": {
       "en": "Syrian monk",
       "it": "abate siriano",
-      "fr": "moine syrien du V° siècle, higoumène à Constantinople"
+      "fr": "moine syrien du V° siècle, higoumène à Constantinople",
+      "de": "Mönch (–485)"
     },
     "born": {
       "year": 401,
@@ -93223,7 +93476,8 @@
   },
   "Q3847152": {
     "description": {
-      "it": "religiosa italiana"
+      "it": "religiosa italiana",
+      "de": "Nonne und Ordensangehörige (1514–1577)"
     },
     "born": {
       "year": 1514,
@@ -93249,7 +93503,8 @@
   },
   "Q3847211": {
     "description": {
-      "it": "beata italiana (1884-1965)"
+      "it": "beata italiana (1884-1965)",
+      "de": "italienische Pädagogin und Erzieherin (1884–1965)"
     },
     "born": {
       "year": 1884,
@@ -93335,6 +93590,7 @@
     "description": {
       "en": "Italian nun (1862-1934)",
       "it": "religiosa italiana (1862-1934)",
+      "fr": "religieuse italienne (1862-1934)",
       "de": "italienische Ordensfrau und Heilige (1862–1934)"
     },
     "born": {
@@ -93695,7 +93951,8 @@
     "description": {
       "en": "French saint",
       "it": "religioso e abate franco",
-      "fr": "abbé franc"
+      "fr": "abbé franc",
+      "de": "Mönch (–520)"
     },
     "born": null,
     "died": {
@@ -93714,7 +93971,8 @@
     "description": {
       "en": "Bishop of Naples",
       "it": "vescovo italiano",
-      "fr": "évêque de Naples"
+      "fr": "évêque de Naples",
+      "de": "Theologe und Bischof (–361)"
     },
     "born": {
       "year": 350,
@@ -93795,7 +94053,8 @@
     "description": {
       "en": "Italian monk and bishop",
       "it": "monaco e vescovo italiano",
-      "fr": "évêque et saint italien"
+      "fr": "évêque et saint italien",
+      "de": "italienischer Mönch"
     },
     "born": null,
     "died": null,
@@ -93942,7 +94201,12 @@
       "precision": "century",
       "circa": false
     },
-    "image": null,
+    "image": {
+      "file": "Saint martyr Myrope.jpg",
+      "author": "unknown, dead before 1923",
+      "license": "Public domain",
+      "license_url": null
+    },
     "wikipedia": {
       "it": "Mirope di Chio"
     }
@@ -93970,7 +94234,8 @@
     "description": {
       "en": "Italian Minim",
       "it": "religioso italiano",
-      "fr": "mystique catholique du royaume de Naples"
+      "fr": "mystique catholique du royaume de Naples",
+      "de": "Ordensangehöriger und Mönch (1650–1709)"
     },
     "born": {
       "year": 1650,
@@ -94054,7 +94319,8 @@
     "description": {
       "en": "Italian monk",
       "it": "santo italiano",
-      "fr": "moine italien"
+      "fr": "moine italien",
+      "de": "Mönch (1117–1167)"
     },
     "born": {
       "year": 1117,
@@ -94104,7 +94370,8 @@
     "description": {
       "en": "Italian monk",
       "it": "abate italiano",
-      "fr": "abbé italien (+1214), bienheureux"
+      "fr": "abbé italien (+1214), bienheureux",
+      "de": "Mönch (1136–1214)"
     },
     "born": {
       "year": 1136,
@@ -94151,7 +94418,8 @@
   },
   "Q3881780": {
     "description": {
-      "it": "santa cristiana"
+      "it": "santa cristiana",
+      "fr": "sainte"
     },
     "born": null,
     "died": {
@@ -94279,7 +94547,8 @@
     "description": {
       "en": "Italian bishop and saint",
       "it": "vescovo italiano",
-      "fr": "évêque"
+      "fr": "évêque",
+      "de": "katholischer Priester und Bischof (650–700)"
     },
     "born": {
       "year": 650,
@@ -94418,7 +94687,8 @@
   "Q3903740": {
     "description": {
       "en": "Italian priest",
-      "it": "sacerdote italiano"
+      "it": "sacerdote italiano",
+      "de": "katholischer Priester (1320–1365)"
     },
     "born": {
       "year": 1320,
@@ -94558,7 +94828,8 @@
   },
   "Q3904330": {
     "description": {
-      "it": "abate italiano"
+      "it": "abate italiano",
+      "fr": "saint"
     },
     "born": null,
     "died": {
@@ -94579,7 +94850,8 @@
   "Q3904348": {
     "description": {
       "en": "Italian Roman Catholic priest",
-      "it": "religioso italiano"
+      "it": "religioso italiano",
+      "de": "katholischer Priester (–1490)"
     },
     "born": {
       "year": 1435,
@@ -94695,6 +94967,7 @@
     "description": {
       "en": "Italian friar",
       "it": "religioso italiano",
+      "de": "Bruder und Mönch (–1304)",
       "es": "beato de la iglesia católica"
     },
     "born": {
@@ -94829,6 +95102,7 @@
     "description": {
       "en": "Spanish nun and martyr (1853–1936)",
       "it": "religiosa spagnola",
+      "de": "spanische Nonne (1853–1936)",
       "es": "religiosa española y mártir"
     },
     "born": {
@@ -94856,7 +95130,8 @@
   "Q3940570": {
     "description": {
       "en": "bishop and saint",
-      "it": "vescovo italiano"
+      "it": "vescovo italiano",
+      "de": "Presbyter (275–360)"
     },
     "born": {
       "year": 275,
@@ -95009,7 +95284,8 @@
   "Q3947636": {
     "description": {
       "en": "Archbishop of Milan",
-      "it": "arcivescovo siriano"
+      "it": "arcivescovo siriano",
+      "fr": "saint"
     },
     "born": null,
     "died": {
@@ -95149,9 +95425,19 @@
     }
   },
   "Q3949015": {
-    "description": {},
-    "born": null,
-    "died": null,
+    "description": {
+      "fr": "sainte"
+    },
+    "born": {
+      "year": 100,
+      "precision": "century",
+      "circa": false
+    },
+    "died": {
+      "year": 100,
+      "precision": "century",
+      "circa": false
+    },
     "image": null,
     "wikipedia": {
       "it": "Felicissima di Todi"
@@ -95238,7 +95524,8 @@
   "Q3953799": {
     "description": {
       "en": "Italian Oratorian priest",
-      "it": "presbitero italiano"
+      "it": "presbitero italiano",
+      "de": "Presbyter (1629–1710)"
     },
     "born": {
       "year": 1629,
@@ -95265,7 +95552,8 @@
   "Q3954029": {
     "description": {
       "en": "Italian presbyter",
-      "it": "presbitero e militare italiano"
+      "it": "presbitero e militare italiano",
+      "de": "Priester (1908–1941)"
     },
     "born": {
       "year": 1908,
@@ -95331,7 +95619,8 @@
   "Q3958514": {
     "description": {
       "it": "vescovo italiano",
-      "fr": "évêque de Septempeda"
+      "fr": "évêque de Septempeda",
+      "de": "Bischof (470–550)"
     },
     "born": {
       "year": 470,
@@ -95478,6 +95767,7 @@
       "en": "Greek saint",
       "it": "monaca greca",
       "fr": "moniale, martyre et sainte chrétienne",
+      "de": "Nonne (700–726)",
       "es": "monja y mártir cristiana (f. 729)"
     },
     "born": {
@@ -95568,7 +95858,8 @@
     "description": {
       "en": "Italian Catholic priest (1831-1891)",
       "it": "presbitero italiano (1831-1891)",
-      "fr": "prêtre italien et fondateur de la Charité du Très Précieux Sang"
+      "fr": "prêtre italien et fondateur de la Charité du Très Précieux Sang",
+      "de": "Presbyter (1831–1891)"
     },
     "born": {
       "year": 1831,
@@ -95796,7 +96087,8 @@
   "Q4011186": {
     "description": {
       "en": "Eoman Catholic saint",
-      "it": "vescovo italiano"
+      "it": "vescovo italiano",
+      "de": "Presbyter (–330)"
     },
     "born": null,
     "died": {
@@ -95848,7 +96140,8 @@
     "description": {
       "en": "Italian Roman Catholic priest, founder and saint",
       "it": "sacerdote, fondatore e santo cattolico italiano",
-      "fr": "prêtre, fondateur et saint catholique italien"
+      "fr": "prêtre, fondateur et saint catholique italien",
+      "de": "Presbyter (1845–1917)"
     },
     "born": {
       "year": 1845,
@@ -95871,7 +96164,8 @@
   "Q4013502": {
     "description": {
       "en": "Italian priest (1751-1831)",
-      "it": "presbitero italiano"
+      "it": "presbitero italiano",
+      "de": "Presbyter (1751–1831)"
     },
     "born": {
       "year": 1751,
@@ -95947,7 +96241,8 @@
   "Q4015258": {
     "description": {
       "en": "Italian Christian bishop, venerated as a saint by the Roman Catholic Church",
-      "it": "vescovo cristiano italiano, venerato come santo dalla Chiesa cattolica"
+      "it": "vescovo cristiano italiano, venerato come santo dalla Chiesa cattolica",
+      "de": "katholischer Priester (–96)"
     },
     "born": null,
     "died": {
@@ -95995,7 +96290,8 @@
     "description": {
       "en": "bishop of Ivrea",
       "it": "vescovo italiano",
-      "fr": "saint et évêque d'Ivrée"
+      "fr": "saint et évêque d'Ivrée",
+      "de": "katholischer Priester (930–1011)"
     },
     "born": {
       "year": 930,
@@ -96094,6 +96390,7 @@
     "description": {
       "en": "Italian Catholic priest (1813-1896)",
       "it": "presbitero italiano (1813-1896)",
+      "de": "Presbyter (1813–1896)",
       "es": "Sacerdote Italiano Romano católico"
     },
     "born": {
@@ -96151,7 +96448,12 @@
       "precision": "year",
       "circa": false
     },
-    "image": null,
+    "image": {
+      "file": "L'Hermitage (35) Église Notre-Dame-de-la-Purification - Intérieur - Statue de Saint-Avit de Micy.jpg",
+      "author": "Bo35bo35",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0"
+    },
     "wikipedia": {
       "fr": "Avit de Micy"
     }
@@ -96224,6 +96526,7 @@
   "Q4065365": {
     "description": {
       "fr": "prêtre, saint patron de Saulieu",
+      "de": "Priester (–177)",
       "es": "Biografía de Andoquio, sacerdote y mártir"
     },
     "born": {
@@ -96346,7 +96649,7 @@
       "license_url": null
     },
     "wikipedia": {
-      "en": "Saint Appia",
+      "en": "Apphia",
       "de": "Apphia",
       "es": "Apia de Colosas"
     }
@@ -96545,7 +96848,7 @@
     "born": {
       "year": 1585,
       "precision": "year",
-      "circa": true
+      "circa": false
     },
     "died": {
       "year": 1641,
@@ -96588,7 +96891,8 @@
   },
   "Q4086119": {
     "description": {
-      "en": "Polish Roman Catholic priest (1880–1943)"
+      "en": "Polish Roman Catholic priest (1880–1943)",
+      "de": "katholischer Priester (1880–1943)"
     },
     "born": {
       "year": 1880,
@@ -96735,7 +97039,8 @@
   },
   "Q4103195": {
     "description": {
-      "en": "Catholic Saint (1886–1900)"
+      "en": "Catholic Saint (1886–1900)",
+      "it": "santa e martire dalla Chiesa cattolica"
     },
     "born": {
       "year": 1886,
@@ -96749,7 +97054,8 @@
     },
     "image": null,
     "wikipedia": {
-      "en": "Anna Wang"
+      "en": "Anna Wang",
+      "it": "Anna Wang"
     }
   },
   "Q4103208": {
@@ -97087,7 +97393,8 @@
   "Q4127503": {
     "description": {
       "en": "Saint",
-      "it": "santo cristiano"
+      "it": "santo cristiano",
+      "de": "Diakon und Priester (–212)"
     },
     "born": {
       "year": 101,
@@ -97114,6 +97421,7 @@
     "description": {
       "en": "Italian Franciscan, missionary, martyr, Catholic saint (1869-1900)",
       "fr": "franciscain italien, martyr en Chine, saint",
+      "de": "Missionar (1869–1900)",
       "es": "franciscano, santo"
     },
     "born": {
@@ -97254,7 +97562,8 @@
     "description": {
       "en": "Byzantine monk",
       "it": "monaco bizantino",
-      "fr": "religieux byzantin ayant défendu le culte des icônes pendant la 2e période iconoclaste (815-843)"
+      "fr": "religieux byzantin ayant défendu le culte des icônes pendant la 2e période iconoclaste (815-843)",
+      "de": "Mönch (797–842)"
     },
     "born": {
       "year": 797,
@@ -97341,6 +97650,7 @@
   "Q4154944": {
     "description": {
       "en": "Polish Roman Catholic saint (1908–1942)",
+      "de": "polnischer Katholischer Priester des Römischen Ritus und Vikar (1908–1942)",
       "es": "sacerdote, mártir y beato polaco (1908-1942)"
     },
     "born": {
@@ -97360,7 +97670,9 @@
     }
   },
   "Q4157702": {
-    "description": {},
+    "description": {
+      "de": "polnischer Vikar und katholischer Priester (1884–1940)"
+    },
     "born": {
       "year": 1884,
       "precision": "year",
@@ -97565,7 +97877,8 @@
   "Q4171372": {
     "description": {
       "en": "Polish Capuchin friar and martyr (1888–1942)",
-      "it": "frate cappuccino polacco"
+      "it": "frate cappuccino polacco",
+      "de": "Kleriker und Bruder (1888–1942)"
     },
     "born": {
       "year": 1888,
@@ -97718,7 +98031,8 @@
   "Q4186712": {
     "description": {
       "en": "Polish religious brother of the Sacred Heart, martyr at Dachau (died 1945)",
-      "it": "religioso polacco dei Fratelli del Sacro Cuore, martire a Dachau (morto nel 1945)"
+      "it": "religioso polacco dei Fratelli del Sacro Cuore, martire a Dachau (morto nel 1945)",
+      "de": "polnischer katholischer Priester und Mönch (1904–1945)"
     },
     "born": {
       "year": 1904,
@@ -98965,7 +99279,8 @@
   "Q4327084": {
     "description": {
       "en": "Polish nun and physician (1885–1942)",
-      "fr": "religieuse polonaise"
+      "fr": "religieuse polonaise",
+      "de": "Nonne (1885–1942)"
     },
     "born": {
       "year": 1885,
@@ -99411,7 +99726,8 @@
     "image": null,
     "wikipedia": {
       "en": "Francis Serrano",
-      "it": "Francisco Serrano Frías"
+      "it": "Francisco Serrano Frías",
+      "fr": "François Serrano"
     }
   },
   "Q4420732": {
@@ -99511,7 +99827,8 @@
     "description": {
       "en": "Italian nun (1439-1491)",
       "it": "religiosa italiana",
-      "fr": "jeanne Scopelli (1439-1491), première carmélite italienne. Fondatrice d'un couvent"
+      "fr": "jeanne Scopelli (1439-1491), première carmélite italienne. Fondatrice d'un couvent",
+      "de": "Nonne (1439–1491)"
     },
     "born": {
       "year": 1439,
@@ -99895,6 +100212,7 @@
       "en": "4th-century martyr",
       "it": "vescovo romano",
       "fr": "martyr et saint chrétien",
+      "de": "katholischer Priester (247–303)",
       "es": "mártir cristiano"
     },
     "born": {
@@ -101117,7 +101435,9 @@
   },
   "Q4718153": {
     "description": {
-      "en": "Christian martyr"
+      "en": "Christian martyr",
+      "it": "santo e martire cristiano",
+      "fr": "martyr et saint chrétien, fêté le 24 avril et le 2 juin"
     },
     "born": null,
     "died": {
@@ -101125,9 +101445,15 @@
       "precision": "year",
       "circa": false
     },
-    "image": null,
+    "image": {
+      "file": "Saint Irénée vitrail de saint alexandre.jpg",
+      "author": "Sicarov",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
     "wikipedia": {
-      "en": "Alexander (martyr)"
+      "en": "Alexander (martyr)",
+      "es": "Alejandro de Lyon"
     }
   },
   "Q4719921": {
@@ -101174,7 +101500,8 @@
     "description": {
       "en": "Italian teacher and diplomat (1220–1287)",
       "it": "domenicano (1220 - 1287)",
-      "fr": "enseignant et diplomate italien"
+      "fr": "enseignant et diplomate italien",
+      "de": "Lehrer (1220–1287)"
     },
     "born": {
       "year": 1220,
@@ -101437,6 +101764,7 @@
   "Q4773777": {
     "description": {
       "en": "Italian Dominican Superior",
+      "de": "katholischer Priester (1394–1459)",
       "es": "religioso y beato italiano de la Orden de Predicadores (1394-1459)"
     },
     "born": {
@@ -101518,7 +101846,8 @@
   "Q4780247": {
     "description": {
       "en": "Bishop of Valence",
-      "fr": "évêque de Valence (France)"
+      "fr": "évêque de Valence (France)",
+      "de": "katholischer Bischof (453–520)"
     },
     "born": {
       "year": 453,
@@ -101559,7 +101888,8 @@
   "Q4810688": {
     "description": {
       "en": "3rd century Christian priest and martyr",
-      "fr": "martyr et saint chrétien"
+      "fr": "martyr et saint chrétien",
+      "de": "katholischer Priester (–223)"
     },
     "born": null,
     "died": {
@@ -101597,6 +101927,7 @@
       "en": "Bishop of Auxerre",
       "it": "vescovo franco",
       "fr": "évêque d'Auxerre, canonisé, mort en 603",
+      "de": "Schriftsteller und Presbyter (573–603)",
       "es": "obispo de Auxerre durante el siglo VI, venerado como santo por la Iglesia católica y la Iglesia ortodoxa"
     },
     "born": {
@@ -101676,6 +102007,7 @@
       "en": "French politician",
       "it": "politico francese",
       "fr": "personnalité politique française",
+      "de": "französischer katholischer Priester und Politiker (1727–1792)",
       "es": "político francés",
       "pt": "político francês"
     },
@@ -101789,6 +102121,7 @@
     "description": {
       "en": "Passionist priest (1831-1911)",
       "it": "sacerdote italiano (1831-1911)",
+      "de": "katholischer Priester und katholischer Theologe (1831–1911)",
       "es": "religioso italiano"
     },
     "born": {
@@ -101998,7 +102331,8 @@
   "Q4942557": {
     "description": {
       "en": "Benedictine abbot and saint",
-      "it": "abate e santo"
+      "it": "abate e santo",
+      "de": "Anachoret (–1026)"
     },
     "born": null,
     "died": {
@@ -102040,7 +102374,8 @@
     "description": {
       "en": "Beatified Puerto Rican (1918-1963)",
       "it": "catechista e beato portoricano (1918–1963)",
-      "fr": "laique portoricain béatifié (1918-1963)"
+      "fr": "laique portoricain béatifié (1918-1963)",
+      "de": "US-amerikanischer Liturgiker (1918–1963)"
     },
     "born": {
       "year": 1918,
@@ -102115,7 +102450,8 @@
   "Q5112023": {
     "description": {
       "en": "English Roman Catholic priest",
-      "fr": "prêtre catholique et martyr anglais"
+      "fr": "prêtre catholique et martyr anglais",
+      "de": "Priester und Politiker (1562–1588)"
     },
     "born": {
       "year": 1562,
@@ -102324,6 +102660,7 @@
     "description": {
       "en": "bishop of Aquino in the 6th century, saint",
       "it": "religioso italiano",
+      "de": "katholischer Priester (–570)",
       "es": "santo católico italiano"
     },
     "born": null,
@@ -102643,6 +102980,7 @@
   "Q5344685": {
     "description": {
       "en": "English martyr",
+      "de": "katholischer Priester und katholischer Theologe (1561–1606)",
       "es": "sacerdote jesuita inglés"
     },
     "born": {
@@ -102883,6 +103221,7 @@
       "en": "bishop",
       "it": "vescovo di Tours",
       "fr": "évêque de Tours",
+      "de": "Presbyter (–461)",
       "es": "obispo de Tours"
     },
     "born": {
@@ -103606,7 +103945,8 @@
     "description": {
       "en": "Spanish Jesuit",
       "it": "gesuita e beato spagnolo (1857-1929)",
-      "fr": "jésuite espagnol"
+      "fr": "jésuite espagnol",
+      "de": "spanischer Laienbruder (1857–1929)"
     },
     "born": {
       "year": 1857,
@@ -103893,6 +104233,7 @@
   "Q6070649": {
     "description": {
       "it": "agostiniano martire in Giappone",
+      "de": "spanischer Katholischer Priester des Römischen Ritus und Missionar (–1622)",
       "es": "agustino martirizado en Japón"
     },
     "born": {
@@ -104028,6 +104369,7 @@
   "Q6161375": {
     "description": {
       "en": "Spanish engineer and martyr",
+      "de": "spanischer Ingenieur (1889–1937)",
       "es": "Beato y mártir español (1889-1937)"
     },
     "born": {
@@ -104178,8 +104520,9 @@
   },
   "Q6222334": {
     "description": {
-      "en": "English theologian",
+      "en": "English Catholic academic jurist and lay theologian, martyred in 1583, beatified in 1929  (ca. 1549–1583)",
       "it": "accademico inglese",
+      "de": "englischer katholischer Rechtswissenschaftler und Laientheologe, 1583 als Märtyrer gestorben, 1929 seliggesprochen  (ca. 1549–1583)",
       "es": "académico británico"
     },
     "born": {
@@ -104192,7 +104535,12 @@
       "precision": "year",
       "circa": false
     },
-    "image": null,
+    "image": {
+      "file": "Blessed John Bodey.jpg",
+      "author": "Anonymus author of the 18th century",
+      "license": "Public domain",
+      "license_url": null
+    },
     "wikipedia": {
       "en": "John Bodey",
       "it": "John Bodey",
@@ -104651,7 +104999,8 @@
   },
   "Q6264803": {
     "description": {
-      "en": "English convert to Roman Catholicism"
+      "en": "English convert to Roman Catholicism",
+      "fr": "prêtre franciscain anglais"
     },
     "born": {
       "year": 1603,
@@ -105220,7 +105569,7 @@
   },
   "Q6787626": {
     "description": {
-      "en": "Ugandan Roman Catholic martyr",
+      "en": "catholic Ugandan martyr, and one of those who were not killed from Namugongo.",
       "fr": "saint catholique"
     },
     "born": {
@@ -105435,6 +105784,7 @@
   "Q6915661": {
     "description": {
       "en": "Arab saint and bishop",
+      "fr": "saint",
       "es": "obispo y santo árabe"
     },
     "born": null,
@@ -105593,6 +105943,7 @@
       "en": "French Minim friar, priest and founder (1621-1686)",
       "it": "religioso francese",
       "fr": "prêtre catholique français",
+      "de": "französischer Ordenspriester und Ordensgründer (1621–1686)",
       "pt": "Padre francês"
     },
     "born": {
@@ -106226,7 +106577,9 @@
   },
   "Q7327251": {
     "description": {
-      "en": "16th-century Roman Catholic martyr",
+      "en": "English Roman Catholic martyr and blessed (? - 1586)",
+      "it": "martire e beato cattolico inglese (? - 1586)",
+      "fr": "martyr et bienheuruex catholique anglais (? - 1586)",
       "es": "laico católico inglés, venerado como mártir y beato (f. 1586)"
     },
     "born": {
@@ -106843,7 +107196,8 @@
   "Q7401926": {
     "description": {
       "en": "Irish missionary in Scotland",
-      "it": "vescovo di Rosemarkie"
+      "it": "vescovo di Rosemarkie",
+      "fr": "saint"
     },
     "born": {
       "year": 530,
@@ -107493,6 +107847,7 @@
     },
     "wikipedia": {
       "en": "Thomas Pickering (martyr)",
+      "it": "Thomas Pickering",
       "fr": "Thomas Pickering"
     }
   },
@@ -108096,6 +108451,7 @@
   "Q8012826": {
     "description": {
       "en": "English Jesuit and Catholic martyr",
+      "fr": "prêtre jésuite anglais",
       "es": "jesuita y mártir inglés"
     },
     "born": {
@@ -110953,7 +111309,7 @@
   "Q9299178": {
     "description": {
       "en": "Spanish Dominican missionary, bishop and martyr in Vietnam, saint of the Roman Catholic Church",
-      "it": "vescovo cattolico spagnolo",
+      "it": "vescovo romano cattolico spagnolo, martire, santo della Chiesa cattolica",
       "es": "religioso español"
     },
     "born": {
@@ -112712,7 +113068,7 @@
   },
   "Q10853573": {
     "description": {
-      "en": "Christian saint and martyr",
+      "en": "Christian martyr",
       "it": "santo e martire cristiano",
       "fr": "martyr et saint chrétien, fêté le 24 avril et le 2 juin"
     },
@@ -112729,6 +113085,7 @@
       "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     "wikipedia": {
+      "en": "Alexander (martyr)",
       "es": "Alejandro de Lyon"
     }
   },
@@ -114752,7 +115109,8 @@
   "Q11733949": {
     "description": {
       "en": "Bulgarian saint",
-      "fr": "prêtre bulgare, martyr béatifié"
+      "fr": "prêtre bulgare, martyr béatifié",
+      "de": "bulgarischer Ordenspriester (1893–1952)"
     },
     "born": {
       "year": 1893,
@@ -115155,6 +115513,7 @@
       "en": "Spanish Catholic priest",
       "it": "sacerdote cattolico (1889-1936)",
       "fr": "prêtre catholique espagnol",
+      "de": "spanischer katholischer Priester (1889–1936)",
       "es": "Sacerdote diocesano, beato"
     },
     "born": {
@@ -118707,8 +119066,8 @@
       "de": "Katholischer Märtyrer, gestorben 22. Juli 1679"
     },
     "born": {
-      "year": 1649,
-      "precision": "century",
+      "year": 1630,
+      "precision": "year",
       "circa": false
     },
     "died": {
@@ -119963,7 +120322,7 @@
       "license_url": null
     },
     "wikipedia": {
-      "es": "Atilano Cruz"
+      "es": "Atilano Cruz Alvarado"
     }
   },
   "Q16532331": {
@@ -120340,7 +120699,8 @@
   "Q16587749": {
     "description": {
       "en": "Italian presbyter",
-      "it": "religioso italiano"
+      "it": "religioso italiano",
+      "fr": "bienheureux"
     },
     "born": {
       "year": 1180,
@@ -122296,10 +122656,17 @@
     }
   },
   "Q19204109": {
-    "description": {},
+    "description": {
+      "en": "Martyr"
+    },
     "born": null,
     "died": null,
-    "image": null,
+    "image": {
+      "file": "Stamboom s. Humbelindis - Marienlof 07.jpg",
+      "author": "Unknown author",
+      "license": "Public domain",
+      "license_url": null
+    },
     "wikipedia": {}
   },
   "Q19204111": {
@@ -122418,7 +122785,8 @@
   },
   "Q19843770": {
     "description": {
-      "fr": "martyr jésuite"
+      "fr": "martyr jésuite",
+      "de": "katholischer Priester und katholischer Theologe (–1593)"
     },
     "born": {
       "year": 1556,
@@ -122443,6 +122811,7 @@
   "Q19843911": {
     "description": {
       "it": "vescovo cattolico francese",
+      "de": "französischer Bischof und Erzbischof",
       "es": "arzobispo de Vienne (s. V)"
     },
     "born": null,
@@ -122454,7 +122823,8 @@
   },
   "Q19844464": {
     "description": {
-      "it": "monaca camaldolese e beata"
+      "it": "monaca camaldolese e beata",
+      "de": "Nonne (–1269)"
     },
     "born": {
       "year": 1250,
@@ -122473,6 +122843,7 @@
   },
   "Q19858478": {
     "description": {
+      "de": "Missionar und katholischer Priester (1551–1583)",
       "pt": "mártir católico"
     },
     "born": {
@@ -122548,7 +122919,8 @@
   "Q19984448": {
     "description": {
       "en": "Italian Roman Catholic priest",
-      "it": "religioso e presbitero italiano"
+      "it": "religioso e presbitero italiano",
+      "de": "katholischer Priester (1280–1311)"
     },
     "born": {
       "year": 1280,
@@ -122681,7 +123053,9 @@
     "wikipedia": {}
   },
   "Q20028203": {
-    "description": {},
+    "description": {
+      "de": "Missionar und katholischer Priester (–1583)"
+    },
     "born": {
       "year": 1551,
       "precision": "year",
@@ -122712,6 +123086,7 @@
   },
   "Q20028600": {
     "description": {
+      "en": "Catholic priest and martyr (died 1572)",
       "de": "Priester des Prämostratenserordens, der als Märtyrer verstarb"
     },
     "born": {
@@ -122819,7 +123194,8 @@
   },
   "Q20029022": {
     "description": {
-      "en": "16th-century Augustinian and martyr"
+      "en": "16th-century Augustinian and martyr",
+      "de": "Mönch (1580–1632)"
     },
     "born": {
       "year": 1580,
@@ -122850,7 +123226,8 @@
   },
   "Q20029145": {
     "description": {
-      "en": "Italian Roman Catholic priest"
+      "en": "Italian Roman Catholic priest",
+      "de": "katholischer Priester (–1244)"
     },
     "born": null,
     "died": {
@@ -122908,6 +123285,7 @@
   },
   "Q20029401": {
     "description": {
+      "de": "katholischer Priester (1410–1481)",
       "es": "1410-1481"
     },
     "born": {
@@ -123079,6 +123457,7 @@
   "Q20030845": {
     "description": {
       "en": "Italian Roman Third Order Dominican",
+      "de": "katholischer Priester (1240–1319)",
       "es": "1240-1319"
     },
     "born": {
@@ -123326,6 +123705,7 @@
   "Q20604630": {
     "description": {
       "en": "writer",
+      "de": "einer der Märtyrer von Nagasaki",
       "es": "religioso español, venerado como santo en la iglesia católica"
     },
     "born": {
@@ -123351,6 +123731,7 @@
   "Q20604636": {
     "description": {
       "it": "martire in Giappone",
+      "fr": "laïc catholique japonais",
       "de": "Märtyrer"
     },
     "born": {
@@ -123911,7 +124292,8 @@
   "Q21198620": {
     "description": {
       "en": "monk (760 ca.-836 ca.)",
-      "it": "monaco (760 ca.-836 ca.)"
+      "it": "monaco (760 ca.-836 ca.)",
+      "de": "Mönch (760–836)"
     },
     "born": {
       "year": 760,
@@ -124111,7 +124493,8 @@
   },
   "Q21714682": {
     "description": {
-      "en": "Roman martyr venerated as saint"
+      "en": "Roman martyr venerated as saint",
+      "fr": "saint"
     },
     "born": null,
     "died": {
@@ -124124,7 +124507,8 @@
   },
   "Q21714683": {
     "description": {
-      "en": "3rd Roman martyr venerated as saint"
+      "en": "3rd Roman martyr venerated as saint",
+      "fr": "saint"
     },
     "born": null,
     "died": {
@@ -124214,7 +124598,8 @@
   "Q22248197": {
     "description": {
       "en": "Catholic bishop and saint (5th century)",
-      "fr": "évêque d'Auxerre"
+      "fr": "évêque d'Auxerre",
+      "de": "katholischer Priester"
     },
     "born": {
       "year": 450,
@@ -124271,7 +124656,8 @@
   "Q22580272": {
     "description": {
       "en": "bishop and saint",
-      "it": "vescovo e santo"
+      "it": "vescovo e santo",
+      "de": "katholischer Priester und Bischof"
     },
     "born": {
       "year": 400,
@@ -124292,7 +124678,8 @@
     "description": {
       "en": "bishop and saint",
       "it": "vescovo e santo",
-      "fr": "évêque et saint"
+      "fr": "évêque et saint",
+      "de": "katholischer Priester und Bischof (–430)"
     },
     "born": {
       "year": 350,
@@ -124467,7 +124854,8 @@
     "description": {
       "en": "Italian Roman Catholic nun and blessed",
       "it": "religiosa e beata italiana",
-      "fr": "religieuse et bienheureuse catholique italienne"
+      "fr": "religieuse et bienheureuse catholique italienne",
+      "de": "Nonne (1847–1916)"
     },
     "born": {
       "year": 1847,
@@ -124516,7 +124904,8 @@
   },
   "Q23770631": {
     "description": {
-      "it": "presbitero italiano"
+      "it": "presbitero italiano",
+      "de": "Presbyter (1444–1504)"
     },
     "born": {
       "year": 1444,
@@ -124536,7 +124925,8 @@
   "Q23770632": {
     "description": {
       "en": "Italian priest from L'Aquila (AQ)",
-      "it": "presbitero italiano"
+      "it": "presbitero italiano",
+      "de": "Presbyter (1435–1504)"
     },
     "born": {
       "year": 1435,
@@ -124660,7 +125050,8 @@
     "description": {
       "en": "historical Italian religious woman",
       "it": "religiosa italiana",
-      "fr": "tertiaire dominicaine (1264-1306), reconnue bienheureuse par l'Église catholique"
+      "fr": "tertiaire dominicaine (1264-1306), reconnue bienheureuse par l'Église catholique",
+      "de": "Ordensangehörige (1264–1306)"
     },
     "born": {
       "year": 1264,
@@ -124750,7 +125141,8 @@
   "Q23829677": {
     "description": {
       "en": "saint",
-      "it": "vescovo romano"
+      "it": "vescovo romano",
+      "fr": "saint"
     },
     "born": {
       "year": 266,
@@ -124799,7 +125191,8 @@
   "Q23830070": {
     "description": {
       "en": "Siennese saint (1263–1328)",
-      "it": "presbitero italiano"
+      "it": "presbitero italiano",
+      "de": "Presbyter (1266–1328)"
     },
     "born": {
       "year": 1266,
@@ -126911,7 +127304,8 @@
   "Q26222370": {
     "description": {
       "en": "Italian priest",
-      "fr": "prêtre, bienheureux"
+      "fr": "prêtre, bienheureux",
+      "de": "katholischer Priester (1454–1483)"
     },
     "born": {
       "year": 1454,
@@ -126960,7 +127354,8 @@
   "Q26246968": {
     "description": {
       "en": "Franciscan tertiary and merchant of Urbino (died 1304)",
-      "it": "terziario francescano e mercante di Urbino (morto nel 1304)"
+      "it": "terziario francescano e mercante di Urbino (morto nel 1304)",
+      "de": "katholischer Priester (1240–1304)"
     },
     "born": {
       "year": 1240,
@@ -127034,7 +127429,8 @@
   },
   "Q26259937": {
     "description": {
-      "en": "Italian Roman Catholic priest (1220–1301)"
+      "en": "Italian Roman Catholic priest (1220–1301)",
+      "de": "katholischer Priester (1220–1301)"
     },
     "born": {
       "year": 1220,
@@ -127932,7 +128328,9 @@
     }
   },
   "Q29556110": {
-    "description": {},
+    "description": {
+      "de": "Bischof und Presbyter (–1254)"
+    },
     "born": null,
     "died": {
       "year": 1254,
@@ -128008,7 +128406,7 @@
       "de": "französischer Priester, Seliger der römisch-katholischen Kirche"
     },
     "born": {
-      "year": 1732,
+      "year": 1735,
       "precision": "year",
       "circa": false
     },
@@ -128526,7 +128924,8 @@
   "Q30879491": {
     "description": {
       "it": "Santa italiana",
-      "fr": "sainte"
+      "fr": "sainte",
+      "de": "Nonne (509–530)"
     },
     "born": {
       "year": 509,
@@ -128561,6 +128960,7 @@
   },
   "Q30880183": {
     "description": {
+      "fr": "martyr, saint",
       "es": "peregrino y eremita irlandés (c. s. VIII)."
     },
     "born": null,
@@ -128689,7 +129089,8 @@
   "Q37006356": {
     "description": {
       "en": "bishop of Vienne, France",
-      "fr": "évêque de Vienne (Dauphiné, France)"
+      "fr": "évêque de Vienne (Dauphiné, France)",
+      "de": "Bischof und katholischer Bischof (–490)"
     },
     "born": null,
     "died": {
@@ -129357,7 +129758,8 @@
   },
   "Q47163089": {
     "description": {
-      "en": "Spanish nun"
+      "en": "Spanish nun",
+      "de": "Nonne (1881–1936)"
     },
     "born": {
       "year": 1881,
@@ -129491,7 +129893,11 @@
     "description": {
       "it": "Seminarista cattolico"
     },
-    "born": null,
+    "born": {
+      "year": 1911,
+      "precision": "year",
+      "circa": false
+    },
     "died": {
       "year": 1936,
       "precision": "year",
@@ -130081,7 +130487,8 @@
   "Q50323768": {
     "description": {
       "en": "bishop of Auxerre",
-      "fr": "évêque (✝ 561)"
+      "fr": "évêque (✝ 561)",
+      "de": "katholischer Priester und Bischof (–561)"
     },
     "born": null,
     "died": {
@@ -130245,7 +130652,8 @@
   "Q54561861": {
     "description": {
       "en": "a martyr from Rome from the 4th century, one of the John and Paul pair",
-      "it": "martire cristiano (-362)"
+      "it": "martire cristiano (-362)",
+      "de": "Priester (–362)"
     },
     "born": null,
     "died": {
@@ -130538,8 +130946,9 @@
   },
   "Q55598525": {
     "description": {
-      "en": "2nd-century Roman saint",
-      "fr": "martyr chrétien"
+      "en": "citizen of Lugdunum martyred in the 2nd century",
+      "fr": "martyr chrétien",
+      "de": "Märtyrer und Heiliger"
     },
     "born": {
       "year": 150,
@@ -130547,7 +130956,7 @@
       "circa": false
     },
     "died": {
-      "year": 177,
+      "year": 178,
       "precision": "year",
       "circa": false
     },
@@ -130555,6 +130964,7 @@
     "wikipedia": {
       "en": "Marcel de Chalon",
       "fr": "Marcel de Chalon",
+      "de": "Marcellus (Märtyrer)",
       "es": "Marcelo de Chalon"
     }
   },
@@ -130678,8 +131088,16 @@
     "description": {
       "fr": "prêtre réfractaire catholique français"
     },
-    "born": null,
-    "died": null,
+    "born": {
+      "year": 1761,
+      "precision": "year",
+      "circa": false
+    },
+    "died": {
+      "year": 1794,
+      "precision": "year",
+      "circa": false
+    },
     "image": null,
     "wikipedia": {
       "fr": "André Fardeau"
@@ -130888,7 +131306,12 @@
       "precision": "year",
       "circa": false
     },
-    "image": null,
+    "image": {
+      "file": "Nicolas-Verron.jpg",
+      "author": "auteur inconnu",
+      "license": "Public domain",
+      "license_url": null
+    },
     "wikipedia": {
       "fr": "Nicolas Verron"
     }
@@ -131243,6 +131666,7 @@
   },
   "Q63344028": {
     "description": {
+      "de": "spanischer katholischer Priester (1893–1936)",
       "es": "sacerdote diocesano, mártir, beato"
     },
     "born": {
@@ -132377,7 +132801,12 @@
       "precision": "year",
       "circa": false
     },
-    "image": null,
+    "image": {
+      "file": "Ida Lovaniensis - Stamboom s. Humbelindis - Mariënlof.jpg",
+      "author": "Unknown author",
+      "license": "Public domain",
+      "license_url": null
+    },
     "wikipedia": {
       "en": "Ida of Louvain"
     }
@@ -133129,7 +133558,11 @@
       "it": "vescovo di Fiesole del IX secolo, santo"
     },
     "born": null,
-    "died": null,
+    "died": {
+      "year": 823,
+      "precision": "year",
+      "circa": false
+    },
     "image": null,
     "wikipedia": {
       "it": "Alessandro di Fiesole"
@@ -133155,7 +133588,7 @@
     "description": {
       "en": "Roman saint martyred during the reign of Decius",
       "it": "martire, sorella di Marciano",
-      "fr": "martyre et sainte chrétienne",
+      "fr": "martyr et saint chrétien",
       "de": "christlicher Heiliger und Märtyrer, gestorben in Izmit zusammen mit Marianus"
     },
     "born": null,
@@ -134687,7 +135120,9 @@
     }
   },
   "Q108169603": {
-    "description": {},
+    "description": {
+      "de": "Einsiedler und Priester"
+    },
     "born": null,
     "died": null,
     "image": null,
@@ -135612,8 +136047,16 @@
     "description": {
       "en": "Christian monk"
     },
-    "born": null,
-    "died": null,
+    "born": {
+      "year": 700,
+      "precision": "century",
+      "circa": false
+    },
+    "died": {
+      "year": 700,
+      "precision": "century",
+      "circa": false
+    },
     "image": null,
     "wikipedia": {
       "en": "Jonatus"
@@ -135782,7 +136225,11 @@
       "it": "martire giapponese"
     },
     "born": null,
-    "died": null,
+    "died": {
+      "year": 1622,
+      "precision": "year",
+      "circa": false
+    },
     "image": {
       "file": "Dionisio Fujishima.jpg",
       "author": "Antonio Francisco Cardim",
@@ -136636,7 +137083,9 @@
     "wikipedia": {}
   },
   "Q122828649": {
-    "description": {},
+    "description": {
+      "fr": "laïc martyr catholique anglais"
+    },
     "born": null,
     "died": {
       "year": 1598,
@@ -136828,10 +137277,19 @@
   },
   "Q123741307": {
     "description": {
-      "it": "abate a Saint-Mexme presso Chinon, venerato come santo"
+      "it": "abate a Saint-Mexme presso Chinon, venerato come santo",
+      "fr": "saint"
     },
-    "born": null,
-    "died": null,
+    "born": {
+      "year": 500,
+      "precision": "century",
+      "circa": false
+    },
+    "died": {
+      "year": 500,
+      "precision": "century",
+      "circa": false
+    },
     "image": null,
     "wikipedia": {}
   },
@@ -137157,7 +137615,11 @@
   "Q130225658": {
     "description": {},
     "born": null,
-    "died": null,
+    "died": {
+      "year": 1591,
+      "precision": "year",
+      "circa": false
+    },
     "image": null,
     "wikipedia": {
       "fr": "Thomas Watkinson"
@@ -137567,7 +138029,11 @@
   "Q131716933": {
     "description": {},
     "born": null,
-    "died": null,
+    "died": {
+      "year": 1593,
+      "precision": "year",
+      "circa": false
+    },
     "image": null,
     "wikipedia": {
       "it": "Giacomo Bird",
@@ -138463,7 +138929,9 @@
     "wikipedia": {}
   },
   "Q140775182": {
-    "description": {},
+    "description": {
+      "fr": "bienheureux"
+    },
     "born": {
       "year": 1744,
       "precision": "year",
@@ -141811,7 +142279,12 @@
     },
     "born": null,
     "died": null,
-    "image": null,
+    "image": {
+      "file": "Saint Apollonius of Alexandria on colonnade photo.jpg",
+      "author": "AlfvanBeem",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    },
     "wikipedia": {}
   },
   "Q141938109": {
@@ -143659,10 +144132,19 @@
   "Q141941129": {
     "description": {
       "en": "martyr of Carthage under the proconsul Rufinus",
-      "it": "martire a Cartagine"
+      "it": "martire a Cartagine",
+      "fr": "sainte"
     },
-    "born": null,
-    "died": null,
+    "born": {
+      "year": 200,
+      "precision": "century",
+      "circa": false
+    },
+    "died": {
+      "year": 300,
+      "precision": "century",
+      "circa": false
+    },
     "image": null,
     "wikipedia": {}
   },
@@ -145768,7 +146250,8 @@
   "Q141943193": {
     "description": {
       "en": "deacon and martyr of Cordoba, 851",
-      "it": "diacono e martire a Cordova"
+      "it": "diacono e martire a Cordova",
+      "fr": "diacre, martyr"
     },
     "born": null,
     "died": null,
@@ -146176,7 +146659,8 @@
   "Q141943231": {
     "description": {
       "en": "virgin and martyr of Thuburbo Lucernaria",
-      "it": "vergine e martire a Tuburbo Lucernaria"
+      "it": "vergine e martire a Tuburbo Lucernaria",
+      "fr": "sainte"
     },
     "born": null,
     "died": null,
@@ -146186,7 +146670,8 @@
   "Q141943232": {
     "description": {
       "en": "virgin and martyr of Thuburbo Lucernaria",
-      "it": "vergine e martire a Tuburbo Lucernaria"
+      "it": "vergine e martire a Tuburbo Lucernaria",
+      "fr": "sainte"
     },
     "born": null,
     "died": null,
@@ -146196,7 +146681,8 @@
   "Q141943233": {
     "description": {
       "en": "young martyr of Thuburbo Lucernaria",
-      "it": "giovane martire a Tuburbo Lucernaria"
+      "it": "giovane martire a Tuburbo Lucernaria",
+      "fr": "sainte"
     },
     "born": null,
     "died": null,
@@ -146984,7 +147470,8 @@
   "Q141943370": {
     "description": {
       "en": "widow of Cesolo near San Severino Marche (d. 1395)",
-      "it": "vedova di Cesolo presso San Severino Marche"
+      "it": "vedova di Cesolo presso San Severino Marche",
+      "fr": "sainte"
     },
     "born": {
       "year": 1325,
@@ -149491,13 +149978,17 @@
   },
   "Q141944695": {
     "description": {
-      "en": "priest, helper of Saint Rupert at Salzburg",
-      "it": "sacerdote, collaboratore di san Ruperto a Salisburgo"
+      "en": "7th-century Irish priest and missionary who worked for many years in Germany",
+      "it": "sacerdote, collaboratore di san Ruperto a Salisburgo",
+      "de": "irischer Priester und Missionar des 7. Jahrhunderts, Belgeiter des hl. Rupert"
     },
     "born": null,
     "died": null,
     "image": null,
-    "wikipedia": {}
+    "wikipedia": {
+      "en": "Chuniald",
+      "de": "Chuniald"
+    }
   },
   "Q141944696": {
     "description": {
@@ -151220,10 +151711,20 @@
       "en": "one of the Vietnamese Martyrs (Andrew Dũng-Lạc and companions)",
       "it": "uno dei martiri del Vietnam"
     },
-    "born": null,
-    "died": null,
+    "born": {
+      "year": 1792,
+      "precision": "year",
+      "circa": false
+    },
+    "died": {
+      "year": 1862,
+      "precision": "year",
+      "circa": false
+    },
     "image": null,
-    "wikipedia": {}
+    "wikipedia": {
+      "fr": "Paul Duong"
+    }
   },
   "Q141945729": {
     "description": {
@@ -151587,8 +152088,8 @@
   },
   "Q141945764": {
     "description": {
-      "en": "one of the soldier martyrs beheaded with Callinicus at Jerusalem (second John)",
-      "it": "uno dei soldati martiri decapitati con Callinico a Gerusalemme (second John)"
+      "en": "one of the soldier martyrs beheaded with Callinicus at Jerusalem (first John)",
+      "it": "uno dei soldati martiri decapitati con Callinico a Gerusalemme (first John)"
     },
     "born": null,
     "died": {
@@ -153409,7 +153910,7 @@
     "died": {
       "year": 345,
       "precision": "year",
-      "circa": true
+      "circa": false
     },
     "image": null,
     "wikipedia": {}
