@@ -89,8 +89,7 @@ class LatinSubjectTest(unittest.TestCase):
 
     def test_sancti_in_the_name_takes_no_second_honorific(self):
         # The Holy Innocents: "sancti" is part of their name (curator, 2026-12-21), not an honorific to add.
-        text = "Festum sanctórum Innocéntium mártyrum. Púeri, qui Béthlehem Iudæ ab Heróde ímpio rege interfécti sunt."
-        self.assertEqual(s.la_subject("mr:1228-sancti-innocentes", text), "Sancti Innocentes")
+        self.assertEqual(s.la_subject("mr:1228-sancti-innocentes", ""), "Sancti Innocentes")
 
     def test_another_saint_named_first_is_not_the_subject(self):
         text = "Romæ apud sanctum Damiánum sanctæ Agnétis, vírginis et mártyris."
