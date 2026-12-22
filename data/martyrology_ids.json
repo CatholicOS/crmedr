@@ -42537,6 +42537,7 @@
           "la": "Abulæ",
           "it": "Ávila",
           "source": "curated",
+          "person": "Secundus Abulae",
           "wikidata": "Q15688",
           "label": "Ávila",
           "country": "ES"
@@ -42546,6 +42547,7 @@
           "la": "Accitáni",
           "it": "Guadix",
           "source": "curated",
+          "person": "Torquatus",
           "wikidata": "Q244324",
           "label": "Guadix",
           "country": "ES"
@@ -42555,6 +42557,7 @@
           "la": "Cartéiæ",
           "it": "Rocadillo",
           "source": "curated",
+          "person": "Hesychius Carteiae",
           "wikidata": "Q97616842",
           "label": "Carteia",
           "country": "ES"
@@ -42564,6 +42567,7 @@
           "la": "Illitúrgi",
           "it": "Andujar del Vejo",
           "source": "curated",
+          "person": "Euphrasius Illiturgi",
           "wikidata": "Q3068185",
           "label": "Illiturgis",
           "country": "ES"
@@ -42573,6 +42577,7 @@
           "la": "Illíberi",
           "it": "Elvira",
           "source": "curated",
+          "person": "Caecilius Illiberi",
           "wikidata": "Q4502340",
           "label": "Ilíberis",
           "country": "ES"
@@ -42582,6 +42587,7 @@
           "la": "Urci",
           "it": "Torre de Villaricos",
           "source": "curated",
+          "person": "Indaletius Urci",
           "wikidata": "Q5485281",
           "label": "Urci",
           "country": "ES"
@@ -42591,6 +42597,7 @@
           "la": "Vérgii",
           "it": "Verja",
           "source": "curated",
+          "person": "Ctesiphon Vergii",
           "wikidata": "Q491929",
           "label": "Berja",
           "country": "ES"
@@ -128337,6 +128344,7 @@
           "la": "Bennefénsis",
           "it": "Bennefa",
           "source": "curated",
+          "person": "Hortulanus Bennefensis",
           "wikidata": "Q817825",
           "label": "Bennefa",
           "country": "TN"
@@ -128346,6 +128354,7 @@
           "la": "Byzaciénsis",
           "it": "Bizacio",
           "source": "curated",
+          "person": "Crescens Byzaciensis",
           "wikidata": "Q1018744",
           "label": "Byzacena",
           "country": "TN"
@@ -128355,6 +128364,7 @@
           "la": "Girbitánus",
           "it": "Djerba",
           "source": "curated",
+          "person": "Urbanus Girbitanus",
           "wikidata": "Q188938",
           "label": "Djerba",
           "country": "TN"
@@ -128364,6 +128374,7 @@
           "la": "Hadrumetánus",
           "it": "Sousse",
           "source": "curated",
+          "person": "Felix Hadrumetanus",
           "wikidata": "Q180717",
           "label": "Sousse",
           "country": "TN"
@@ -128372,13 +128383,15 @@
           "role": "ministry",
           "la": "Midilénsis",
           "it": "Mdila",
-          "source": "curated"
+          "source": "curated",
+          "person": "Florentianus Midilensis"
         },
         {
           "role": "ministry",
           "la": "Oëénsis",
           "it": "Tripoli",
           "source": "curated",
+          "person": "Cresconius Oeensis",
           "wikidata": "Q3579",
           "label": "Tripoli",
           "country": "LY"
@@ -128388,6 +128401,7 @@
           "la": "Sabraténsis",
           "it": "Sabrata",
           "source": "curated",
+          "person": "Vicis Sabratensis",
           "wikidata": "Q192918",
           "label": "Sabratha",
           "country": "LY"
@@ -128397,6 +128411,7 @@
           "la": "Sufetánus",
           "it": "Sufes",
           "source": "curated",
+          "person": "Eustratius Sufetanus",
           "wikidata": "Q971090",
           "label": "Sbiba",
           "country": "TN"
@@ -128405,7 +128420,8 @@
           "role": "ministry",
           "la": "Teudalénsis",
           "it": "Teudala",
-          "source": "curated"
+          "source": "curated",
+          "person": "Habetdeus Teudalensis"
         }
       ],
       "date": {

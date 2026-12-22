@@ -53943,7 +53943,8 @@
           "qid": "Q244324",
           "roles": [
             {
-              "role": "ministry"
+              "role": "ministry",
+              "name": "Torquatus"
             }
           ]
         },
@@ -53965,7 +53966,8 @@
           "qid": "Q491929",
           "roles": [
             {
-              "role": "ministry"
+              "role": "ministry",
+              "name": "Ctesiphon Vergii"
             }
           ]
         },
@@ -53987,7 +53989,8 @@
           "qid": "Q15688",
           "roles": [
             {
-              "role": "ministry"
+              "role": "ministry",
+              "name": "Secundus Abulae"
             }
           ]
         },
@@ -54009,7 +54012,8 @@
           "qid": "Q5485281",
           "roles": [
             {
-              "role": "ministry"
+              "role": "ministry",
+              "name": "Indaletius Urci"
             }
           ]
         },
@@ -54031,7 +54035,8 @@
           "qid": "Q4502340",
           "roles": [
             {
-              "role": "ministry"
+              "role": "ministry",
+              "name": "Caecilius Illiberi"
             }
           ]
         },
@@ -54053,7 +54058,8 @@
           "qid": "Q97616842",
           "roles": [
             {
-              "role": "ministry"
+              "role": "ministry",
+              "name": "Hesychius Carteiae"
             }
           ]
         },
@@ -54075,7 +54081,8 @@
           "qid": "Q3068185",
           "roles": [
             {
-              "role": "ministry"
+              "role": "ministry",
+              "name": "Euphrasius Illiturgi"
             }
           ]
         }
@@ -171991,7 +171998,8 @@
           "qid": "Q188938",
           "roles": [
             {
-              "role": "ministry"
+              "role": "ministry",
+              "name": "Urbanus Girbitanus"
             }
           ]
         },
@@ -172013,7 +172021,8 @@
           "qid": "Q1018744",
           "roles": [
             {
-              "role": "ministry"
+              "role": "ministry",
+              "name": "Crescens Byzaciensis"
             }
           ]
         },
@@ -172035,7 +172044,8 @@
           "qid": null,
           "roles": [
             {
-              "role": "ministry"
+              "role": "ministry",
+              "name": "Habetdeus Teudalensis"
             }
           ]
         },
@@ -172057,7 +172067,8 @@
           "qid": "Q971090",
           "roles": [
             {
-              "role": "ministry"
+              "role": "ministry",
+              "name": "Eustratius Sufetanus"
             }
           ]
         },
@@ -172079,7 +172090,8 @@
           "qid": "Q3579",
           "roles": [
             {
-              "role": "ministry"
+              "role": "ministry",
+              "name": "Cresconius Oeensis"
             }
           ]
         },
@@ -172101,7 +172113,8 @@
           "qid": "Q192918",
           "roles": [
             {
-              "role": "ministry"
+              "role": "ministry",
+              "name": "Vicis Sabratensis"
             }
           ]
         },
@@ -172123,7 +172136,8 @@
           "qid": "Q180717",
           "roles": [
             {
-              "role": "ministry"
+              "role": "ministry",
+              "name": "Felix Hadrumetanus"
             }
           ]
         },
@@ -172167,7 +172181,8 @@
           "qid": "Q817825",
           "roles": [
             {
-              "role": "ministry"
+              "role": "ministry",
+              "name": "Hortulanus Bennefensis"
             }
           ]
         },
@@ -172189,7 +172204,8 @@
           "qid": null,
           "roles": [
             {
-              "role": "ministry"
+              "role": "ministry",
+              "name": "Florentianus Midilensis"
             }
           ]
         }
@@ -238727,7 +238743,8 @@
           "qid": "Q244324",
           "roles": [
             {
-              "role": "ministry"
+              "role": "ministry",
+              "name": "Torquatus"
             }
           ]
         },
@@ -238749,7 +238766,8 @@
           "qid": "Q491929",
           "roles": [
             {
-              "role": "ministry"
+              "role": "ministry",
+              "name": "Ctesiphon Vergii"
             }
           ]
         },
@@ -238771,7 +238789,8 @@
           "qid": "Q15688",
           "roles": [
             {
-              "role": "ministry"
+              "role": "ministry",
+              "name": "Secundus Abulae"
             }
           ]
         },
@@ -238793,7 +238812,8 @@
           "qid": "Q5485281",
           "roles": [
             {
-              "role": "ministry"
+              "role": "ministry",
+              "name": "Indaletius Urci"
             }
           ]
         },
@@ -238815,7 +238835,8 @@
           "qid": "Q4502340",
           "roles": [
             {
-              "role": "ministry"
+              "role": "ministry",
+              "name": "Caecilius Illiberi"
             }
           ]
         },
@@ -238837,7 +238858,8 @@
           "qid": "Q97616842",
           "roles": [
             {
-              "role": "ministry"
+              "role": "ministry",
+              "name": "Hesychius Carteiae"
             }
           ]
         },
@@ -238859,7 +238881,8 @@
           "qid": "Q3068185",
           "roles": [
             {
-              "role": "ministry"
+              "role": "ministry",
+              "name": "Euphrasius Illiturgi"
             }
           ]
         }
@@ -356738,7 +356761,8 @@
           "qid": "Q188938",
           "roles": [
             {
-              "role": "ministry"
+              "role": "ministry",
+              "name": "Urbanus Girbitanus"
             }
           ]
         },
@@ -356760,7 +356784,8 @@
           "qid": "Q1018744",
           "roles": [
             {
-              "role": "ministry"
+              "role": "ministry",
+              "name": "Crescens Byzaciensis"
             }
           ]
         },
@@ -356782,7 +356807,8 @@
           "qid": null,
           "roles": [
             {
-              "role": "ministry"
+              "role": "ministry",
+              "name": "Habetdeus Teudalensis"
             }
           ]
         },
@@ -356804,7 +356830,8 @@
           "qid": "Q971090",
           "roles": [
             {
-              "role": "ministry"
+              "role": "ministry",
+              "name": "Eustratius Sufetanus"
             }
           ]
         },
@@ -356826,7 +356853,8 @@
           "qid": "Q3579",
           "roles": [
             {
-              "role": "ministry"
+              "role": "ministry",
+              "name": "Cresconius Oeensis"
             }
           ]
         },
@@ -356848,7 +356876,8 @@
           "qid": "Q192918",
           "roles": [
             {
-              "role": "ministry"
+              "role": "ministry",
+              "name": "Vicis Sabratensis"
             }
           ]
         },
@@ -356870,7 +356899,8 @@
           "qid": "Q180717",
           "roles": [
             {
-              "role": "ministry"
+              "role": "ministry",
+              "name": "Felix Hadrumetanus"
             }
           ]
         },
@@ -356914,7 +356944,8 @@
           "qid": "Q817825",
           "roles": [
             {
-              "role": "ministry"
+              "role": "ministry",
+              "name": "Hortulanus Bennefensis"
             }
           ]
         },
@@ -356936,7 +356967,8 @@
           "qid": null,
           "roles": [
             {
-              "role": "ministry"
+              "role": "ministry",
+              "name": "Florentianus Midilensis"
             }
           ]
         }
