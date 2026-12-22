@@ -59322,8 +59322,8 @@
           "kind": "person",
           "where": "text",
           "start": 0,
-          "end": 20,
-          "check": "cbc5cca0",
+          "end": 30,
+          "check": "fc8e224a",
           "name": "Beata Maria Virgo de Fatima",
           "qid": "Q719524"
         },
@@ -59331,8 +59331,8 @@
           "kind": "place",
           "where": "text",
           "start": 24,
-          "end": 43,
-          "check": "68ecb760",
+          "end": 30,
+          "check": "65d76126",
           "qid": "Q191133",
           "roles": [
             {
@@ -93079,8 +93079,8 @@
           "kind": "person",
           "where": "text",
           "start": 0,
-          "end": 20,
-          "check": "cbc5cca0",
+          "end": 37,
+          "check": "444f42dd",
           "name": "Beata Maria Virgo de Monte Carmelo",
           "qid": "Q1065053"
         },
@@ -244116,8 +244116,8 @@
           "kind": "person",
           "where": "text",
           "start": 0,
-          "end": 5,
-          "check": "e2a07160",
+          "end": 29,
+          "check": "9db11f2e",
           "name": "Beata Maria Virgo de Fatima",
           "qid": "Q719524"
         },
@@ -244125,8 +244125,8 @@
           "kind": "place",
           "where": "text",
           "start": 23,
-          "end": 43,
-          "check": "75ed8ace",
+          "end": 29,
+          "check": "65d76126",
           "qid": "Q191133",
           "roles": [
             {
@@ -277894,8 +277894,8 @@
           "kind": "person",
           "where": "text",
           "start": 0,
-          "end": 5,
-          "check": "e2a07160",
+          "end": 37,
+          "check": "531fbd65",
           "name": "Beata Maria Virgo de Monte Carmelo",
           "qid": "Q1065053"
         },

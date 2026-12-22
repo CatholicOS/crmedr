@@ -1584,6 +1584,7 @@ tie, and two roles were corrected: Horta is the friary where Salvator Grionesos 
 born at Santa Coloma de Farners. The sees of the nine bishops exiled with Papinianus and Mansuetus (28 November)
 are their own sees, commemorated with them (`ministry`, not `mention`). Not yet marked: Vita and Urusi, the sees
 of Papinianus and Mansuetus, which the gazetteer lacks; and Teudala and Mdila have no Wikidata item.
+The same holds for a Marian title that names its place (curator, 2026-12-22): the title's mark covers the whole title, *Beátæ Maríæ Vírginis de Monte Carmélo* (13 May: *…de Fatima*), with the place inside it, in Latin and Italian. A mark may not cross another, so Fátima's place is now the name alone, *Fatima* (Q191133), no longer the phrase *Fatima in Lusitánia*.
 
 ## Post-2004 official variations
 

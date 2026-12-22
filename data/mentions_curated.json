@@ -2555,8 +2555,8 @@
           "kind": "person",
           "where": "text",
           "start": 0,
-          "end": 20,
-          "check": "cbc5cca0",
+          "end": 30,
+          "check": "fc8e224a",
           "name": "Beata Maria Virgo de Fatima",
           "qid": null
         },
@@ -2564,8 +2564,8 @@
           "kind": "place",
           "where": "text",
           "start": 24,
-          "end": 43,
-          "check": "68ecb760",
+          "end": 30,
+          "check": "65d76126",
           "qid": "Q191133",
           "roles": [
             {
@@ -3854,8 +3854,8 @@
           "kind": "person",
           "where": "text",
           "start": 0,
-          "end": 20,
-          "check": "cbc5cca0",
+          "end": 37,
+          "check": "444f42dd",
           "name": "Beata Maria Virgo de Monte Carmelo",
           "qid": null
         },
@@ -13489,6 +13489,43 @@
           ]
         }
       ],
+      "mr:0513-maria-de-fatima": [
+        {
+          "kind": "person",
+          "where": "text",
+          "start": 0,
+          "end": 29,
+          "check": "9db11f2e",
+          "name": "Beata Maria Virgo de Fatima",
+          "qid": "Q719524"
+        },
+        {
+          "kind": "place",
+          "where": "text",
+          "start": 23,
+          "end": 29,
+          "check": "65d76126",
+          "qid": "Q191133",
+          "roles": [
+            {
+              "role": "cult"
+            }
+          ]
+        },
+        {
+          "kind": "place",
+          "where": "text",
+          "start": 73,
+          "end": 94,
+          "check": "c7e97d20",
+          "qid": "Q939511",
+          "roles": [
+            {
+              "role": "cult"
+            }
+          ]
+        }
+      ],
       "mr:0521-christophorus-magallanes-et-socii": [
         {
           "kind": "person",
@@ -17441,6 +17478,43 @@
           "check": "e870e32d",
           "name": "Maria Margarita a Sancta Sophia de Bargegie d'Albarede",
           "qid": null
+        }
+      ],
+      "mr:0716-maria-de-monte-carmelo": [
+        {
+          "kind": "person",
+          "where": "text",
+          "start": 0,
+          "end": 37,
+          "check": "531fbd65",
+          "name": "Beata Maria Virgo de Monte Carmelo",
+          "qid": "Q1065053"
+        },
+        {
+          "kind": "place",
+          "where": "text",
+          "start": 24,
+          "end": 37,
+          "check": "5d8dc569",
+          "qid": "Q185318",
+          "roles": [
+            {
+              "role": "foundation"
+            }
+          ]
+        },
+        {
+          "kind": "person",
+          "where": "text",
+          "start": 56,
+          "end": 68,
+          "check": "65e351f8",
+          "name": "Elias",
+          "qid": "Q133507",
+          "role": "mentioned",
+          "commemorated_in": [
+            "mr:0720-elias-thesbita-propheta"
+          ]
         }
       ],
       "mr:0716-maria-rosa-de-gordon-et-socii": [
