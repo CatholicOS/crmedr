@@ -458,7 +458,7 @@
 | 30 | 12 | `mr:0730-sergius-cid-pazo` | * | ES | dies_natalis |  |  |
 | 30 | 13 | `mr:0730-leopoldus-mandic` |  | IT | dies_natalis |  |  |
 | 30 | 14 | `mr:0730-maria-vincentia-a-sancta-dorothea` | * | MX | dies_natalis |  |  |
-| 30 | 15 | `mr:0730-maria-a-iesu-sacramentato` |  | MX | dies_natalis |  |  |
+| 30 | 15 | `mr:0730-maria-a-iesu-sacramentato` |  | MX | dies_natalis |  | María de Jesús Sacramentado Venegas, blessed in the 2004 editions, had been canonized on 21 May 2000, with Cristóbal Magallanes and companions (mr:0521-christophorus-magallanes-et-socii) and José María de Yermo y Parres (mr:0920-iosephus-maria-de-yermo-y-parres), whom the 2004 editions style saints. |
 | 31 | (1) | `mr:0731-ignatius-de-loyola` |  | IT | dies_natalis |  | 2004 Italian: Translation error: "nato nella Guascogna" (Gascony) where the Latin "in Vasconia" means the Basque country, where Loyola lies. |
 | 31 | 2 | `mr:0731-calimerus-mediolani` |  | IT | dies_natalis |  |  |
 | 31 | 3 | `mr:0731-democritus-et-socii` |  | TR | dies_natalis |  |  |
