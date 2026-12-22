@@ -6800,11 +6800,13 @@
       "country": "IT",
       "status": "reviewed"
     },
-    "Fatima in Lusitánia": {
+
+    "Fatima": {
       "wikidata": "Q191133",
       "label": "Fátima",
       "country": "PT",
-      "status": "auto"
+      "status": "reviewed",
+      "note": "Inside the title Beata Maria Virgo de Fatima (mr:0513-maria-de-fatima), formerly the phrase Fatima in Lusitánia (curator, 2026-12-22)."
     },
     "Favéntiæ in Flamínia": {
       "wikidata": "Q52981",
