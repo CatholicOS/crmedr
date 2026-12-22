@@ -22460,18 +22460,18 @@
    "basis": "death",
    "source": "wikidata"
   },
-  "mr:1228-innocentes": {
-   "from": 1,
-   "to": 100,
-   "circa": true,
-   "basis": "death",
-   "source": "estimate"
-  },
   "mr:1228-matthias-de-nazareis": {
    "year": 1319,
    "circa": true,
    "basis": "death",
    "source": "wikidata"
+  },
+  "mr:1228-sancti-innocentes": {
+   "from": 1,
+   "to": 100,
+   "circa": true,
+   "basis": "death",
+   "source": "estimate"
   },
   "mr:1228-theonas-alexandriae": {
    "year": 300,

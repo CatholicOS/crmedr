@@ -2884,7 +2884,7 @@
   ],
   "mr:0318-salvator-grionesos": [
     {
-      "role": "birth",
+      "role": "religious_life",
       "la": "Horta",
       "it": "Horta"
     }
@@ -4425,37 +4425,44 @@
     {
       "role": "ministry",
       "la": "Abulæ",
-      "it": "Ávila"
+      "it": "Ávila",
+      "person": "Secundus Abulae"
     },
     {
       "role": "ministry",
       "la": "Accitáni",
-      "it": "Guadix"
+      "it": "Guadix",
+      "person": "Torquatus"
     },
     {
       "role": "ministry",
       "la": "Cartéiæ",
-      "it": "Rocadillo"
+      "it": "Rocadillo",
+      "person": "Hesychius Carteiae"
     },
     {
       "role": "ministry",
       "la": "Illitúrgi",
-      "it": "Andujar del Vejo"
+      "it": "Andujar del Vejo",
+      "person": "Euphrasius Illiturgi"
     },
     {
       "role": "ministry",
       "la": "Illíberi",
-      "it": "Elvira"
+      "it": "Elvira",
+      "person": "Caecilius Illiberi"
     },
     {
       "role": "ministry",
       "la": "Urci",
-      "it": "Torre de Villaricos"
+      "it": "Torre de Villaricos",
+      "person": "Indaletius Urci"
     },
     {
       "role": "ministry",
       "la": "Vérgii",
-      "it": "Verja"
+      "it": "Verja",
+      "person": "Ctesiphon Vergii"
     }
   ],
   "mr:0502-athanasius-alexandriae": [
@@ -13256,49 +13263,58 @@
   ],
   "mr:1128-papinianus-vitensis-et-mansuetus-urusitanus": [
     {
-      "role": "mention",
+      "role": "ministry",
       "la": "Bennefénsis",
-      "it": "Bennefa"
+      "it": "Bennefa",
+      "person": "Hortulanus Bennefensis"
     },
     {
-      "role": "mention",
+      "role": "ministry",
       "la": "Byzaciénsis",
-      "it": "Bizacio"
+      "it": "Bizacio",
+      "person": "Crescens Byzaciensis"
     },
     {
-      "role": "mention",
+      "role": "ministry",
       "la": "Girbitánus",
-      "it": "Djerba"
+      "it": "Djerba",
+      "person": "Urbanus Girbitanus"
     },
     {
-      "role": "mention",
+      "role": "ministry",
       "la": "Hadrumetánus",
-      "it": "Sousse"
+      "it": "Sousse",
+      "person": "Felix Hadrumetanus"
     },
     {
-      "role": "mention",
+      "role": "ministry",
       "la": "Midilénsis",
-      "it": "Mdila"
+      "it": "Mdila",
+      "person": "Florentianus Midilensis"
     },
     {
-      "role": "mention",
+      "role": "ministry",
       "la": "Oëénsis",
-      "it": "Tripoli"
+      "it": "Tripoli",
+      "person": "Cresconius Oeensis"
     },
     {
-      "role": "mention",
+      "role": "ministry",
       "la": "Sabraténsis",
-      "it": "Sabrata"
+      "it": "Sabrata",
+      "person": "Vicis Sabratensis"
     },
     {
-      "role": "mention",
+      "role": "ministry",
       "la": "Sufetánus",
-      "it": "Sufes"
+      "it": "Sufes",
+      "person": "Eustratius Sufetanus"
     },
     {
-      "role": "mention",
+      "role": "ministry",
       "la": "Teudalénsis",
-      "it": "Teudala"
+      "it": "Teudala",
+      "person": "Habetdeus Teudalensis"
     }
   ],
   "mr:1129-eduardus-burden": [
@@ -14263,7 +14279,7 @@
       "it": "Ivano-Frankivsk"
     }
   ],
-  "mr:1228-innocentes": [
+  "mr:1228-sancti-innocentes": [
     {
       "role": "death",
       "la": "Béthlehem Iudæ",

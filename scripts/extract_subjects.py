@@ -68,6 +68,9 @@ LA_MARIAN_SUBJECTS = {
 }
 
 ROMAN = {'i', 'ii', 'iii', 'iv', 'v', 'vi', 'vii', 'viii', 'ix', 'x', 'xi', 'xii', 'xiii', 'xxiii'}
+# A slug that opens with "sancti" carries it as part of the name, not as an honorific: the Holy Innocents
+# (mr:1228-sancti-innocentes, curator 2026-12-21), the one exception to honorific-free IDs.
+NAMED_HOLY = {'sancti'}
 FEASTS = {'nativitas', 'epiphania', 'annuntiatio', 'praesentatio', 'visitatio', 'assumptio',
           'exaltatio', 'dedicatio', 'conversio', 'cathedra', 'transfiguratio', 'conceptio',
           'nomen', 'omnes', 'omnium', 'angeli', 'avi', 'bonus', 'duo', 'translatio',
@@ -196,7 +199,7 @@ def la_subject(mrid, text):
     parts = mrid.split('-', 1)[1].split('-')
     toks = set(parts)
     name = display_from_slug(mrid)
-    if parts[0] in FEASTS:
+    if parts[0] in FEASTS or parts[0] in NAMED_HOLY:
         return name
     honorific = la_honorific(text, parts[0], la_plural(parts))
     if honorific:

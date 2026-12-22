@@ -9583,7 +9583,7 @@
         "source": "lead"
       },
       {
-        "role": "birth",
+        "role": "religious_life",
         "la": "Horta",
         "it": "Horta",
         "source": "curated"
@@ -15062,43 +15062,50 @@
         "role": "ministry",
         "la": "Abulæ",
         "it": "Ávila",
-        "source": "curated"
+        "source": "curated",
+        "person": "Secundus Abulae"
       },
       {
         "role": "ministry",
         "la": "Accitáni",
         "it": "Guadix",
-        "source": "curated"
+        "source": "curated",
+        "person": "Torquatus"
       },
       {
         "role": "ministry",
         "la": "Cartéiæ",
         "it": "Rocadillo",
-        "source": "curated"
+        "source": "curated",
+        "person": "Hesychius Carteiae"
       },
       {
         "role": "ministry",
         "la": "Illitúrgi",
         "it": "Andujar del Vejo",
-        "source": "curated"
+        "source": "curated",
+        "person": "Euphrasius Illiturgi"
       },
       {
         "role": "ministry",
         "la": "Illíberi",
         "it": "Elvira",
-        "source": "curated"
+        "source": "curated",
+        "person": "Caecilius Illiberi"
       },
       {
         "role": "ministry",
         "la": "Urci",
         "it": "Torre de Villaricos",
-        "source": "curated"
+        "source": "curated",
+        "person": "Indaletius Urci"
       },
       {
         "role": "ministry",
         "la": "Vérgii",
         "it": "Verja",
-        "source": "curated"
+        "source": "curated",
+        "person": "Ctesiphon Vergii"
       }
     ],
     "mr:0501-vivaldus-de-sancto-geminiano": [
@@ -44934,58 +44941,67 @@
         "source": "lead"
       },
       {
-        "role": "mention",
+        "role": "ministry",
         "la": "Bennefénsis",
         "it": "Bennefa",
-        "source": "curated"
+        "source": "curated",
+        "person": "Hortulanus Bennefensis"
       },
       {
-        "role": "mention",
+        "role": "ministry",
         "la": "Byzaciénsis",
         "it": "Bizacio",
-        "source": "curated"
+        "source": "curated",
+        "person": "Crescens Byzaciensis"
       },
       {
-        "role": "mention",
+        "role": "ministry",
         "la": "Girbitánus",
         "it": "Djerba",
-        "source": "curated"
+        "source": "curated",
+        "person": "Urbanus Girbitanus"
       },
       {
-        "role": "mention",
+        "role": "ministry",
         "la": "Hadrumetánus",
         "it": "Sousse",
-        "source": "curated"
+        "source": "curated",
+        "person": "Felix Hadrumetanus"
       },
       {
-        "role": "mention",
+        "role": "ministry",
         "la": "Midilénsis",
         "it": "Mdila",
-        "source": "curated"
+        "source": "curated",
+        "person": "Florentianus Midilensis"
       },
       {
-        "role": "mention",
+        "role": "ministry",
         "la": "Oëénsis",
         "it": "Tripoli",
-        "source": "curated"
+        "source": "curated",
+        "person": "Cresconius Oeensis"
       },
       {
-        "role": "mention",
+        "role": "ministry",
         "la": "Sabraténsis",
         "it": "Sabrata",
-        "source": "curated"
+        "source": "curated",
+        "person": "Vicis Sabratensis"
       },
       {
-        "role": "mention",
+        "role": "ministry",
         "la": "Sufetánus",
         "it": "Sufes",
-        "source": "curated"
+        "source": "curated",
+        "person": "Eustratius Sufetanus"
       },
       {
-        "role": "mention",
+        "role": "ministry",
         "la": "Teudalénsis",
         "it": "Teudala",
-        "source": "curated"
+        "source": "curated",
+        "person": "Habetdeus Teudalensis"
       }
     ],
     "mr:1128-stephanus-iunior": [
@@ -47973,20 +47989,20 @@
         "source": "curated"
       }
     ],
-    "mr:1228-innocentes": [
-      {
-        "role": "death",
-        "la": "Béthlehem Iudæ",
-        "it": "Betlemme di Giuda",
-        "source": "curated"
-      }
-    ],
     "mr:1228-matthias-de-nazareis": [
       {
         "role": "death",
         "la": "Matilícæ in Picéno Itáliæ",
         "it": "A Matelica nelle Marche",
         "source": "lead"
+      }
+    ],
+    "mr:1228-sancti-innocentes": [
+      {
+        "role": "death",
+        "la": "Béthlehem Iudæ",
+        "it": "Betlemme di Giuda",
+        "source": "curated"
       }
     ],
     "mr:1228-theonas-alexandriae": [
