@@ -90241,7 +90241,7 @@
           "end": 50,
           "check": "e158bf6a",
           "name": "Felix",
-          "qid": "Q2182480"
+          "qid": "Q1403927"
         },
         {
           "kind": "place",
@@ -94753,7 +94753,9 @@
           "name": "Felix",
           "qid": "Q1403927",
           "role": "mentioned",
-          "commemorated_in": []
+          "commemorated_in": [
+            "mr:0712-nabor-et-felix"
+          ]
         },
         {
           "kind": "place",
@@ -275185,7 +275187,7 @@
           "end": 31,
           "check": "2e279f06",
           "name": "Felix",
-          "qid": "Q2182480"
+          "qid": "Q1403927"
         },
         {
           "kind": "place",
@@ -279725,7 +279727,9 @@
           "name": "Felix",
           "qid": "Q1403927",
           "role": "mentioned",
-          "commemorated_in": []
+          "commemorated_in": [
+            "mr:0712-nabor-et-felix"
+          ]
         },
         {
           "kind": "place",

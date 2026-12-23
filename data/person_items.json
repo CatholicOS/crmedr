@@ -22472,8 +22472,10 @@
     },
     "mr:0712-nabor-et-felix": {
       "Felix": {
-        "wikidata": "Q2182480",
-        "status": "auto"
+        "wikidata": "Q1403927",
+        "status": "reviewed",
+        "decided": "research",
+        "note": "Felix, martyr of Lodi and Milan with Nabor; his own item, a member (P463) of the pair Nabor and Felix (Q261275). Not Q2182480, an item with the same death date and birthplace whose only sitelink is a redirect to a disambiguation page, probably a duplicate (curator, 2026-12-23)."
       },
       "Nabor": {
         "wikidata": "Q1374137",
