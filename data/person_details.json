@@ -62894,6 +62894,34 @@
       "es": "Felipe de Jesús Munárriz"
     }
   },
+  "Q1403927": {
+    "description": {
+      "en": "martyr",
+      "fr": "martyr et saint chrétien, fêté le 12 juillet",
+      "de": "christlicher Märtyrer und katholischer Heiliger",
+      "es": "santo en Iglesia católica"
+    },
+    "born": {
+      "year": 300,
+      "precision": "century",
+      "circa": false
+    },
+    "died": {
+      "year": 304,
+      "precision": "year",
+      "circa": true
+    },
+    "image": {
+      "file": "OrazioSamacchini-1.jpg",
+      "author": "Orazio Samacchini",
+      "license": "Public domain",
+      "license_url": null
+    },
+    "wikipedia": {
+      "fr": "Félix de Lodi",
+      "de": "Felix von Afrika"
+    }
+  },
   "Q1403934": {
     "description": {
       "en": "Christian saint",
@@ -70694,27 +70722,6 @@
       "en": "Heldrad of Novalese",
       "it": "Eldrado di Novalesa",
       "fr": "Eldrade"
-    }
-  },
-  "Q2182480": {
-    "description": {
-      "en": "martyr",
-      "it": "santo venerato dalla Chiesa cattolica"
-    },
-    "born": null,
-    "died": {
-      "year": 303,
-      "precision": "year",
-      "circa": false
-    },
-    "image": {
-      "file": "Parabiago - Santuario di San Felice - Facciata.jpg",
-      "author": "Daniel Marazzini (Dm.insubre.82)",
-      "license": "CC BY-SA 3.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
-    },
-    "wikipedia": {
-      "it": "Felice (martire)"
     }
   },
   "Q2182633": {

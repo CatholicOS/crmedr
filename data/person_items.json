@@ -7438,6 +7438,11 @@
         "wikidata": "Q379691",
         "status": "reviewed",
         "decided": "jev"
+      },
+      "Ioannes": {
+        "wikidata": null,
+        "status": "unresolved",
+        "note": "Printed 'John X' (914-928), impossible for Bruno, consecrated in 1004; John XVII (Q227963) or John XVIII (Q179702) would fit the years, but Wikipedia and the Catholic Encyclopedia credit Sylvester II. Not linked; the entry's note gives the evidence (curator, 2026-12-23)."
       }
     },
     "mr:0309-catharina-bononiae": {
@@ -12751,6 +12756,12 @@
         "wikidata": "Q1425",
         "status": "reviewed",
         "decided": "jev"
+      },
+      "Iacobus": {
+        "wikidata": "Q3245490",
+        "status": "reviewed",
+        "decided": "research",
+        "note": "The Martyrology's own identification: on 3 May it holds James, son of Alphaeus, to be the brother of the Lord, surnamed the Just, first bishop of Jerusalem (mr:0503-philippus-et-iacobus-apostoli, linked to Q3245490). An editorial link that follows the text, not a claim that the historical James the Just (Q26925) and James son of Alphaeus are one person (curator, 2026-12-23)."
       }
     },
     "mr:0427-theodorus-tabennesis": {
@@ -16981,6 +16992,11 @@
         "wikidata": "Q1830",
         "status": "reviewed",
         "decided": "jev"
+      },
+      "Arrianus": {
+        "wikidata": null,
+        "status": "unresolved",
+        "note": "Coptic tradition knows Arianus, governor of Antinoë (Q112056593), a persecutor under Diocletian; the eulogy sets Arrianus under Decius, so the identification is anachronistic and unproven. Not linked (curator, 2026-12-23)."
       }
     },
     "mr:0601-iustinus-romae": {
@@ -18095,6 +18111,11 @@
         "wikidata": "Q359878",
         "status": "reviewed",
         "decided": "jev"
+      },
+      "Pontianus": {
+        "wikidata": null,
+        "status": "unresolved",
+        "note": "The relics Richard received were said to be of Erasmus and Pontian, but no source says which Pontian: Pontian of Spoleto (Q436439) or Pope Pontian (Q132113). Not linked (curator, 2026-12-23)."
       }
     },
     "mr:0609-robertus-salt": {
@@ -18829,6 +18850,11 @@
       "Antidius": {
         "wikidata": "Q3463657",
         "status": "reviewed"
+      },
+      "Crocus": {
+        "wikidata": null,
+        "status": "unresolved",
+        "note": "Two traditions: Chrocus (Q888548), Alamannic king of c. 260-306, and a Vandal Chrocus in Gaul c. 406-411 (Gregory of Tours, Fredegar); Antidius is dated both 265 and c. 411, so which is meant is unsettled and may be legendary. Not linked (curator, 2026-12-23)."
       }
     },
     "mr:0617-avitus-aureliani": {
@@ -22446,8 +22472,10 @@
     },
     "mr:0712-nabor-et-felix": {
       "Felix": {
-        "wikidata": "Q2182480",
-        "status": "auto"
+        "wikidata": "Q1403927",
+        "status": "reviewed",
+        "decided": "research",
+        "note": "Felix, martyr of Lodi and Milan with Nabor; his own item, a member (P463) of the pair Nabor and Felix (Q261275). Not Q2182480, an item with the same death date and birthplace whose only sitelink is a redirect to a disambiguation page, probably a duplicate (curator, 2026-12-23)."
       },
       "Nabor": {
         "wikidata": "Q1374137",
@@ -23591,6 +23619,18 @@
       "Maternus": {
         "wikidata": "Q2270111",
         "status": "auto"
+      },
+      "Nabor": {
+        "wikidata": "Q1374137",
+        "status": "reviewed",
+        "decided": "research",
+        "note": "Nabor, martyr of Lodi and Milan; his own item, a member (P463) of the pair Nabor and Felix (Q261275)."
+      },
+      "Felix": {
+        "wikidata": "Q1403927",
+        "status": "reviewed",
+        "decided": "research",
+        "note": "Felix, martyr of Lodi and Milan with Nabor; his own item, a member (P463) of the pair Nabor and Felix (Q261275)."
       }
     },
     "mr:0718-olga-mackiv": {
@@ -24759,6 +24799,11 @@
         "wikidata": "Q113623202",
         "status": "reviewed",
         "decided": "research"
+      },
+      "Maximianus": {
+        "wikidata": null,
+        "status": "unresolved",
+        "note": "The printed 'Maximian' fits Galerius Maximianus (Q172168), senior Augustus in 308, in name, and Maximinus Daia (Q189095), Caesar of the East, in fact (Eusebius, Martyrs of Palestine 8). Not linked; the entry's note gives the evidence (curator, 2026-12-23)."
       }
     },
     "mr:0726-andreas-phu-yen": {
@@ -27770,6 +27815,11 @@
         "status": "reviewed",
         "decided": "research",
         "note": "Blessed Ceslaus Odrowąż (d. 1242), Hyacinth's kinsman and fellow Dominican (Wikipedia, Ceslaus)."
+      },
+      "Henricus Germanicus": {
+        "wikidata": null,
+        "status": "unresolved",
+        "note": "The sources name two other companions received with Hyacinth and Ceslaus by Dominic at Santa Sabina c. 1220: Henry of Moravia and Herman the German (Wikipedia, Ceslaus; the Santa Sabina fresco). The printed name blends the two, and Wikidata has an item for neither. Not linked (curator, 2026-12-23)."
       }
     },
     "mr:0815-iacobus-bonet-nadal": {
@@ -32234,6 +32284,11 @@
         "wikidata": "Q1830",
         "status": "reviewed",
         "decided": "jev"
+      },
+      "Aemilianus": {
+        "wikidata": null,
+        "status": "unresolved",
+        "note": "Nemesion was tried in 250 by an unnamed governor (Dionysius, in Eusebius HE VI.41.21), when the prefect was Appius Sabinus; Aemilianus is Mussius Aemilianus (Q455884), prefect under Valerian (257-259). Not linked; the entry's note gives the evidence (curator, 2026-12-23)."
       }
     },
     "mr:0910-nicolaus-tolentini": {
@@ -33417,6 +33472,11 @@
         "status": "reviewed",
         "decided": "created",
         "note": "Mark the referendary, sent to levy Chilperic I's new taxes at Limoges in 579, whom the people tried to kill until Bishop Ferreolus saved him (Gregory of Tours, Historia Francorum V.28)."
+      },
+      "Childebertus": {
+        "wikidata": null,
+        "status": "unresolved",
+        "note": "Gregory of Tours (HF V.28) makes Mark the agent of Chilperic I's (Q243118) taxes in 579; if the printed king stands he would be Childebert II (Q312606). Not linked; the entry's note gives the evidence (curator, 2026-12-23)."
       }
     },
     "mr:0918-ferreolus-viennensis": {
@@ -36436,6 +36496,11 @@
       "Sagaris": {
         "wikidata": "Q2211620",
         "status": "reviewed"
+      },
+      "Servilius Paulus": {
+        "wikidata": null,
+        "status": "unresolved",
+        "note": "Melito (in Eusebius HE IV.26.3) names a Servilius Paulus, otherwise unknown; Rufinus reads Sergius Paulus, and older editors identify him with L. Sergius Paullus (Q644881), cos. II 168, but that proconsulship of Asia is disputed. Not linked (curator, 2026-12-23)."
       }
     },
     "mr:1006-ywius-britanniae-minoris": {
@@ -37025,6 +37090,11 @@
       "Philippus": {
         "wikidata": "Q508571",
         "status": "reviewed"
+      },
+      "Candace": {
+        "wikidata": null,
+        "status": "unresolved",
+        "note": "Acts 8:27 gives only the Kushite royal title kandake (Q615170, a title, not a person); the queen is sometimes conjectured to be Amanitore (Q257004) or another Meroitic queen, but no source settles it. Not linked (curator, 2026-12-23)."
       }
     },
     "mr:1011-sanctinus-viroduni": {
@@ -46139,17 +46209,17 @@
         "status": "reviewed"
       }
     },
+    "mr:1228-matthias-de-nazareis": {
+      "Matthias de Nazareis": {
+        "wikidata": "Q21003757",
+        "status": "reviewed"
+      }
+    },
     "mr:1228-sancti-innocentes": {
       "Herodes": {
         "wikidata": "Q51672",
         "status": "reviewed",
         "decided": "jev"
-      }
-    },
-    "mr:1228-matthias-de-nazareis": {
-      "Matthias de Nazareis": {
-        "wikidata": "Q21003757",
-        "status": "reviewed"
       }
     },
     "mr:1228-theonas-alexandriae": {
