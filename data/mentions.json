@@ -149700,7 +149700,7 @@
           "qid": "Q52613",
           "roles": [
             {
-              "role": "death"
+              "role": "birth"
             }
           ]
         },
@@ -334555,19 +334555,6 @@
         }
       ],
       "mr:1016-gerardus-maiella": [
-        {
-          "kind": "place",
-          "where": "text",
-          "start": 0,
-          "end": 25,
-          "check": "85b9807d",
-          "qid": "Q52613",
-          "roles": [
-            {
-              "role": "death"
-            }
-          ]
-        },
         {
           "kind": "person",
           "where": "text",

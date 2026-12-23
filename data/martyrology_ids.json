@@ -112095,10 +112095,9 @@
       "typology": "dies_natalis",
       "places": [
         {
-          "role": "death",
+          "role": "birth",
           "la": "Muri in Lucánia",
-          "it": "A Materdomini in Campania",
-          "source": "lead",
+          "source": "curated",
           "wikidata": "Q52613",
           "label": "Muro Lucano",
           "country": "IT"
