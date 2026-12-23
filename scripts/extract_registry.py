@@ -60,6 +60,17 @@ ENTRY_NOTES = {
         "Prisca, Paul's collaborators (Romans 16:3-5), whom the 2004 edition commemorates on "
         "8 July (mr:0708-aquila-et-prisca); the Martyrology itself does not identify the two."
     ),
+    # A question for the curator (2026-12-22): are they still counted as martyrs?
+    "mr:0626-ioannes-et-paulus": (
+        "To be decided: martyrs or not? The 1749 and 1914 editions commemorate John and Paul as "
+        "martyrs, brothers in the household of Constantia, beheaded under Julian the Apostate, as "
+        "their Passio tells. The 2004 edition commemorates them only as the saints to whose name the "
+        "basilica on the Caelian is dedicated, in the titulus of Pammachius: it neither calls them "
+        "martyrs nor tells their death. Their Passio is held to be legendary, yet their cult at Rome "
+        "is ancient: their names stand among the martyrs of the Roman Canon. Does the 2004 edition "
+        "only set the legend aside, or leave their martyrdom open? Until this is settled, the "
+        "registry follows the 2004 text and does not count them among groups of martyrs."
+    ),
     "mr:1105-theotimus-et-socii": (
         "In the 1749 and 1914 editions this eulogy opens with Domninus, whom the 2004 edition "
         "commemorates separately (mr:1105-domninus-caesareae); the rest of the group is Theotimus and "
