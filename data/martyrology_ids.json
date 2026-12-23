@@ -60727,9 +60727,13 @@
         }
       ],
       "date": {
-        "year": 303,
+        "to": 1630,
         "basis": "death",
-        "source": "wikidata"
+        "source": "edition"
+      },
+      "item": {
+        "wikidata": "Q142884638",
+        "kind": "group"
       }
     },
     {

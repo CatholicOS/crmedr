@@ -131393,21 +131393,6 @@
     "image": null,
     "wikipedia": {}
   },
-  "Q63060885": {
-    "description": {
-      "en": "saint",
-      "it": "santo cattolico",
-      "fr": "martyr et saint chrétien, fêté le 17 juin"
-    },
-    "born": null,
-    "died": {
-      "year": 303,
-      "precision": "year",
-      "circa": false
-    },
-    "image": null,
-    "wikipedia": {}
-  },
   "Q63061559": {
     "description": {
       "it": "protomartire cristiano trentino"
@@ -154146,6 +154131,16 @@
     "description": {
       "en": "martyr at the Seven Doves on the Via Salaria Vetus, with John",
       "it": "martire ad Septem Palumbas sulla via Salaria vecchia, con Giovanni"
+    },
+    "born": null,
+    "died": null,
+    "image": null,
+    "wikipedia": {}
+  },
+  "Q142884596": {
+    "description": {
+      "en": "soldier and martyr of Durostorum, beheaded under Diocletian",
+      "it": "soldato e martire a Durostoro"
     },
     "born": null,
     "died": null,
