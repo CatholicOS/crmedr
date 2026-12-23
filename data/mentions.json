@@ -76682,7 +76682,7 @@
           "end": 47,
           "check": "58a86e29",
           "name": "Nicandrus",
-          "qid": "Q63060885"
+          "qid": "Q142884596"
         },
         {
           "kind": "person",
@@ -158919,7 +158919,7 @@
           "end": 54,
           "check": "909e308a",
           "name": "Dominicus Mau",
-          "qid": "Q109435612"
+          "qid": "Q11694779"
         },
         {
           "kind": "event",
@@ -172082,6 +172082,20 @@
           "qid": "Q22580344"
         },
         {
+          "kind": "place",
+          "where": "text",
+          "start": 53,
+          "end": 61,
+          "check": "c55d473c",
+          "qid": null,
+          "roles": [
+            {
+              "role": "ministry",
+              "name": "Papinianus Vitensis"
+            }
+          ]
+        },
+        {
           "kind": "person",
           "where": "text",
           "start": 65,
@@ -172089,6 +172103,20 @@
           "check": "b6eaca82",
           "name": "Mansuetus Urusitanus",
           "qid": "Q22580272"
+        },
+        {
+          "kind": "place",
+          "where": "text",
+          "start": 74,
+          "end": 83,
+          "check": "a4321d6a",
+          "qid": "Q142884452",
+          "roles": [
+            {
+              "role": "ministry",
+              "name": "Mansuetus Urusitanus"
+            }
+          ]
         },
         {
           "kind": "person",
@@ -172162,7 +172190,7 @@
           "start": 376,
           "end": 387,
           "check": "f660600e",
-          "qid": null,
+          "qid": "Q142884453",
           "roles": [
             {
               "role": "ministry",
@@ -261563,7 +261591,7 @@
           "end": 66,
           "check": "7cbac94f",
           "name": "Nicandrus",
-          "qid": "Q63060885"
+          "qid": "Q142884596"
         },
         {
           "kind": "person",
@@ -302137,7 +302165,7 @@
           "end": 72,
           "check": "0c270ce5",
           "name": "Eusebius",
-          "qid": "Q126141653"
+          "qid": "Q1378627"
         }
       ],
       "mr:0825-genesius-arelatis": [
@@ -343803,7 +343831,7 @@
           "end": 69,
           "check": "aafea2c5",
           "name": "Dominicus Mau",
-          "qid": "Q109435612"
+          "qid": "Q11694779"
         },
         {
           "kind": "event",
@@ -356966,6 +356994,20 @@
           "qid": "Q22580344"
         },
         {
+          "kind": "place",
+          "where": "text",
+          "start": 114,
+          "end": 118,
+          "check": "7244dc77",
+          "qid": null,
+          "roles": [
+            {
+              "role": "ministry",
+              "name": "Papinianus Vitensis"
+            }
+          ]
+        },
+        {
           "kind": "person",
           "where": "text",
           "start": 121,
@@ -356973,6 +357015,20 @@
           "check": "3270887f",
           "name": "Mansuetus Urusitanus",
           "qid": "Q22580272"
+        },
+        {
+          "kind": "place",
+          "where": "text",
+          "start": 133,
+          "end": 138,
+          "check": "de2ccf6f",
+          "qid": "Q142884452",
+          "roles": [
+            {
+              "role": "ministry",
+              "name": "Mansuetus Urusitanus"
+            }
+          ]
         },
         {
           "kind": "person",
@@ -357046,7 +357102,7 @@
           "start": 459,
           "end": 466,
           "check": "244630f9",
-          "qid": null,
+          "qid": "Q142884453",
           "roles": [
             {
               "role": "ministry",

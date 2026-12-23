@@ -15323,7 +15323,7 @@
     "Midilénsis": {
       "wikidata": null,
       "status": "unresolved",
-      "note": "no item, unlocated: Midila (Byzacena): only the titular see Q1931959 exists, which is never the place; no town item found for Mdila. A new item would be warranted only if the site is identified"
+      "note": "no item, unlocated: Midila (Byzacena): only the titular see Q1931959 exists, which is never the place; no town item found for Mdila. Pleiades has only a fort «Midili?» (334593) in Algeria, not certainly the see (to check: Toulotte, Géographie de l'Afrique chrétienne, Byzacène, pp. 220-21; Mesnage p. 327). A new item would be warranted only if the site is identified"
     },
     "Miléti in Chária": {
       "wikidata": "Q169460",
@@ -20291,9 +20291,11 @@
       "status": "jev"
     },
     "Teudalénsis": {
-      "wikidata": null,
-      "status": "unresolved",
-      "note": "no item, unlocated: Teudala is a North African see; no Wikidata item found and its location is not identified; a new item would be warranted only if the site is identified"
+      "wikidata": "Q142884453",
+      "label": "Theudalis",
+      "country": "TN",
+      "status": "reviewed",
+      "note": "Theudalis, probably at Henchir Aouan near Mateur (Pleiades 315200); item created 2026-12-23"
     },
     "Thagasténsis in Numídia": {
       "wikidata": "Q402992",
@@ -21162,6 +21164,13 @@
       "country": "ES",
       "status": "reviewed"
     },
+    "Urusitáni": {
+      "wikidata": "Q142884452",
+      "label": "Urusi",
+      "country": "TN",
+      "status": "reviewed",
+      "note": "Urusi, probably at Henchir Soudga (Pleiades 324840; the identification is disputed by Lancel); item created 2026-12-23"
+    },
     "Uticæ in Africa": {
       "wikidata": "Q166523",
       "label": "Utica",
@@ -21769,6 +21778,11 @@
       "label": "Viterbo",
       "country": "IT",
       "status": "jev"
+    },
+    "Viténsis": {
+      "wikidata": null,
+      "status": "unresolved",
+      "note": "no item, unlocated: Vita (Byzacena), see of Papinianus; Mesnage conjectures Beni-Derraj, Mandouze leaves it unidentified, and Pleiades has no place. A new item would be warranted only if the site is identified"
     },
     "Vitépsci in Bielorússia": {
       "wikidata": "Q102217",
