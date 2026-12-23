@@ -66744,6 +66744,30 @@
       "de": "Marcellinus (Märtyrer)"
     }
   },
+  "Q1893345": {
+    "description": {
+      "en": "citizen of Lugdunum martyred in the 2nd century",
+      "fr": "martyr chrétien",
+      "de": "Märtyrer und Heiliger"
+    },
+    "born": {
+      "year": 150,
+      "precision": "century",
+      "circa": false
+    },
+    "died": {
+      "year": 178,
+      "precision": "year",
+      "circa": true
+    },
+    "image": null,
+    "wikipedia": {
+      "en": "Marcel de Chalon",
+      "fr": "Marcel de Chalon",
+      "de": "Marcellus (Märtyrer)",
+      "es": "Marcelo de Chalon"
+    }
+  },
   "Q1895207": {
     "description": {
       "en": "Mexican priest (1899–1927)",
@@ -130857,30 +130881,6 @@
     "image": null,
     "wikipedia": {}
   },
-  "Q55598525": {
-    "description": {
-      "en": "citizen of Lugdunum martyred in the 2nd century",
-      "fr": "martyr chrétien",
-      "de": "Märtyrer und Heiliger"
-    },
-    "born": {
-      "year": 150,
-      "precision": "century",
-      "circa": false
-    },
-    "died": {
-      "year": 178,
-      "precision": "year",
-      "circa": true
-    },
-    "image": null,
-    "wikipedia": {
-      "en": "Marcel de Chalon",
-      "fr": "Marcel de Chalon",
-      "de": "Marcellus (Märtyrer)",
-      "es": "Marcelo de Chalon"
-    }
-  },
   "Q55603349": {
     "description": {
       "en": "bishop of Nevers, France (died 594)",
@@ -134905,6 +134905,20 @@
       "fr": "Sainte-Victoire (romaine)",
       "de": "Victoria von Rom",
       "es": "Victoria de Tívoli"
+    }
+  },
+  "Q107496154": {
+    "description": {
+      "en": "7th-century Irish priest and missionary who worked for many years in Germany",
+      "it": "sacerdote, collaboratore di san Ruperto a Salisburgo",
+      "de": "irischer Priester und Missionar des 7. Jahrhunderts, Belgeiter des hl. Rupert"
+    },
+    "born": null,
+    "died": null,
+    "image": null,
+    "wikipedia": {
+      "en": "Chuniald",
+      "de": "Chuniald"
     }
   },
   "Q107530503": {
@@ -149850,20 +149864,6 @@
     "image": null,
     "wikipedia": {}
   },
-  "Q141944695": {
-    "description": {
-      "en": "7th-century Irish priest and missionary who worked for many years in Germany",
-      "it": "sacerdote, collaboratore di san Ruperto a Salisburgo",
-      "de": "irischer Priester und Missionar des 7. Jahrhunderts, Belgeiter des hl. Rupert"
-    },
-    "born": null,
-    "died": null,
-    "image": null,
-    "wikipedia": {
-      "en": "Chuniald",
-      "de": "Chuniald"
-    }
-  },
   "Q141944696": {
     "description": {
       "en": "priest, helper of Saint Rupert at Salzburg",
@@ -151579,26 +151579,6 @@
     "died": null,
     "image": null,
     "wikipedia": {}
-  },
-  "Q141945728": {
-    "description": {
-      "en": "one of the Vietnamese Martyrs (Andrew Dũng-Lạc and companions)",
-      "it": "uno dei martiri del Vietnam"
-    },
-    "born": {
-      "year": 1792,
-      "precision": "year",
-      "circa": false
-    },
-    "died": {
-      "year": 1862,
-      "precision": "year",
-      "circa": false
-    },
-    "image": null,
-    "wikipedia": {
-      "fr": "Paul Duong"
-    }
   },
   "Q141945729": {
     "description": {
