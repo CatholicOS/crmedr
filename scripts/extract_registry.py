@@ -335,6 +335,10 @@ ENTRY_NOTES = {
         "Wikipedia places the cave Manēay ayr beside the spring of the Great Illuminator Monastery (Q107324554) on the "
         "western slope of Mount Sepuh. The cave's exact position is not mapped."
     ),
+    "mr:1016-gerardus-maiella": (
+        "Muro Lucano (Muri in Lucánia) is his birthplace; he died at Materdomini near Caposele in "
+        "Campania, where he is buried. The heading with Muro is already in the earlier editions."
+    ),
     "mr:1218-gatianus-turonum": "The site of the Christian cemetery at Tours where Gatian was buried is not identified.",
     "mr:0724-balduinus-claravallensis": "The original abbey of San Matteo, on the hill of Monticchio in the plain of Rieti, is not identified; the map shows San Pastore near Contigliano, where its community moved in 1234, after Baldwin's time.",
     "mr:0109-eustratius-thaumaturgus": "The site of the monastery of Abgar (Agauros) on the Mysian Olympus near Prusa (Bursa), of which Eustratius was abbot, is not identified.",
@@ -4693,12 +4697,6 @@ REVIEW_EDITION_NOTES = {
         EDITION_EN: (
             "Translation error: \"degrees of love\" where the Latin has \"per gradus ánimæ\" (of "
             "the soul by degrees)."
-        ),
-    },
-    "mr:1016-gerardus-maiella": {
-        EDITION_LA: (
-            "Source error: \"Muri in Lucánia\" (Muro Lucano, his birthplace); he died at "
-            "Materdomini near Caposele in Campania."
         ),
     },
     "mr:1019-gratus-iluronis": {

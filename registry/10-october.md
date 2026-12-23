@@ -215,7 +215,7 @@
 | 16 | 13 | `mr:1016-anastasius-cluniacensis` | * | FR | dies_natalis |  |  |
 | 16 | 14 | `mr:1016-bertrandus-convenarum` |  | FR | dies_natalis |  |  |
 | 16 | 15 | `mr:1016-gerardus-claravallensis` | * | FR | dies_natalis |  |  |
-| 16 | 16 | `mr:1016-gerardus-maiella` |  | IT | dies_natalis |  | 2004 Latin: Source error: "Muri in Lucánia" (Muro Lucano, his birthplace); he died at Materdomini near Caposele in Campania. |
+| 16 | 16 | `mr:1016-gerardus-maiella` |  | IT | dies_natalis |  | Muro Lucano (Muri in Lucánia) is his birthplace; he died at Materdomini near Caposele in Campania, where he is buried. The heading with Muro is already in the earlier editions. |
 | 16 | 17 | `mr:1016-anicetus-koplinski-et-iosephus-jankowski` | * | PL | dies_natalis |  |  |
 | 17 | (1) | `mr:1017-ignatius-antiochiae` |  | TR | dies_natalis | same as `mr:1217-ignatius-antiochiae`; same as `mr:1220-ignatius-antiochiae` |  |
 | 17 | 2 | `mr:1017-osee-propheta` |  | PS | commemoratio |  |  |
