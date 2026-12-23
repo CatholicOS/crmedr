@@ -341,7 +341,7 @@
 | 26 | 10 | `mr:1126-lucas-antonius-pirozzo` |  | IT | dies_natalis |  |  |
 | 26 | 11 | `mr:1126-leonardus-a-portu-mauritio` |  | IT | dies_natalis |  |  |
 | 26 | 12 | `mr:1126-thomas-dinh-viet-du-et-dominicus-nguyen-van-xuyen` |  | VN | dies_natalis |  |  |
-| 26 | 13 | `mr:1126-caietana-sterni` | * | IT | dies_natalis |  | 2004 Latin: Spelling error: "Passáni" for Bassano (Bassáni). |
+| 26 | 13 | `mr:1126-caietana-sterni` | * | IT | dies_natalis |  |  |
 | 26 | 14 | `mr:1126-iacobus-alberione` | * | IT | dies_natalis |  | 2004 English: Translation error: "the Priests of the Society" where the Latin has "Piæ Societátis" (the Pious Society). |
 | 27 | 1 | `mr:1127-facundus-et-primitivus` |  | ES | dies_natalis |  |  |
 | 27 | 2 | `mr:1127-laverius-grumenti` |  | IT | dies_natalis |  |  |

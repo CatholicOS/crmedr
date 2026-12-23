@@ -5018,11 +5018,6 @@ REVIEW_EDITION_NOTES = {
             "Spelling error: \"Yi Ho-yang\" where the Latin has \"Yi Ho-yŏng\"."
         ),
     },
-    "mr:1126-caietana-sterni": {
-        EDITION_LA: (
-            "Spelling error: \"Passáni\" for Bassano (Bassáni)."
-        ),
-    },
     "mr:1126-iacobus-alberione": {
         EDITION_EN: (
             "Translation error: \"the Priests of the Society\" where the Latin has \"Piæ "
