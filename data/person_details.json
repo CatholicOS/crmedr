@@ -61942,6 +61942,28 @@
       "pt": "Alberto da Sicília"
     }
   },
+  "Q1378627": {
+    "description": {
+      "en": "Christian martyr, died 192 CE",
+      "fr": "martyr et saint chrétien, fêté le 25 août",
+      "de": "Märtyrer und Heiliger",
+      "es": "mártir"
+    },
+    "born": {
+      "year": 150,
+      "precision": "century",
+      "circa": false
+    },
+    "died": {
+      "year": 192,
+      "precision": "year",
+      "circa": false
+    },
+    "image": null,
+    "wikipedia": {
+      "de": "Eusebius (Märtyrer)"
+    }
+  },
   "Q1379816": {
     "description": {
       "en": "Gallo-Roman saint",
@@ -135210,17 +135232,6 @@
     "image": null,
     "wikipedia": {}
   },
-  "Q109435612": {
-    "description": {},
-    "born": null,
-    "died": {
-      "year": 1858,
-      "precision": "year",
-      "circa": false
-    },
-    "image": null,
-    "wikipedia": {}
-  },
   "Q109733373": {
     "description": {
       "en": "bishop of Le Mans"
@@ -137381,19 +137392,6 @@
     "wikipedia": {
       "fr": "Vital de Saint-Viaud"
     }
-  },
-  "Q126141653": {
-    "description": {
-      "en": "2nd century saint"
-    },
-    "born": {
-      "year": 150,
-      "precision": "century",
-      "circa": false
-    },
-    "died": null,
-    "image": null,
-    "wikipedia": {}
   },
   "Q126334352": {
     "description": {

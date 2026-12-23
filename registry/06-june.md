@@ -292,7 +292,7 @@
 | 25 | 11 | `mr:0625-dorothea-montaviensis` | * | PL | dies_natalis |  |  |
 | 25 | 12 | `mr:0625-maria-lhuillier` | * | FR | dies_natalis |  |  |
 | 25 | 13 | `mr:0625-dominicus-henares-et-franciscus-do-minh-chieu` |  | VN | dies_natalis |  |  |
-| 26 | 1 | `mr:0626-ioannes-et-paulus` |  | IT | commemoratio |  |  |
+| 26 | 1 | `mr:0626-ioannes-et-paulus` |  | IT | commemoratio |  | To be decided: martyrs or not? The 1749 and 1914 editions commemorate John and Paul as martyrs, brothers in the household of Constantia, beheaded under Julian the Apostate, as their Passio tells. The 2004 edition commemorates them only as the saints to whose name the basilica on the Caelian is dedicated, in the titulus of Pammachius: it neither calls them martyrs nor tells their death. Their Passio is held to be legendary, yet their cult at Rome is ancient: their names stand among the martyrs of the Roman Canon. Does the 2004 edition only set the legend aside, or leave their martyrdom open? Until this is settled, the registry follows the 2004 text and does not count them among groups of martyrs. |
 | 26 | 2 | `mr:0626-vigilius-tridenti` |  | IT | dies_natalis |  | 2004 English: Translation error: "distinguished instruction" where the Latin has "institutiónis insígnibus" (the insignia of his office). |
 | 26 | 3 | `mr:0626-deodatus-nolae` | * | IT | dies_natalis |  |  |
 | 26 | 4 | `mr:0626-maxentius-pictaviensis` |  | FR | dies_natalis |  |  |
