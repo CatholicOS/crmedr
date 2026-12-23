@@ -89,6 +89,16 @@ ENTRY_NOTES = {
         "the corrections to the second typical edition (Notitiae 41, 2005, pp. 24-63) leave this "
         "entry unchanged."
     ),
+    # A canonization before the 2004 edition that its texts do not reflect (homily of John Paul II,
+    # 21 May 2000, vatican.va: "St María de Jesús Sacramentado Venegas, the first Mexican woman to
+    # be canonized"). The text stays as printed; the note records the act.
+    "mr:0730-maria-a-iesu-sacramentato": (
+        "María de Jesús Sacramentado Venegas, blessed in the 2004 editions, had been canonized on "
+        "21 May 2000, with Cristóbal Magallanes and companions (mr:0521-christophorus-magallanes-et-socii), "
+        "whom the 2004 editions style saints, and José María de Yermo y Parres "
+        "(mr:0920-iosephus-maria-de-yermo-y-parres), whom the Latin styles a saint (the Italian and "
+        "English, blessed)."
+    ),
     # Acts after the 2004 edition (martyrology-texts#153, sections B and C): canonizations of
     # those it styles blessed, a Doctor of the Church, a feast raised in the General Calendar. The
     # texts stay as printed until an official edition revises them; the note records the act.
