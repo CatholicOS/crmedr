@@ -42,5 +42,13 @@ class EulogyPlaces(unittest.TestCase):
         self.assertEqual([p["qid"] for p in out["mr:0101-x"]], ["Q220"])
 
 
+class ItalianOnly(unittest.TestCase):
+    def test_resolved_by_places_it(self):
+        places = {"places": {"mr:0101-x": [{"role": "death", "it": "A Fittocastro", "source": "curated"}]}}
+        g = {"places": {}, "places_it": {"A Fittocastro": {"wikidata": "Q7", "label": "Fittocastro"}}}
+        self.assertEqual(ep.eulogy_places(places, g)["mr:0101-x"],
+                         [{"role": "death", "it": "A Fittocastro", "qid": "Q7", "label": "Fittocastro"}])
+
+
 if __name__ == "__main__":
     unittest.main()

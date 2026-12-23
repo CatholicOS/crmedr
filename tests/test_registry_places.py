@@ -207,5 +207,22 @@ class CheckTest(unittest.TestCase):
             self.assertEqual(e["places"][-1]["la"], "Cæsaréæ")
 
 
+class ItalianOnlyTest(unittest.TestCase):
+    """A place printed only in the Italian resolves through the gazetteer's places_it (#310)."""
+    ITEM = {"role": "death", "it": "A Fittocastro", "source": "curated"}
+    PLACES_IT = {"A Fittocastro": {"wikidata": "Q7", "label": "Fittocastro", "country": "IT", "status": "reviewed"}}
+
+    def test_resolved_from_places_it(self):
+        out = rp.apply([entry("mr:0101-a", "IT", lead("Fictópoli"), self.ITEM)], GAZ, {}, self.PLACES_IT)
+        self.assertEqual(out[0]["places"][1], self.ITEM | {"wikidata": "Q7", "label": "Fittocastro", "country": "IT"})
+        self.assertEqual(out[0]["country"], "FR")  # the opening place still decides the country
+
+    def test_missing_and_stray_entries_are_errors(self):
+        with self.assertRaisesRegex(ValueError, "no entry in places_it"):
+            rp.apply([entry("mr:0101-a", "IT", lead("Fictópoli"), self.ITEM)], GAZ, {}, {})
+        with self.assertRaisesRegex(ValueError, "no Italian-only place"):
+            rp.apply([entry("mr:0101-a", "IT", lead("Fictópoli"))], GAZ, {}, self.PLACES_IT)
+
+
 if __name__ == "__main__":
     unittest.main()

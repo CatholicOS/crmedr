@@ -18,7 +18,7 @@ BASIL_PLACE = {"role": "burial", "la": "Cæsaréæ in Cappadócia", "it": "A Ces
 
 def mentions_of(text, places=(), persons=(), notes=(), lang="la", qids=None):
     return em.eulogy_mentions(text, list(notes), list(places), list(persons), lang=lang,
-                              place_qid=GAZETTEER.get, person_qid=lambda n: (qids or {}).get(n))
+                              place_qid=lambda it: GAZETTEER.get(it["la"]), person_qid=lambda n: (qids or {}).get(n))
 
 
 class EulogyMentionsTest(unittest.TestCase):
@@ -637,7 +637,7 @@ class FootnoteTest(unittest.TestCase):
     def test_a_footnote_mention_is_relative_to_its_footnote(self):
         ms, _, hows = em.eulogy_mentions(BASIL_TEXT, self.NOTES["mr:0101-basilius"], [],
                                          [{"name": "Nemo", "where": {"footnote": 2}}], lang="la",
-                                         place_qid=GAZETTEER.get, person_qid=lambda n: None)
+                                         place_qid=lambda it: GAZETTEER.get(it["la"]), person_qid=lambda n: None)
         self.assertEqual((ms[0]["where"], ms[0]["start"], ms[0]["form"]), ({"footnote": 2}, 0, "Nemínis"))
         self.assertEqual(hows, [("person", False, "stem")])
 
@@ -1136,7 +1136,7 @@ class PlaceRolesTest(unittest.TestCase):
         items = [{"role": "death", "la": "Romæ", "source": "lead"},
                  {"role": "birth", "la": "Parisiis", "source": "curated"}]
         qids = {"Parisiis": "Q90"}
-        self.assertEqual(em.curated_place_roles(ms, items, text, "la", qids.get), [])
+        self.assertEqual(em.curated_place_roles(ms, items, text, "la", lambda it: qids.get(it["la"])), [])
         self.assertEqual(ms[1], {"kind": "place", "where": "text", "start": 24, "end": 32, "form": "Parisiis",
                                  "qid": "Q90", "roles": [{"role": "birth"}]})
 
@@ -1147,7 +1147,7 @@ class PlaceRolesTest(unittest.TestCase):
                "name": "Conradus", "qid": None}]
         items = [{"role": "death", "la": "Romæ", "source": "lead"},
                  {"role": "birth", "la": "Placentia", "source": "curated"}]
-        review = em.curated_place_roles(ms, items, text, "la", {"Placentia": "Q13362"}.get)
+        review = em.curated_place_roles(ms, items, text, "la", lambda it: {"Placentia": "Q13362"}.get(it["la"]))
         self.assertEqual(review, [])
         self.assertEqual([(m["kind"], m["start"], m["end"], m.get("qid")) for m in ms[2:]],
                          [("place", 24, 33, "Q13362")])
@@ -1157,7 +1157,7 @@ class PlaceRolesTest(unittest.TestCase):
         ms = [{"kind": "person", "where": "text", "start": 27, "end": 36, "form": "Michaelis",
                "name": "Michael", "qid": None}]
         items = [{"role": "cult", "la": "basilicae Sancti Michaelis via Salaria", "source": "curated"}]
-        review = em.curated_place_roles(ms, items, text, "la", {"basilicae Sancti Michaelis via Salaria": "Q1"}.get)
+        review = em.curated_place_roles(ms, items, text, "la", lambda it: {"basilicae Sancti Michaelis via Salaria": "Q1"}.get(it["la"]))
         self.assertEqual(review, [])
         self.assertEqual([(m["kind"], m["form"]) for m in ms[1:]], [("place", "basilicae Sancti Michaelis via Salaria")])
 
@@ -1168,7 +1168,7 @@ class PlaceRolesTest(unittest.TestCase):
                "name": "Conradus", "qid": None}]
         items = [{"role": "death", "la": "In civitate Placentiae", "source": "lead"},
                  {"role": "birth", "la": "Placentiae", "source": "curated"}]
-        review = em.curated_place_roles(ms, items, text, "la", {"Placentiae": "Q13362"}.get)
+        review = em.curated_place_roles(ms, items, text, "la", lambda it: {"Placentiae": "Q13362"}.get(it["la"]))
         self.assertEqual([(r["start"], r["end"], r["form"], r["qid"]) for r in review], [(12, 22, "Placentiae", "Q13362")])
         self.assertIn("inside the mark of In civitate Placentiae", review[0]["reasoning"])
         self.assertEqual(len(ms), 2)
@@ -1466,6 +1466,27 @@ class MentionedPersonsTest(unittest.TestCase):
         root = Path(__file__).resolve().parent.parent
         places = json.loads((root / "data" / "places.json").read_text(encoding="utf-8"))["places"]
         self.assertNotIn("Mediolanénsi", [p["la"] for p in places["mr:0119-bassianus-laudis-pompeiae"]])
+
+
+class ItalianOnlyPlaceTest(unittest.TestCase):
+    """A place printed only in the Italian (#310) is marked in the Italian with its places_it item."""
+    PLACE = {"role": "death", "it": "A Fittocastro in Fittia", "source": "curated"}
+    PLACES_IT = {"A Fittocastro in Fittia": {"wikidata": "Q7", "status": "reviewed"}}
+
+    def edition(self, lang, text):
+        return em.build_edition(lang, {"mr:0101-x": text}, {}, {"mr:0101-x": [self.PLACE]}, {}, {}, {}, {},
+                                gazetteer_it=self.PLACES_IT)
+
+    def test_marked_in_the_italian(self):
+        out, review, _ = self.edition("it", "A Fittocastro in Fittia, san Nemo.")
+        self.assertEqual([(m["start"], m["end"], m["qid"], m["roles"]) for m in out["mr:0101-x"]],
+                         [(0, 23, "Q7", [{"role": "death"}])])
+        self.assertEqual(review.get("mr:0101-x", []), [])
+
+    def test_not_in_the_latin(self):
+        out, _, counts = self.edition("la", "Fictocastri, sancti Nemonis.")
+        self.assertEqual(out.get("mr:0101-x", []), [])
+        self.assertEqual(counts["expected"][("place", True)], 0)
 
 
 if __name__ == "__main__":

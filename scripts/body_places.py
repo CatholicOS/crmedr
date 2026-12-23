@@ -95,7 +95,7 @@ def op_id(p):
     """One id per item: a first printing and a first person of a name are the default."""
     p = item_of(p) | {"eulogy": p["eulogy"]}
     p = {k: v for k, v in p.items() if not (k in ("occurrence", "n") and v == 1)}
-    parts = [p["eulogy"], p["role"], p["la"]]
+    parts = [p["eulogy"], p["role"], p["la"] if "la" in p else "it:" + p["it"]]  # it: printed only in the Italian
     if p.get("occurrence"):
         parts.append(str(p["occurrence"]))
     if p.get("person"):

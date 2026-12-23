@@ -1575,3 +1575,31 @@ class AcceptCountryFromCandidateCountriesTest(unittest.TestCase):
         gaz, review = {}, bg.new_changeset([dict(op("Fictópoli", None, [babylon]))])
         n = bg.apply_decisions(gaz, review, bg.new_changeset([op("Fictópoli", "accept", [babylon])]), INDEX, client)
         self.assertEqual((n, gaz["Fictópoli"]["country"]), (1, "IQ"))
+
+
+class PlacesItTest(unittest.TestCase):
+    """The places printed only in the Italian, resolved by hand in places_it (#310)."""
+    PLACES = {"mr:0101-a": [{"role": "birth", "la": "Fictópoli", "source": "curated"},
+                            {"role": "death", "it": "A Fittocastro", "source": "curated"}]}
+    ENTRY = {"wikidata": "Q7", "label": "Fittocastro", "country": "IT", "status": "reviewed"}
+
+    def test_not_in_the_latin_index(self):
+        self.assertEqual(list(bg.place_index(self.PLACES)), ["Fictópoli"])
+
+    def test_valid(self):
+        self.assertEqual(bg.validate_places_it({"A Fittocastro": self.ENTRY}, self.PLACES), [])
+        self.assertEqual(bg.validate_places_it({"A Fittocastro@mr:0101-a": self.ENTRY}, self.PLACES), [])
+
+    def test_missing_stray_and_unreviewed(self):
+        self.assertTrue(any("has no entry" in e for e in bg.validate_places_it({}, self.PLACES)))
+        stray = {"A Fittocastro": self.ENTRY, "A Altrove": self.ENTRY}
+        self.assertTrue(any("'A Altrove'" in e for e in bg.validate_places_it(stray, self.PLACES)))
+        auto = {"A Fittocastro": dict(self.ENTRY, status="auto")}
+        self.assertTrue(any("by hand" in e for e in bg.validate_places_it(auto, self.PLACES)))
+        no_qid = {"A Fittocastro": dict(self.ENTRY, wikidata=None)}
+        self.assertTrue(any("QID" in e for e in bg.validate_places_it(no_qid, self.PLACES)))
+
+    def test_rendered_after_places(self):
+        out = json.loads(bg.render_json({}, {"A Fittocastro": self.ENTRY}))
+        self.assertEqual(list(out), ["$comment", "statuses", "places", "places_it"])
+        self.assertNotIn("places_it", json.loads(bg.render_json({})))

@@ -40,7 +40,7 @@ from collections import Counter
 from pathlib import Path
 
 from extract_typology import load_texts
-from gazetteer_text import fold, lookup
+from gazetteer_text import fold, item_entry
 from mentions_italian import ItalianNames, by_position, curated_forms, runs, surname_span
 from extract_places import ROLES
 from mentions_text import (back_ref_span, find_person, find_place, fold_map, free, from_utf16, nth_place,
@@ -264,9 +264,9 @@ def eulogy_mentions(text, notes, places, persons, *, lang, place_qid, person_qid
             continue
         if span is None or not free(span, spans("place", "text")):
             ask("add_mention", "place", "text", None, f"the place as printed ({form}) was not found",
-                qid=place_qid(item["la"]))
+                qid=place_qid(item))
             continue
-        add("place", "text", span, how, qid=place_qid(item["la"]), roles=[role_of(item)])
+        add("place", "text", span, how, qid=place_qid(item), roles=[role_of(item)])
 
     # Persons share a name by name_key, as extract_persons.py numbers them ("Tuấn", "Tuân").
     def group(p):
@@ -586,11 +586,11 @@ def curated_mention(m, items, lang, place_qid, person_qid, source):
     else:
         item = next((it for it in items if out["form"] is not None and it.get(lang) == out["form"]),
                     items[0] if len(items) == 1 else None)
-        out["qid"] = place_qid(item["la"]) if item else None
+        out["qid"] = place_qid(item) if item else None
     return out
 
 
-def curated_place_roles(ms, items, text, lang, place_qid=lambda la: None):
+def curated_place_roles(ms, items, text, lang, place_qid=lambda item: None):
     """Set the roles of a curated eulogy's place mentions in its text, by printing:
     an item marks the mention on the printing it points at (an opening place, the
     first free printing of its phrase, else a mention printed as it). A body place
@@ -622,12 +622,12 @@ def curated_place_roles(ms, items, text, lang, place_qid=lambda la: None):
             if span and (not covering or nests((*span, "place"), [(m["start"], m["end"], m["kind"]) for m in ms
                                                                    if m["where"] == "text"])):
                 m = {"kind": "place", "where": "text", "start": span[0], "end": span[1], "form": text[span[0]:span[1]],
-                     "qid": place_qid(item["la"]), "roles": [role_of(item)]}
+                     "qid": place_qid(item), "roles": [role_of(item)]}
                 ms.append(m)
                 marks.append(m)
             elif span:
                 review.append({"op": "add_mention", "kind": "place", "where": "text", "start": span[0], "end": span[1],
-                               "form": text[span[0]:span[1]], "qid": place_qid(item["la"]),
+                               "form": text[span[0]:span[1]], "qid": place_qid(item),
                                "reasoning": f"the place {form} is printed inside the mark of {covering['form']}"})
             else:
                 review.append({"op": "add_mention", "kind": "place", "where": "text", "start": None, "end": None,
@@ -722,6 +722,8 @@ def place_source(m, places, lang):
     kind = "opening place" if item.get("source") == "lead" else "curated body place"
     if lang == "la":
         return f"the {kind} {item['la']!r}", kind != "opening place"
+    if "la" not in item:
+        return f"the Italian-only {kind} {m['form']!r}", True
     return f"the Italian place {m['form']!r} of the {kind} {item['la']!r}", kind != "opening place"
 
 
@@ -791,18 +793,19 @@ def with_unlisted_persons(ms, rv, counts, text, notes, items, names, lang, place
 
 
 def build_edition(lang, texts, notes, places, persons, gazetteer, person_items, curated, events=None, unmarked=None,
-                  mentioned=None, commemorated=None):
+                  mentioned=None, commemorated=None, gazetteer_it=None):
     """One edition's mentions by eulogy (code points), its review items by eulogy, and its counts. `unmarked`:
     by eulogy, the persons the curators left unmarked (data/mentions_curated.json), as {"name", "n"?}.
     `mentioned`: by eulogy, the persons it only mentions with their marks
     (data/persons_mentioned.json), marked on those spans rather than matched; `commemorated`: QID -> the
-    eulogies that commemorate it (`commemorated_items`)."""
+    eulogies that commemorate it (`commemorated_items`); `gazetteer_it`: the gazetteer's places_it, which
+    resolves the places printed only in the Italian."""
     out, review = {}, {}
     counts = {"expected": Counter(), "found": Counter(), "review": Counter(), "no_text": []}
 
     for mrid in sorted(set(places) | set(persons) | set(curated)):
-        def place_qid(la, mrid=mrid):
-            return (lookup(gazetteer, la, mrid) or {}).get("wikidata")
+        def place_qid(item, mrid=mrid):
+            return (item_entry(gazetteer, gazetteer_it, item, mrid) or {}).get("wikidata")
 
         items, everyone = places.get(mrid, []), persons.get(mrid, [])
         names = [p for p in everyone if p.get("role") != "mentioned"]  # the mentioned: by their marks
@@ -1134,7 +1137,8 @@ def extract(texts_repo, repo_root, review_path):
     data = repo_root / "data"
     places = _read(data / "places.json")["places"]
     persons = _read(data / "persons.json")["editions"][PERSONS_EDITION]
-    gazetteer = _read(data / "gazetteer.json", {"places": {}})["places"]
+    gazetteer_doc = _read(data / "gazetteer.json", {"places": {}})
+    gazetteer, gazetteer_it = gazetteer_doc["places"], gazetteer_doc.get("places_it", {})
     person_items = _read(data / "person_items.json", {"persons": {}})["persons"]
     curated_doc = _read(data / "mentions_curated.json", {"editions": {}})
     curated, unmarked = curated_doc["editions"], curated_doc.get("unmarked", {})
@@ -1163,7 +1167,7 @@ def extract(texts_repo, repo_root, review_path):
             lang, *sources[edition], ed_places, ed_persons, gazetteer,
             {person_twins.get(k, k): v for k, v in person_items.items()},  # the decisions follow their persons
             curated.get(edition, {}), events, unmarked.get(edition, {}),
-            {person_twins.get(k, k): v for k, v in mentioned.items()}, commemorated)
+            {person_twins.get(k, k): v for k, v in mentioned.items()}, commemorated, gazetteer_it)
         counts[edition]["twin"] = twins
 
     def source(edition, mrid, where):

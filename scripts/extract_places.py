@@ -227,7 +227,7 @@ def italian_phrase(text, stop_words=STOP_WORDS_IT):
 NOT_A_PLACE = {
     "mr:0101-maria-dei-genetrix": "a time phrase (the octave of Christmas), not a place",
     "mr:0101-iustinus-episcopus": "two regions, Campania and Abruzzo, each its own place (curator, 2026-11-02)",
-    "mr:1016-gerardus-maiella": "Muro Lucano, his birthplace, recorded in data/places_curated.json; the Italian opens with Materdomini, his place of death (curator, 2026-12-23)",
+    "mr:1016-gerardus-maiella": "the Latin opens with Muro Lucano, his birthplace, the Italian with Materdomini, where he died: both in data/places_curated.json (curator, 2026-12-23)",
 }
 
 
@@ -314,25 +314,28 @@ def validate_curated(curated, texts, current_ids, leads, texts_it=None, persons=
         names = {(p["name"], p.get("n", 1)) for p in (persons or {}).get(mrid, [])}
         seen = set()
         for it in entries:
-            if not {"role", "la"} <= set(it) <= set(CURATED_KEYS):
+            if not ({"role", "la"} <= set(it) <= set(CURATED_KEYS)
+                    or {"role", "it"} <= set(it) <= set(CURATED_KEYS) - {"la", "occurrence"}):
                 errors.append(f"{mrid}: curated item keys must be role, la and optionally "
-                              f"{', '.join(CURATED_KEYS[2:])}: {sorted(it)}")
+                              f"{', '.join(CURATED_KEYS[2:])}, or role, it (a place printed only in "
+                              f"the Italian) and optionally person, n, occurrence_it: {sorted(it)}")
                 continue
             if it["role"] not in ROLES:
                 errors.append(f"{mrid}: unknown role {it['role']!r}")
-            if not isinstance(it["la"], str) or not it["la"].strip():
-                errors.append(f"{mrid}: la is empty")
-                continue
-            if it["la"] not in texts[mrid]:
-                errors.append(f"{mrid}: la is not verbatim in the elogium: {it['la']!r}")
-                continue
-            if len(it["la"].split()) > MAX_WORDS:
-                errors.append(f"{mrid}: la has more than {MAX_WORDS} words")
-            span, error = _printing(texts[mrid], it["la"], it.get("occurrence"), "la", mrid)
-            if error:
-                errors.append(error)
-            elif lead_span and span[0] < lead_span[1] and lead_span[0] < span[1]:
-                errors.append(f"{mrid}: la {it['la']!r} overlaps the opening place")
+            if "la" in it:  # else a place printed only in the Italian: only its it is checked
+                if not isinstance(it["la"], str) or not it["la"].strip():
+                    errors.append(f"{mrid}: la is empty")
+                    continue
+                if it["la"] not in texts[mrid]:
+                    errors.append(f"{mrid}: la is not verbatim in the elogium: {it['la']!r}")
+                    continue
+                if len(it["la"].split()) > MAX_WORDS:
+                    errors.append(f"{mrid}: la has more than {MAX_WORDS} words")
+                span, error = _printing(texts[mrid], it["la"], it.get("occurrence"), "la", mrid)
+                if error:
+                    errors.append(error)
+                elif lead_span and span[0] < lead_span[1] and lead_span[0] < span[1]:
+                    errors.append(f"{mrid}: la {it['la']!r} overlaps the opening place")
             if "it" in it:
                 text_it = (texts_it or {}).get(mrid, "")
                 if not isinstance(it["it"], str) or not it["it"].strip():
@@ -361,10 +364,11 @@ def validate_curated(curated, texts, current_ids, leads, texts_it=None, persons=
             if "person" in it and persons is not None and (it["person"], it.get("n", 1)) not in names:
                 who = it["person"] + (f"#{it['n']}" if "n" in it else "")
                 errors.append(f"{mrid}: no person {who} in data/persons.json")
-            key = tuple(repr(v) for v in (it["la"], it.get("occurrence", 1), it["role"], it.get("person"),
-                                          it.get("n")))
+            printed = ("la", it["la"], it.get("occurrence", 1)) if "la" in it else (
+                "it", it["it"], it.get("occurrence_it", 1))
+            key = tuple(repr(v) for v in (*printed, it["role"], it.get("person"), it.get("n")))
             if key in seen:
-                errors.append(f"{mrid}: duplicate item {it['role']} {it['la']!r}")
+                errors.append(f"{mrid}: duplicate item {it['role']} {printed[1]!r}")
             seen.add(key)
     return errors
 
@@ -406,8 +410,8 @@ def _covered(text, items):
     back-reference: none)."""
     spans = []
     for it in items:
-        if it["source"] == "lead" and _inherited(it):
-            continue  # a bare back-reference prints no place of its own
+        if it["source"] == "lead" and _inherited(it) or "la" not in it:
+            continue  # a bare back-reference, or a place printed only in the Italian, prints no Latin
         found = occurrences(text, it["la"])
         n = it.get("occurrence", 1)
         if 0 < n <= len(found):
@@ -586,9 +590,10 @@ def build(order, texts, typology, curated, *, not_a_place, stop_words=STOP_WORDS
     for mrid, _, _ in order:
         items = [leads[mrid]] if mrid in leads else []
         for it in curated.get(mrid, []):
-            cur = {"role": it["role"], "la": it["la"], "source": "curated"}
+            cur = ({"role": it["role"], "la": it["la"], "source": "curated"} if "la" in it
+                   else {"role": it["role"], "it": it["it"], "source": "curated"})  # in the Italian only
             cur |= {k: it[k] for k in ("person", "n", "occurrence", "occurrence_it") if k in it}
-            items.append(with_it(cur, it["it"]) if "it" in it else cur)
+            items.append(with_it(cur, it["it"]) if "it" in it and "la" in it else cur)
         if items:
             places[mrid] = items
     return {
@@ -641,8 +646,11 @@ def validate(result, texts, current_ids, deprecated_ids, typology, curated, *, l
                     assert it["la"] == root, f"{mrid}: la is not the root {via}'s la: {it['la']!r}"
                 else:
                     assert it["la"] in texts[mrid], f"{mrid}: la is not verbatim: {it['la']!r}"
-            else:
+            elif "la" in it:
                 assert it["la"] in texts[mrid], f"{mrid}: la is not verbatim: {it['la']!r}"
+            else:
+                assert it["source"] == "curated" and "it" in it, (
+                    f"{mrid}: a place with no la must be curated and printed in the Italian")
             if "it" in it:
                 assert texts_it is not None, f"{mrid}: it present but no Italian texts given"
                 assert len(it["it"].split()) <= MAX_WORDS_IT, f"{mrid}: it has more than {MAX_WORDS_IT} words"
@@ -670,7 +678,8 @@ def render_json(places):
     out = {
         "$comment": "Places stated by each current eulogy: the place designation as printed "
                     "in the Latin editio altera 2004 (la), the same place in the Italian (CEI) "
-                    "edition where it has one (it), and its role. Generated by "
+                    "edition where it has one (it), and its role; a curated place printed only in the "
+                    "Italian has it and no la. Generated by "
                     "scripts/extract_places.py; see docs/canonicalization-report.md (Places). "
                     "Draft pending committee review.",
         "roles": ROLES,
@@ -724,6 +733,14 @@ def render_report(result):
         "## Latin places without an Italian phrase",
         "",
         ", ".join(f"`{m}`" for m in result.get("no_it", [])) or "None.",
+        "",
+        "## Places printed only in the Italian",
+        "",
+        "Curated places the Italian edition prints and the Latin does not; `data/gazetteer.json` "
+        "resolves them in `places_it`.",
+        "",
+        *([f"- `{m}` {it['role']}: {it['it']}" for m, its in places.items() for it in its if "la" not in it]
+          or ["None."]),
         "",
         "## Italian places without a Latin place",
         "",

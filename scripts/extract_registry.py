@@ -5620,9 +5620,10 @@ def build(repo_root):
     entries = add_items(entries, load_items(repo_root, current_ids))
     import registry_places  # the countries (#12)
     gazetteer_path = repo_root / "data" / "gazetteer.json"
-    gazetteer = json.load(open(gazetteer_path, encoding="utf-8"))["places"] if gazetteer_path.exists() else {}
+    gazetteer_doc = json.load(open(gazetteer_path, encoding="utf-8")) if gazetteer_path.exists() else {}
+    gazetteer, gazetteer_it = gazetteer_doc.get("places", {}), gazetteer_doc.get("places_it", {})
     curated = json.load(open(repo_root / registry_places.CURATED, encoding="utf-8"))["countries"]
-    entries = registry_places.apply(entries, gazetteer, curated)
+    entries = registry_places.apply(entries, gazetteer, curated, gazetteer_it)
     deprecated = load_deprecated(repo_root, current_ids)
     link_deprecated_twins(entries, deprecated)
     entries = [in_key_order(e) for e in entries]
