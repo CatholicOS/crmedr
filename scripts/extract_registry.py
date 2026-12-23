@@ -321,8 +321,8 @@ ENTRY_NOTES = {
     "mr:0930-gregorius-illuminator": (
         "The cave is the Caves of Manē (Manēay ayrk‘) on Mount Sepuh (Q47530516), in the district of Daranali "
         "(Daranaghik‘, Q4155003) near Kemah (Q1023301) in the valley of the Western Euphrates (Karasu, Q1728989), "
-        "Erzincan, Turkey; it lies far upstream of "
-        "the confluence of the Karasu and the Murat (Q913193), so the Martyrology's \"confluence\" is loose. "
+        "Erzincan, Turkey, upstream of "
+        "the confluence of the Karasu and the Murat (Q913193): the Martyrology locates it only broadly. "
         "Agathangelos "
         "(History 4.13) has Gregory found \"on the mountain called the Caves of Mane, in the province of "
         "Daranalik\". Movses Khorenatsi (History of the Armenians II.91, tr. R. Bedrosian) names the mountain "
