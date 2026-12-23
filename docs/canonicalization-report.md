@@ -6,7 +6,7 @@ corrected against the Vatican print where noted). **All IDs are drafts for commi
 ## Scheme
 
 `mr:MMDD-slug` — MMDD anchors the entry's placement in the editio altera 2004;
-the slug is the Latin nominative lemma of the first-named subject, ASCII-folded,
+the slug is the Latin nominative lemma of the first-named subject (corrected where the 2004 editions misprint the name: mr:0603-paulus-dong, see Special identity decisions), ASCII-folded,
 lowercase, honorific-free (no sanctus/beatus; one exception, where *sancti* is part of the name: mr:1228-sancti-innocentes, see Special identity decisions). The day is part of the identity: `MMDD`
 is the day an edition prints the eulogy. Each edition's position within the day (entry
 number, asterisk, unnumbered) is a per-edition attribute, not part of the identity; a
@@ -142,6 +142,8 @@ mr:0417-simeon-bar-sabas-et-socii (Sancti Simeon bar Sabas et socii). Its person
 martyrs *post óbitum sancti Symeónis*, so Symeon there is a person mentioned, not its subject.
 
 **The Holy Innocents** (curator, 2026-12-21, from the bare-names review): mr:1228-innocentes → mr:1228-sancti-innocentes. They are not canonized saints, and *sancti* here is not the honorific of a saint or blessed: it means "holy" and is part of their name, the Holy Innocents (*Festum sanctórum Innocéntium mártyrum*), so the slug keeps it, and they need no place. The old ID is not kept as deprecated: deprecated IDs are those of eulogies of earlier editions that the 2004 edition no longer holds.
+
+**Paul Dương** (curator, 2026-12-23): mr:0603-petrus-dong → mr:0603-paulus-dong. All three 2004 editions name the martyr of 3 June 1862 Peter (*Petri Ðông*), but the Holy See names him Paul in the brief of beatification (AAS 43, 1951, p. 308), in the decretal letter of canonization *Quasi semine sanguinis* (1988) and in its list of the 117 martyrs, and no other of the 117 died on 3 June. *Petrus* is recorded as a misprint in data/misprints.json and the ID follows the corrected name; the texts stay as printed, and data/persons_variants_curated.json keeps *Petrus Dong* as the printed form. The old ID is not kept as deprecated, as for the Holy Innocents: the identifiers had not yet been released.
 
 **Deprecated twins** (curator, 2026-11-01, from the bare-names drafts of #74): a deprecated ID that is a bare
 name takes the discriminator of its current `same_eulogy` twin, 207 of them (mr:0714-henricus →
@@ -749,7 +751,7 @@ subjects follow the slugs.
 | mr:0509-iosephus | mr:0509-iosephus-do-quang-hien |
 | mr:0522-michael-ho | mr:0522-michael-ho-dinh-hy |
 | mr:0525-petrus | mr:0525-petrus-doan-van-van |
-| mr:0603-petrus | mr:0603-petrus-dong |
+| mr:0603-petrus | mr:0603-petrus-dong (since renamed mr:0603-paulus-dong, see Special identity decisions) |
 | mr:0617-petrus | mr:0617-petrus-da |
 | mr:0630-vincentius | mr:0630-vincentius-do-yen |
 | mr:0703-iosephus-nguyen | mr:0703-iosephus-nguyen-dinh-uyen |

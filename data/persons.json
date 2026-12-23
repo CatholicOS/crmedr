@@ -18050,9 +18050,12 @@
           "where": "text"
         }
       ],
-      "mr:0603-petrus-dong": [
+      "mr:0603-paulus-dong": [
         {
-          "name": "Petrus Dong",
+          "name": "Paulus Dong",
+          "also": [
+            "Petrus Dong"
+          ],
           "where": "text"
         },
         {

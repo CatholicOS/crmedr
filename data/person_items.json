@@ -17515,17 +17515,17 @@
         "status": "reviewed"
       }
     },
-    "mr:0603-petrus-dong": {
+    "mr:0603-paulus-dong": {
       "Tu Duc": {
         "wikidata": "Q466976",
         "status": "reviewed",
         "decided": "jev"
       },
-      "Petrus Dong": {
+      "Paulus Dong": {
         "wikidata": "Q3371130",
         "status": "reviewed",
         "decided": "research",
-        "note": "Paul Vũ Văn Dương (Đổng), the only martyr of 3 June 1862 among the 117: every other source names him Paul; the Martyrology's «Petrus» is not found elsewhere. The Martyrology has him beheaded at Âu Thi; the brief of beatification (AAS 43, 1951, p. 308) has him flogged and dead after long hunger."
+        "note": "Paul Vũ Văn Dương (Đổng), the only martyr of 3 June 1862 among the 117: every other source names him Paul; the Martyrology's «Petrus» is not found elsewhere, and is recorded as a misprint (data/misprints.json); the ID follows the corrected name (curator, 2026-12-23). The Martyrology has him beheaded at Âu Thi; the brief of beatification (AAS 43, 1951, p. 308) has him flogged and dead after long hunger."
       }
     },
     "mr:0604-antonius-zawistowski-et-stanislaus-starowieyski": {
