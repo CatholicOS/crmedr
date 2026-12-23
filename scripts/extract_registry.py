@@ -83,9 +83,10 @@ ENTRY_NOTES = {
     # be canonized"). The text stays as printed; the note records the act.
     "mr:0730-maria-a-iesu-sacramentato": (
         "María de Jesús Sacramentado Venegas, blessed in the 2004 editions, had been canonized on "
-        "21 May 2000, with Cristóbal Magallanes and companions (mr:0521-christophorus-magallanes-et-socii) "
-        "and José María de Yermo y Parres (mr:0920-iosephus-maria-de-yermo-y-parres), whom the 2004 "
-        "editions style saints."
+        "21 May 2000, with Cristóbal Magallanes and companions (mr:0521-christophorus-magallanes-et-socii), "
+        "whom the 2004 editions style saints, and José María de Yermo y Parres "
+        "(mr:0920-iosephus-maria-de-yermo-y-parres), whom the Latin styles a saint (the Italian and "
+        "English, blessed)."
     ),
     # Acts after the 2004 edition (martyrology-texts#153, sections B and C): canonizations of
     # those it styles blessed, a Doctor of the Church, a feast raised in the General Calendar. The
