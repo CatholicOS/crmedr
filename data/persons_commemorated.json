@@ -5905,6 +5905,9 @@
     "Q1893302": [
       "mr:0602-marcellinus-et-petrus"
     ],
+    "Q1893345": [
+      "mr:0904-marcellus-cabilloni"
+    ],
     "Q1895207": [
       "mr:0521-christophorus-magallanes-et-socii",
       "mr:1112-margaritus-flores"
@@ -8045,7 +8048,8 @@
       "mr:0415-paternus-abrincensis"
     ],
     "Q3371130": [
-      "mr:0603-petrus-dong"
+      "mr:0603-petrus-dong",
+      "mr:1124-andreas-dung-lac-et-socii"
     ],
     "Q3372512": [
       "mr:0208-paulus-viroduni"
@@ -14936,9 +14940,6 @@
     "Q55444649": [
       "mr:0730-paulus-corres-diaz-de-cerio-et-socii"
     ],
-    "Q55598525": [
-      "mr:0904-marcellus-cabilloni"
-    ],
     "Q55603349": [
       "mr:0226-agricola-niverni"
     ],
@@ -15753,6 +15754,9 @@
     ],
     "Q107444476": [
       "mr:0710-anatolia-et-victoria"
+    ],
+    "Q107496154": [
+      "mr:0928-chunialdus-et-gisilarius"
     ],
     "Q107530503": [
       "mr:0825-geruntius-italicae"
@@ -19384,9 +19388,6 @@
     "Q141944694": [
       "mr:0928-alphaeus-et-socii"
     ],
-    "Q141944695": [
-      "mr:0928-chunialdus-et-gisilarius"
-    ],
     "Q141944696": [
       "mr:0928-chunialdus-et-gisilarius"
     ],
@@ -19836,9 +19837,6 @@
     ],
     "Q141945727": [
       "mr:1123-sisinnius-cyzici"
-    ],
-    "Q141945728": [
-      "mr:1124-andreas-dung-lac-et-socii"
     ],
     "Q141945729": [
       "mr:1125-hyacinthus-serrano-lopez"
