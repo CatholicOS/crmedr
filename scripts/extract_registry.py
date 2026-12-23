@@ -85,9 +85,9 @@ ENTRY_NOTES = {
         "has him beheaded at Âu Thi; the decretal letter of canonization Quasi semine sanguinis "
         "(19 June 1988) lists \"Paulus (Dông) Duong\" among the lay martyrs; the Holy See's list "
         "of the 117 martyrs has \"Paolo (DONG) DUONG, Laico 03-06-1862\". No other martyr of the "
-        "117 died on 3 June. The corrections to the second typical edition (Notitiae 41, 2005, "
-        "pp. 24-63) leave this entry unchanged; the manner of death the Martyrology gives is still "
-        "to be verified."
+        "117 died on 3 June. The variations the second typical edition made to the first (Notitiae "
+        "41, 2005, pp. 24-63) do not touch this entry, so it reads as in the 2001 edition; the "
+        "manner of death the Martyrology gives is still to be verified."
     ),
     # A canonization before the 2004 edition that its texts do not reflect (homily of John Paul II,
     # 21 May 2000, vatican.va: "St María de Jesús Sacramentado Venegas, the first Mexican woman to
