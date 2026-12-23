@@ -11184,13 +11184,7 @@
       "it": "Oderzo"
     }
   ],
-  "mr:1006-sagaris-laodiceae": [
-    {
-      "role": "mention",
-      "la": "Asiæ",
-      "it": "provincia d’Asia"
-    }
-  ],
+  "mr:1006-sagaris-laodiceae": [],
   "mr:1006-ywius-britanniae-minoris": [],
   "mr:1007-marcus-papa": [
     {
@@ -11402,11 +11396,6 @@
       "role": "ministry",
       "la": "Samaríam",
       "it": "Samaria"
-    },
-    {
-      "role": "mention",
-      "la": "Æthíopum",
-      "it": "Etiopia"
     }
   ],
   "mr:1011-sarmatas-thebaidis": [

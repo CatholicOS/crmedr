@@ -30806,6 +30806,17 @@
               "role": "journey"
             }
           ]
+        },
+        {
+          "kind": "person",
+          "where": "text",
+          "start": 272,
+          "end": 290,
+          "check": "82653918",
+          "name": "Ioannes",
+          "qid": null,
+          "role": "mentioned",
+          "commemorated_in": []
         }
       ],
       "mr:0309-catharina-bononiae": [
@@ -51742,6 +51753,19 @@
         {
           "kind": "person",
           "where": "text",
+          "start": 165,
+          "end": 187,
+          "check": "ca0de458",
+          "name": "Iacobus",
+          "qid": "Q3245490",
+          "role": "mentioned",
+          "commemorated_in": [
+            "mr:0503-philippus-et-iacobus-apostoli"
+          ]
+        },
+        {
+          "kind": "person",
+          "where": "text",
           "start": 225,
           "end": 244,
           "check": "ca8eb505",
@@ -68685,6 +68709,17 @@
         {
           "kind": "person",
           "where": "text",
+          "start": 108,
+          "end": 124,
+          "check": "f755ba0d",
+          "name": "Arrianus",
+          "qid": null,
+          "role": "mentioned",
+          "commemorated_in": []
+        },
+        {
+          "kind": "person",
+          "where": "text",
           "start": 138,
           "end": 154,
           "check": "ae916dee",
@@ -73158,6 +73193,17 @@
           "commemorated_in": [
             "mr:0602-erasmus-formiarum"
           ]
+        },
+        {
+          "kind": "person",
+          "where": "text",
+          "start": 104,
+          "end": 112,
+          "check": "47fe12c1",
+          "name": "Pontianus",
+          "qid": null,
+          "role": "mentioned",
+          "commemorated_in": []
         }
       ],
       "mr:0609-robertus-salt": [
@@ -76415,6 +76461,17 @@
           "check": "d68903d0",
           "name": "Antidius",
           "qid": "Q3463657"
+        },
+        {
+          "kind": "person",
+          "where": "text",
+          "start": 100,
+          "end": 121,
+          "check": "cc658967",
+          "name": "Crocus",
+          "qid": null,
+          "role": "mentioned",
+          "commemorated_in": []
         }
       ],
       "mr:0617-avitus-aureliani": [
@@ -94675,6 +94732,30 @@
           "qid": "Q2270111"
         },
         {
+          "kind": "person",
+          "where": "text",
+          "start": 90,
+          "end": 97,
+          "check": "d0de64d3",
+          "name": "Nabor",
+          "qid": "Q1374137",
+          "role": "mentioned",
+          "commemorated_in": [
+            "mr:0712-nabor-et-felix"
+          ]
+        },
+        {
+          "kind": "person",
+          "where": "text",
+          "start": 101,
+          "end": 108,
+          "check": "e158bf6a",
+          "name": "Felix",
+          "qid": "Q1403927",
+          "role": "mentioned",
+          "commemorated_in": []
+        },
+        {
           "kind": "place",
           "where": "text",
           "start": 119,
@@ -99201,6 +99282,17 @@
           "end": 104,
           "check": "8a101346",
           "qid": "Q1265674"
+        },
+        {
+          "kind": "person",
+          "where": "text",
+          "start": 83,
+          "end": 104,
+          "check": "ff76b799",
+          "name": "Maximianus",
+          "qid": null,
+          "role": "mentioned",
+          "commemorated_in": []
         },
         {
           "kind": "person",
@@ -111463,6 +111555,17 @@
           "commemorated_in": [
             "mr:0715-ceslaus-breslaviae"
           ]
+        },
+        {
+          "kind": "person",
+          "where": "text",
+          "start": 174,
+          "end": 191,
+          "check": "f7260d0b",
+          "name": "Henricus Germanicus",
+          "qid": null,
+          "role": "mentioned",
+          "commemorated_in": []
         },
         {
           "kind": "place",
@@ -128779,6 +128882,17 @@
           "qid": "Q1830",
           "role": "mentioned",
           "commemorated_in": []
+        },
+        {
+          "kind": "person",
+          "where": "text",
+          "start": 201,
+          "end": 216,
+          "check": "3f5e6c68",
+          "name": "Aemilianus",
+          "qid": null,
+          "role": "mentioned",
+          "commemorated_in": []
         }
       ],
       "mr:0910-nicolaus-tolentini": [
@@ -133404,6 +133518,17 @@
           "check": "b4ec469c",
           "name": "Marcus",
           "qid": "Q141980811",
+          "role": "mentioned",
+          "commemorated_in": []
+        },
+        {
+          "kind": "person",
+          "where": "text",
+          "start": 62,
+          "end": 79,
+          "check": "d42b5030",
+          "name": "Childebertus",
+          "qid": null,
           "role": "mentioned",
           "commemorated_in": []
         }
@@ -145101,17 +145226,15 @@
           "qid": "Q2211620"
         },
         {
-          "kind": "place",
+          "kind": "person",
           "where": "text",
-          "start": 79,
-          "end": 83,
-          "check": "282e32f5",
-          "qid": "Q210718",
-          "roles": [
-            {
-              "role": "mention"
-            }
-          ]
+          "start": 63,
+          "end": 94,
+          "check": "c8313163",
+          "name": "Servilius Paulus",
+          "qid": null,
+          "role": "mentioned",
+          "commemorated_in": []
         }
       ],
       "mr:1006-ywius-britanniae-minoris": [
@@ -147471,17 +147594,15 @@
           ]
         },
         {
-          "kind": "place",
+          "kind": "person",
           "where": "text",
-          "start": 133,
+          "start": 117,
           "end": 141,
-          "check": "240c65ea",
-          "qid": "Q241790",
-          "roles": [
-            {
-              "role": "mention"
-            }
-          ]
+          "check": "4be1f819",
+          "name": "Candace",
+          "qid": null,
+          "role": "mentioned",
+          "commemorated_in": []
         },
         {
           "kind": "place",
@@ -215625,6 +215746,17 @@
               "role": "journey"
             }
           ]
+        },
+        {
+          "kind": "person",
+          "where": "text",
+          "start": 267,
+          "end": 282,
+          "check": "b6ae4a20",
+          "name": "Ioannes",
+          "qid": null,
+          "role": "mentioned",
+          "commemorated_in": []
         }
       ],
       "mr:0309-catharina-bononiae": [
@@ -236555,6 +236687,19 @@
         {
           "kind": "person",
           "where": "text",
+          "start": 193,
+          "end": 222,
+          "check": "84a4a705",
+          "name": "Iacobus",
+          "qid": "Q3245490",
+          "role": "mentioned",
+          "commemorated_in": [
+            "mr:0503-philippus-et-iacobus-apostoli"
+          ]
+        },
+        {
+          "kind": "person",
+          "where": "text",
           "start": 253,
           "end": 271,
           "check": "4c7b7ae4",
@@ -253469,6 +253614,17 @@
         {
           "kind": "person",
           "where": "text",
+          "start": 123,
+          "end": 139,
+          "check": "a5dec8db",
+          "name": "Arrianus",
+          "qid": null,
+          "role": "mentioned",
+          "commemorated_in": []
+        },
+        {
+          "kind": "person",
+          "where": "text",
           "start": 149,
           "end": 165,
           "check": "a72a8e48",
@@ -257942,6 +258098,17 @@
           "commemorated_in": [
             "mr:0602-erasmus-formiarum"
           ]
+        },
+        {
+          "kind": "person",
+          "where": "text",
+          "start": 144,
+          "end": 152,
+          "check": "f1e95219",
+          "name": "Pontianus",
+          "qid": null,
+          "role": "mentioned",
+          "commemorated_in": []
         }
       ],
       "mr:0609-robertus-salt": [
@@ -261175,6 +261342,17 @@
           "check": "499cf97d",
           "name": "Antidius",
           "qid": "Q3463657"
+        },
+        {
+          "kind": "person",
+          "where": "text",
+          "start": 145,
+          "end": 165,
+          "check": "31ece7c2",
+          "name": "Crocus",
+          "qid": null,
+          "role": "mentioned",
+          "commemorated_in": []
         }
       ],
       "mr:0617-avitus-aureliani": [
@@ -279498,6 +279676,30 @@
           "qid": "Q2270111"
         },
         {
+          "kind": "person",
+          "where": "text",
+          "start": 119,
+          "end": 125,
+          "check": "81f60a85",
+          "name": "Nabor",
+          "qid": "Q1374137",
+          "role": "mentioned",
+          "commemorated_in": [
+            "mr:0712-nabor-et-felix"
+          ]
+        },
+        {
+          "kind": "person",
+          "where": "text",
+          "start": 128,
+          "end": 134,
+          "check": "2e279f06",
+          "name": "Felix",
+          "qid": "Q1403927",
+          "role": "mentioned",
+          "commemorated_in": []
+        },
+        {
           "kind": "place",
           "where": "text",
           "start": 138,
@@ -284012,6 +284214,17 @@
           "end": 107,
           "check": "a20bf812",
           "qid": "Q1265674"
+        },
+        {
+          "kind": "person",
+          "where": "text",
+          "start": 86,
+          "end": 107,
+          "check": "7e88c959",
+          "name": "Maximianus",
+          "qid": null,
+          "role": "mentioned",
+          "commemorated_in": []
         },
         {
           "kind": "person",
@@ -296207,6 +296420,17 @@
           "commemorated_in": [
             "mr:0715-ceslaus-breslaviae"
           ]
+        },
+        {
+          "kind": "person",
+          "where": "text",
+          "start": 189,
+          "end": 208,
+          "check": "11cc40a7",
+          "name": "Henricus Germanicus",
+          "qid": null,
+          "role": "mentioned",
+          "commemorated_in": []
         },
         {
           "kind": "place",
@@ -313487,6 +313711,17 @@
           "qid": "Q1830",
           "role": "mentioned",
           "commemorated_in": []
+        },
+        {
+          "kind": "person",
+          "where": "text",
+          "start": 224,
+          "end": 240,
+          "check": "c449e216",
+          "name": "Aemilianus",
+          "qid": null,
+          "role": "mentioned",
+          "commemorated_in": []
         }
       ],
       "mr:0910-nicolaus-tolentini": [
@@ -318111,6 +318346,17 @@
           "check": "669017e1",
           "name": "Marcus",
           "qid": "Q141980811",
+          "role": "mentioned",
+          "commemorated_in": []
+        },
+        {
+          "kind": "person",
+          "where": "text",
+          "start": 126,
+          "end": 140,
+          "check": "eac9d45f",
+          "name": "Childebertus",
+          "qid": null,
           "role": "mentioned",
           "commemorated_in": []
         }
@@ -329829,17 +330075,15 @@
           "qid": "Q2211620"
         },
         {
-          "kind": "place",
+          "kind": "person",
           "where": "text",
-          "start": 113,
+          "start": 80,
           "end": 129,
-          "check": "e45ad768",
-          "qid": "Q210718",
-          "roles": [
-            {
-              "role": "mention"
-            }
-          ]
+          "check": "ceaee1b7",
+          "name": "Servilius Paulus",
+          "qid": null,
+          "role": "mentioned",
+          "commemorated_in": []
         }
       ],
       "mr:1006-ywius-britanniae-minoris": [
@@ -332195,17 +332439,15 @@
           ]
         },
         {
-          "kind": "place",
+          "kind": "person",
           "where": "text",
-          "start": 162,
+          "start": 145,
           "end": 169,
-          "check": "d6697869",
-          "qid": "Q241790",
-          "roles": [
-            {
-              "role": "mention"
-            }
-          ]
+          "check": "de71eb66",
+          "name": "Candace",
+          "qid": null,
+          "role": "mentioned",
+          "commemorated_in": []
         },
         {
           "kind": "place",

@@ -7812,6 +7812,11 @@
           "name": "Romualdus",
           "where": "text",
           "role": "mentioned"
+        },
+        {
+          "name": "Ioannes",
+          "where": "text",
+          "role": "mentioned"
         }
       ],
       "mr:0309-catharina-bononiae": [
@@ -13065,6 +13070,11 @@
           "name": "Traianus",
           "where": "text",
           "role": "mentioned"
+        },
+        {
+          "name": "Iacobus",
+          "where": "text",
+          "role": "mentioned"
         }
       ],
       "mr:0427-pollio-cibalarum": [
@@ -17345,6 +17355,11 @@
           "name": "Decius",
           "where": "text",
           "role": "mentioned"
+        },
+        {
+          "name": "Arrianus",
+          "where": "text",
+          "role": "mentioned"
         }
       ],
       "mr:0601-proculus-bononiae": [
@@ -18642,6 +18657,11 @@
           "name": "Erasmus",
           "where": "text",
           "role": "mentioned"
+        },
+        {
+          "name": "Pontianus",
+          "where": "text",
+          "role": "mentioned"
         }
       ],
       "mr:0609-robertus-salt": [
@@ -19448,6 +19468,11 @@
         {
           "name": "Antidius",
           "where": "text"
+        },
+        {
+          "name": "Crocus",
+          "where": "text",
+          "role": "mentioned"
         }
       ],
       "mr:0617-hypatius-rufinianarum": [
@@ -24685,6 +24710,16 @@
         {
           "name": "Maternus",
           "where": "text"
+        },
+        {
+          "name": "Nabor",
+          "where": "text",
+          "role": "mentioned"
+        },
+        {
+          "name": "Felix",
+          "where": "text",
+          "role": "mentioned"
         }
       ],
       "mr:0718-aemilianus-dorostori": [
@@ -25743,6 +25778,11 @@
         },
         {
           "name": "Firmilianus",
+          "where": "text",
+          "role": "mentioned"
+        },
+        {
+          "name": "Maximianus",
           "where": "text",
           "role": "mentioned"
         }
@@ -29093,6 +29133,11 @@
         },
         {
           "name": "Ceslaus",
+          "where": "text",
+          "role": "mentioned"
+        },
+        {
+          "name": "Henricus Germanicus",
           "where": "text",
           "role": "mentioned"
         }
@@ -34165,6 +34210,11 @@
           "name": "Decius",
           "where": "text",
           "role": "mentioned"
+        },
+        {
+          "name": "Aemilianus",
+          "where": "text",
+          "role": "mentioned"
         }
       ],
       "mr:0910-nemesianus-et-socii": [
@@ -35519,6 +35569,11 @@
         },
         {
           "name": "Marcus",
+          "where": "text",
+          "role": "mentioned"
+        },
+        {
+          "name": "Childebertus",
           "where": "text",
           "role": "mentioned"
         }
@@ -38801,6 +38856,11 @@
         {
           "name": "Sagaris",
           "where": "text"
+        },
+        {
+          "name": "Servilius Paulus",
+          "where": "text",
+          "role": "mentioned"
         }
       ],
       "mr:1006-fides-aginni": [
@@ -39411,6 +39471,11 @@
         {
           "name": "Philippus",
           "where": "text"
+        },
+        {
+          "name": "Candace",
+          "where": "text",
+          "role": "mentioned"
         }
       ],
       "mr:1011-tharacus-et-socii": [

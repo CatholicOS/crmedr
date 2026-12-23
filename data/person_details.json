@@ -62872,6 +62872,34 @@
       "es": "Felipe de Jesús Munárriz"
     }
   },
+  "Q1403927": {
+    "description": {
+      "en": "martyr",
+      "fr": "martyr et saint chrétien, fêté le 12 juillet",
+      "de": "christlicher Märtyrer und katholischer Heiliger",
+      "es": "santo en Iglesia católica"
+    },
+    "born": {
+      "year": 300,
+      "precision": "century",
+      "circa": false
+    },
+    "died": {
+      "year": 304,
+      "precision": "year",
+      "circa": true
+    },
+    "image": {
+      "file": "OrazioSamacchini-1.jpg",
+      "author": "Orazio Samacchini",
+      "license": "Public domain",
+      "license_url": null
+    },
+    "wikipedia": {
+      "fr": "Félix de Lodi",
+      "de": "Felix von Afrika"
+    }
+  },
   "Q1403934": {
     "description": {
       "en": "Christian saint",

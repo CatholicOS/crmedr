@@ -6291,6 +6291,28 @@
           }
         ]
       }
+    },
+    {
+      "name": "Ioannes",
+      "where": "text",
+      "marks": {
+        "la": [
+          {
+            "where": "text",
+            "start": 272,
+            "end": 290,
+            "check": "82653918"
+          }
+        ],
+        "it": [
+          {
+            "where": "text",
+            "start": 267,
+            "end": 282,
+            "check": "b6ae4a20"
+          }
+        ]
+      }
     }
   ],
   "mr:0309-quadraginta-milites-sebastes": [
@@ -11892,6 +11914,28 @@
           }
         ]
       }
+    },
+    {
+      "name": "Iacobus",
+      "where": "text",
+      "marks": {
+        "la": [
+          {
+            "where": "text",
+            "start": 165,
+            "end": 187,
+            "check": "ca0de458"
+          }
+        ],
+        "it": [
+          {
+            "where": "text",
+            "start": 193,
+            "end": 222,
+            "check": "84a4a705"
+          }
+        ]
+      }
     }
   ],
   "mr:0427-theodorus-tabennesis": [
@@ -15842,6 +15886,28 @@
           }
         ]
       }
+    },
+    {
+      "name": "Arrianus",
+      "where": "text",
+      "marks": {
+        "la": [
+          {
+            "where": "text",
+            "start": 108,
+            "end": 124,
+            "check": "f755ba0d"
+          }
+        ],
+        "it": [
+          {
+            "where": "text",
+            "start": 123,
+            "end": 139,
+            "check": "a5dec8db"
+          }
+        ]
+      }
     }
   ],
   "mr:0601-iustinus-romae": [
@@ -16573,6 +16639,28 @@
             "start": 135,
             "end": 141,
             "check": "b370255d"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Pontianus",
+      "where": "text",
+      "marks": {
+        "la": [
+          {
+            "where": "text",
+            "start": 104,
+            "end": 112,
+            "check": "47fe12c1"
+          }
+        ],
+        "it": [
+          {
+            "where": "text",
+            "start": 144,
+            "end": 152,
+            "check": "f1e95219"
           }
         ]
       }
@@ -17313,6 +17401,30 @@
             "start": 67,
             "end": 97,
             "check": "fb3a92fb"
+          }
+        ]
+      }
+    }
+  ],
+  "mr:0617-antidius-vesontione": [
+    {
+      "name": "Crocus",
+      "where": "text",
+      "marks": {
+        "la": [
+          {
+            "where": "text",
+            "start": 100,
+            "end": 121,
+            "check": "cc658967"
+          }
+        ],
+        "it": [
+          {
+            "where": "text",
+            "start": 145,
+            "end": 165,
+            "check": "31ece7c2"
           }
         ]
       }
@@ -20919,6 +21031,52 @@
       }
     }
   ],
+  "mr:0718-maternus-mediolani": [
+    {
+      "name": "Nabor",
+      "where": "text",
+      "marks": {
+        "la": [
+          {
+            "where": "text",
+            "start": 90,
+            "end": 97,
+            "check": "d0de64d3"
+          }
+        ],
+        "it": [
+          {
+            "where": "text",
+            "start": 119,
+            "end": 125,
+            "check": "81f60a85"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Felix",
+      "where": "text",
+      "marks": {
+        "la": [
+          {
+            "where": "text",
+            "start": 101,
+            "end": 108,
+            "check": "e158bf6a"
+          }
+        ],
+        "it": [
+          {
+            "where": "text",
+            "start": 128,
+            "end": 134,
+            "check": "2e279f06"
+          }
+        ]
+      }
+    }
+  ],
   "mr:0718-philastrius-brixiae": [
     {
       "name": "Gaudentius",
@@ -21944,6 +22102,28 @@
             "start": 118,
             "end": 140,
             "check": "84c70c1b"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Maximianus",
+      "where": "text",
+      "marks": {
+        "la": [
+          {
+            "where": "text",
+            "start": 83,
+            "end": 104,
+            "check": "ff76b799"
+          }
+        ],
+        "it": [
+          {
+            "where": "text",
+            "start": 86,
+            "end": 107,
+            "check": "7e88c959"
           }
         ]
       }
@@ -24270,6 +24450,28 @@
             "start": 179,
             "end": 185,
             "check": "e6065d3d"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Henricus Germanicus",
+      "where": "text",
+      "marks": {
+        "la": [
+          {
+            "where": "text",
+            "start": 174,
+            "end": 191,
+            "check": "f7260d0b"
+          }
+        ],
+        "it": [
+          {
+            "where": "text",
+            "start": 189,
+            "end": 208,
+            "check": "11cc40a7"
           }
         ]
       }
@@ -26858,6 +27060,28 @@
           }
         ]
       }
+    },
+    {
+      "name": "Aemilianus",
+      "where": "text",
+      "marks": {
+        "la": [
+          {
+            "where": "text",
+            "start": 201,
+            "end": 216,
+            "check": "3f5e6c68"
+          }
+        ],
+        "it": [
+          {
+            "where": "text",
+            "start": 224,
+            "end": 240,
+            "check": "c449e216"
+          }
+        ]
+      }
     }
   ],
   "mr:0910-sebastianus-kimura-et-socii": [
@@ -27835,6 +28059,28 @@
             "start": 102,
             "end": 107,
             "check": "669017e1"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Childebertus",
+      "where": "text",
+      "marks": {
+        "la": [
+          {
+            "where": "text",
+            "start": 62,
+            "end": 79,
+            "check": "d42b5030"
+          }
+        ],
+        "it": [
+          {
+            "where": "text",
+            "start": 126,
+            "end": 140,
+            "check": "eac9d45f"
           }
         ]
       }
@@ -29706,6 +29952,30 @@
       }
     }
   ],
+  "mr:1006-sagaris-laodiceae": [
+    {
+      "name": "Servilius Paulus",
+      "where": "text",
+      "marks": {
+        "la": [
+          {
+            "where": "text",
+            "start": 63,
+            "end": 94,
+            "check": "c8313163"
+          }
+        ],
+        "it": [
+          {
+            "where": "text",
+            "start": 80,
+            "end": 129,
+            "check": "ceaee1b7"
+          }
+        ]
+      }
+    }
+  ],
   "mr:1006-ywius-britanniae-minoris": [
     {
       "name": "Cuthbertus",
@@ -30153,6 +30423,30 @@
             "start": 114,
             "end": 134,
             "check": "33174315"
+          }
+        ]
+      }
+    }
+  ],
+  "mr:1011-philippus-caesareae": [
+    {
+      "name": "Candace",
+      "where": "text",
+      "marks": {
+        "la": [
+          {
+            "where": "text",
+            "start": 117,
+            "end": 141,
+            "check": "4be1f819"
+          }
+        ],
+        "it": [
+          {
+            "where": "text",
+            "start": 145,
+            "end": 169,
+            "check": "de71eb66"
           }
         ]
       }
