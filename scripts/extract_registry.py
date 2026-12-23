@@ -76,18 +76,18 @@ ENTRY_NOTES = {
         "commemorates separately (mr:1105-domninus-caesareae); the rest of the group is Theotimus and "
         "companions."
     ),
-    # A possible misprint in all three 2004 editions, to be verified by a domain expert
-    # (2026-12-21): the name stays as printed, the note records the evidence.
-    "mr:0603-petrus-dong": (
-        "Possibly a misprint, to be verified: the 2004 editions name this martyr Peter (Petrus "
-        "Ðông), but the Holy See's documents name him Paul, and the manner of his death differs. "
-        "The brief of beatification has \"XXV. Paulus Doung\", flogged, who died after long "
-        "hunger on 3 June 1862 (AAS 43, 1951, p. 308), where the Martyrology has him beheaded at "
-        "Âu Thi; the decretal letter of canonization Quasi semine sanguinis (19 June 1988) lists "
-        "\"Paulus (Dông) Duong\" among the lay martyrs; the Holy See's list of the 117 martyrs has "
-        "\"Paolo (DONG) DUONG, Laico 03-06-1862\". No other martyr of the 117 died on 3 June, and "
-        "the corrections to the second typical edition (Notitiae 41, 2005, pp. 24-63) leave this "
-        "entry unchanged."
+    # A misprint in all three 2004 editions (curator, 2026-12-23): the text stays as printed,
+    # data/misprints.json records it, and the ID follows the corrected name (mr:0603-paulus-dong).
+    "mr:0603-paulus-dong": (
+        "Misprint: the 2004 editions name this martyr Peter (Petrus Ðông), but the Holy See's "
+        "documents name him Paul. The brief of beatification has \"XXV. Paulus Doung\", flogged, "
+        "who died after long hunger on 3 June 1862 (AAS 43, 1951, p. 308), where the Martyrology "
+        "has him beheaded at Âu Thi; the decretal letter of canonization Quasi semine sanguinis "
+        "(19 June 1988) lists \"Paulus (Dông) Duong\" among the lay martyrs; the Holy See's list "
+        "of the 117 martyrs has \"Paolo (DONG) DUONG, Laico 03-06-1862\". No other martyr of the "
+        "117 died on 3 June. The corrections to the second typical edition (Notitiae 41, 2005, "
+        "pp. 24-63) leave this entry unchanged; the manner of death the Martyrology gives is still "
+        "to be verified."
     ),
     # A canonization before the 2004 edition that its texts do not reflect (homily of John Paul II,
     # 21 May 2000, vatican.va: "St María de Jesús Sacramentado Venegas, the first Mexican woman to
