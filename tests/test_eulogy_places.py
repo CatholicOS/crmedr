@@ -57,6 +57,15 @@ class ItalianOnly(unittest.TestCase):
         self.assertEqual(ep.eulogy_places(places, g)["mr:0101-x"],
                          [{"role": "death", "la": "Fictocastri", "qid": "Q7", "label": "Fittocastro"}])
 
+    def test_a_promoted_row_takes_its_latin_position(self):
+        places = {"places": {"mr:0101-x": [{"role": "death", "it": "A Fittocastro", "source": "curated"},
+                                           {"role": "death", "la": "Alibi", "source": "curated"},
+                                           {"role": "death", "la": "Fictocastri", "source": "curated"}]}}
+        g = {"places": {"Fictocastri": {"wikidata": "Q1"}, "Alibi": {"wikidata": "Q2"}},
+             "places_it": {"A Fittocastro": {"wikidata": "Q1"}}}
+        self.assertEqual([(p["la"], p["qid"]) for p in ep.eulogy_places(places, g)["mr:0101-x"]],
+                         [("Alibi", "Q2"), ("Fictocastri", "Q1")])
+
 
 if __name__ == "__main__":
     unittest.main()

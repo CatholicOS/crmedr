@@ -1511,6 +1511,26 @@ class ItalianOnlyPlaceTest(unittest.TestCase):
         out = em.curated_mention(m, [latin, self.PLACE], "it", qids, lambda k: None, lambda where: "A Roma, san Nemo.")
         self.assertEqual(out["qid"], "Q220")  # the sole Latin-backed place, as before #310
 
+    def test_a_widened_mark_keeps_its_italian_only_place(self):
+        # Gerard Majella: Muro in the Latin, Materdomini only in the Italian; a span edit took in the comma.
+        muro = {"role": "birth", "la": "Muri in Lucánia", "it": "A Muro Lucano", "source": "curated"}
+        text = "A Fittocastro in Fittia, san Nemo."
+        m = {"kind": "place", "where": "text", "start": 0, "end": 24, "check": em.check(text[:24])}
+        qid = lambda it: "Q52613" if "la" in it else "Q7"  # noqa: E731
+        out = em.curated_mention(m, [muro, self.PLACE], "it", qid, lambda k: None, lambda where: text)
+        self.assertEqual((out["form"], out["qid"]), ("A Fittocastro in Fittia,", "Q7"))
+        ms = [out]
+        self.assertEqual(em.curated_place_roles(ms, [muro, self.PLACE], text, "it", qid), [{"op": "add_mention",
+                         "kind": "place", "where": "text", "start": None, "end": None, "form": None, "qid": None,
+                         "reasoning": "the curated mentions have no mark for the place A Muro Lucano"}])
+        self.assertEqual(ms[0]["roles"], [{"role": "death"}])
+
+    def test_the_sole_latin_place_still_gives_its_role_beside_an_italian_only_place(self):
+        latin = {"role": "death", "la": "Romæ", "source": "lead"}
+        ms = [{"kind": "place", "where": "text", "start": 0, "end": 5, "form": "Ibidem", "qid": "Q220"}]
+        em.curated_place_roles(ms, [latin, self.PLACE], "Ibidem, sancti Nemonis.", "la")
+        self.assertEqual(ms[0]["roles"], [{"role": "death"}])
+
     def test_a_place_filed_under_a_twin_keeps_its_scoped_decision(self):
         place = dict(self.PLACE, decided_as="mr:0101-own")
         scoped = {"A Fittocastro in Fittia@mr:0101-own": {"wikidata": "Q9", "status": "reviewed"}}

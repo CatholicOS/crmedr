@@ -588,8 +588,12 @@ def curated_mention(m, items, lang, place_qid, person_qid, source):
         # The sole-place fallback counts the Latin-backed places only, as it did before places printed only in
         # the Italian: one of those is matched by its form, never taken for a mark that names another place.
         latin = [it for it in items if "la" in it]
-        item = next((it for it in here if out["form"] is not None and it[lang] == out["form"]),
-                    latin[0] if len(latin) == 1 else None)
+        form = out["form"]
+        item = next((it for it in here if form is not None and it[lang] == form), None)
+        if item is None and form is not None:  # a mark widened by a span edit ("A Materdomini in Campania,")
+            item = next((it for it in here if "la" not in it and it[lang] in form), None)
+        if item is None and len(latin) == 1:
+            item = latin[0]
         out["qid"] = place_qid(item) if item else None
     return out
 
@@ -618,6 +622,9 @@ def curated_place_roles(ms, items, text, lang, place_qid=lambda item: None):
         else:
             span = nth_place(text, form, item.get("occurrence" if lang == "la" else "occurrence_it", 1))
             m = next((m for m in marks if span == (m["start"], m["end"])), None)
+            if m is None and span and "la" not in item:  # its mark widened by a span edit, linked to it
+                m = next((m for m in marks if "roles" not in m and m.get("qid") == place_qid(item)
+                          and m["start"] <= span[0] and span[1] <= m["end"]), None)
         if m is not None:
             m.setdefault("roles", []).append(role_of(item))
         elif item["source"] != "lead":
@@ -639,10 +646,13 @@ def curated_place_roles(ms, items, text, lang, place_qid=lambda item: None):
                 review.append({"op": "add_mention", "kind": "place", "where": "text", "start": None, "end": None,
                                "form": None, "qid": None,
                                "reasoning": f"the curated mentions have no mark for the place {form}"})
-    if len(items) == 1:
+    # The sole Latin-backed place gives its role to an unmatched mark, as its QID (curated_mention): a place
+    # printed only in the Italian takes a mark by its form only.
+    latin = [it for it in items if "la" in it]
+    if len(latin) == 1:
         for m in marks:
             if "roles" not in m:
-                m["roles"] = [role_of(items[0])]
+                m["roles"] = [role_of(latin[0])]
     return review
 
 

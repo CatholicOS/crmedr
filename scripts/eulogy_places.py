@@ -29,9 +29,11 @@ def eulogy_places(places_doc, gazetteer):
             printed = {"la": row["la"]} if "la" in row else {"it": row["it"]}
             if (row["role"], qid) in seen:
                 kept = seen[(row["role"], qid)]
-                if "la" in printed and "la" not in kept:  # the Latin printing is kept for its readers
+                if "la" in printed and "la" not in kept:  # the Latin printing, in its Latin row's place
+                    found.remove(kept)
                     del kept["it"]
                     kept["la"] = printed["la"]
+                    found.append(kept)
                 continue
             seen[(row["role"], qid)] = {"role": row["role"], **printed, "qid": qid, "label": entry.get("label")}
             found.append(seen[(row["role"], qid)])
