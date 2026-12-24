@@ -1590,6 +1590,10 @@ class PlacesItTest(unittest.TestCase):
         self.assertEqual(bg.validate_places_it({"A Fittocastro": self.ENTRY}, self.PLACES), [])
         self.assertEqual(bg.validate_places_it({"A Fittocastro@mr:0101-a": self.ENTRY}, self.PLACES), [])
 
+    def test_a_scope_without_a_eulogy_is_stray(self):
+        both = {"A Fittocastro": self.ENTRY, "A Fittocastro@": self.ENTRY}
+        self.assertTrue(any("'A Fittocastro@'" in e for e in bg.validate_places_it(both, self.PLACES)))
+
     def test_missing_stray_and_unreviewed(self):
         self.assertTrue(any("has no entry" in e for e in bg.validate_places_it({}, self.PLACES)))
         stray = {"A Fittocastro": self.ENTRY, "A Altrove": self.ENTRY}

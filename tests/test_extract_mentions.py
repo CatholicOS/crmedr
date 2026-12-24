@@ -43,6 +43,16 @@ class EulogyMentionsTest(unittest.TestCase):
                                "qid": "Q84", "roles": [{"role": "death"}]}])
         self.assertEqual(hows, [("place", True, "back-reference")])
 
+    def test_a_curated_back_reference_beside_an_italian_only_place_keeps_its_qid(self):
+        lead = {"role": "death", "la": "Londínii in Anglia", "it": "A Londra in Inghilterra", "source": "lead",
+                "via": "mr:0101-x"}
+        only_it = {"role": "burial", "it": "Fittocastro", "source": "curated"}
+        text = "Sempre a Londra, beato Tommaso, sepolto a Fittocastro."
+        ms = [{"kind": "place", "where": "text", "start": 0, "end": 15, "form": "Sempre a Londra", "qid": None}]
+        qids = {"A Londra in Inghilterra": "Q84", "Fittocastro": "Q7"}
+        em.curated_place_roles(ms, [lead, only_it], text, "it", lambda it: qids.get(it["it"]))
+        self.assertEqual((ms[0]["qid"], ms[0]["roles"]), ("Q84", [{"role": "death"}]))
+
     def test_a_place_without_a_form_in_this_language_is_not_expected(self):
         place = {"role": "death", "la": "Romæ", "source": "lead"}
         self.assertEqual(mentions_of("A Roma, san Nemo.", [place], lang="it")[:2], ([], []))

@@ -225,6 +225,11 @@ class ItalianOnlyTest(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "mr:0102-b"):
             rp.apply([entry("mr:0101-a", "IT", lead("Fictópoli"), self.ITEM)], GAZ, {}, stray)
 
+    def test_a_scope_without_a_eulogy_is_stray(self):
+        both = dict(self.PLACES_IT, **{"A Fittocastro@": self.PLACES_IT["A Fittocastro"]})
+        with self.assertRaisesRegex(ValueError, "'A Fittocastro@'"):
+            rp.apply([entry("mr:0101-a", "IT", lead("Fictópoli"), self.ITEM)], GAZ, {}, both)
+
     def test_missing_and_stray_entries_are_errors(self):
         with self.assertRaisesRegex(ValueError, "no entry in places_it"):
             rp.apply([entry("mr:0101-a", "IT", lead("Fictópoli"), self.ITEM)], GAZ, {}, {})

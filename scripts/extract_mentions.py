@@ -608,8 +608,10 @@ def curated_place_roles(ms, items, text, lang, place_qid=lambda item: None):
             continue
         if item["source"] == "lead":
             span = find_place(text, form) or (back_ref_span(text, lang) if "via" in item else None)
-            m = next((m for m in marks if span == (m["start"], m["end"])), None) or next(
-                (m for m in marks if m["form"] == form and "roles" not in m), None)
+            m = next((m for m in marks if span == (m["start"], m["end"])), None)
+            if m is not None and m.get("qid") is None:
+                m["qid"] = place_qid(item)  # a back reference ("Ivi") names no form its mention could be matched by
+            m = m or next((m for m in marks if m["form"] == form and "roles" not in m), None)
         else:
             span = nth_place(text, form, item.get("occurrence" if lang == "la" else "occurrence_it", 1))
             m = next((m for m in marks if span == (m["start"], m["end"])), None)

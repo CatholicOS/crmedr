@@ -358,8 +358,8 @@ def validate_places_it(places_it, places):
     errors, printed = [], italian_only(places)
     for key, e in places_it.items():
         where = f"gazetteer places_it {key!r}"
-        phrase, _, mr_id = key.partition(SCOPE)
-        if phrase not in printed or (mr_id and mr_id not in printed[phrase]):
+        phrase, scoped, mr_id = key.partition(SCOPE)  # "phrase@" (no eulogy) is scoped to none
+        if phrase not in printed or (scoped and mr_id not in printed[phrase]):
             errors.append(f"{where}: not a place printed only in the Italian in data/places.json")
             continue
         if not isinstance(e, dict):

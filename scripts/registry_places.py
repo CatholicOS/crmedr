@@ -122,8 +122,8 @@ def validate_italian_only(entries, gazetteer_it):
                 errors.append(f"{e['id']}: the Italian-only place {p['it']!r} has no entry in places_it")
     phrases = {phrase for phrase, _ in printed}
     for key in sorted(gazetteer_it):
-        phrase, _, mr_id = key.partition(SCOPE)  # a global key, or a per-eulogy override beside it
-        if phrase not in phrases or (mr_id and (phrase, mr_id) not in printed):
+        phrase, scoped, mr_id = key.partition(SCOPE)  # a global key, or a per-eulogy override beside it
+        if phrase not in phrases or (scoped and (phrase, mr_id) not in printed):
             errors.append(f"places_it {key!r}: no Italian-only place of data/places.json prints it")
     return errors
 
