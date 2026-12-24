@@ -584,8 +584,9 @@ def curated_mention(m, items, lang, place_qid, person_qid, source):
         if out.get("others"):
             out["others"] = other_persons(out["others"], lambda o: person_qid(person_key(o)))
     else:
-        item = next((it for it in items if out["form"] is not None and it.get(lang) == out["form"]),
-                    items[0] if len(items) == 1 else None)
+        here = [it for it in items if it.get(lang)]  # a place printed only in the other edition is not a candidate
+        item = next((it for it in here if out["form"] is not None and it[lang] == out["form"]),
+                    here[0] if len(here) == 1 else None)
         out["qid"] = place_qid(item) if item else None
     return out
 

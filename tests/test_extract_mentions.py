@@ -1483,6 +1483,14 @@ class ItalianOnlyPlaceTest(unittest.TestCase):
                          [(0, 23, "Q7", [{"role": "death"}])])
         self.assertEqual(review.get("mr:0101-x", []), [])
 
+    def test_a_curated_latin_mark_keeps_its_only_latin_place(self):
+        """An Italian-only item beside the Latin one does not take away the Latin mark's fallback QID."""
+        latin = {"role": "death", "la": "Romæ", "source": "lead", "via": "mr:0101-w"}
+        m = {"kind": "place", "where": "text", "start": 0, "end": 7, "check": "x"}
+        out = em.curated_mention(m, [latin, self.PLACE], "la", lambda it: {"Romæ": "Q220"}.get(it.get("la")),
+                                 lambda k: None, lambda where: "Ibídem, sancti Nemonis.")
+        self.assertEqual(out["qid"], "Q220")
+
     def test_not_in_the_latin(self):
         out, _, counts = self.edition("la", "Fictocastri, sancti Nemonis.")
         self.assertEqual(out.get("mr:0101-x", []), [])

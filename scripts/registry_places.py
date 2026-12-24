@@ -110,20 +110,21 @@ def _place(item, g):
 
 def validate_italian_only(entries, gazetteer_it):
     """Every place printed only in the Italian resolves in places_it, and places_it has no other key."""
-    errors, used = [], set()
+    errors, printed = [], set()  # (phrase, eulogy) of each place printed only in the Italian
     for e in entries:
         if e.get("deprecated"):
             continue
         for p in e.get("places", []):
             if "la" in p:
                 continue
-            key = next((k for k in (f"{p['it']}{SCOPE}{e['id']}", p["it"]) if k in gazetteer_it), None)
-            if key is None:
+            printed.add((p["it"], e["id"]))
+            if f"{p['it']}{SCOPE}{e['id']}" not in gazetteer_it and p["it"] not in gazetteer_it:
                 errors.append(f"{e['id']}: the Italian-only place {p['it']!r} has no entry in places_it")
-            else:
-                used.add(key)
-    errors += [f"places_it {k!r}: no Italian-only place of data/places.json prints it"
-               for k in sorted(set(gazetteer_it) - used)]
+    phrases = {phrase for phrase, _ in printed}
+    for key in sorted(gazetteer_it):
+        phrase, _, mr_id = key.partition(SCOPE)  # a global key, or a per-eulogy override beside it
+        if phrase not in phrases or (mr_id and (phrase, mr_id) not in printed):
+            errors.append(f"places_it {key!r}: no Italian-only place of data/places.json prints it")
     return errors
 
 

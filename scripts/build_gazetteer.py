@@ -362,14 +362,16 @@ def validate_places_it(places_it, places):
         if phrase not in printed or (mr_id and mr_id not in printed[phrase]):
             errors.append(f"{where}: not a place printed only in the Italian in data/places.json")
             continue
-        if not isinstance(e, dict) or set(e) - set(ENTRY_KEYS):
-            errors.append(f"{where}: unknown keys {sorted(set(e) - set(ENTRY_KEYS)) if isinstance(e, dict) else e}")
+        if not isinstance(e, dict):
+            errors.append(f"{where}: an entry is an object, not {e!r}")
             continue
         if e.get("status") not in ("reviewed", "unresolved"):
             errors.append(f"{where}: status must be reviewed or unresolved (places_it is decided by hand)")
-        elif e["status"] == "reviewed" and not (isinstance(e.get("wikidata"), str)
-                                                 and re.fullmatch(r"Q[1-9]\d*", e["wikidata"])):
-            errors.append(f"{where}: a reviewed place needs a wikidata QID")
+            continue
+        # The entry rules of the Latin places (QID, label, country or countries, text_says, unresolved),
+        # with the Italian phrase as the place's only printed Italian.
+        errors += [m.replace(f"gazetteer {key!r}", where, 1)
+                   for m in validate({key: e}, {key: {"it": [phrase], "occurrences": printed[phrase]}})]
     for phrase, ids in sorted(printed.items()):
         for mr_id in ids:
             if f"{phrase}{SCOPE}{mr_id}" not in places_it and phrase not in places_it:

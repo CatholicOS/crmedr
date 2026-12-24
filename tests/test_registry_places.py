@@ -217,6 +217,14 @@ class ItalianOnlyTest(unittest.TestCase):
         self.assertEqual(out[0]["places"][1], self.ITEM | {"wikidata": "Q7", "label": "Fittocastro", "country": "IT"})
         self.assertEqual(out[0]["country"], "FR")  # the opening place still decides the country
 
+    def test_a_per_eulogy_override_beside_the_global_entry(self):
+        both = dict(self.PLACES_IT, **{"A Fittocastro@mr:0101-a": dict(self.PLACES_IT["A Fittocastro"], wikidata="Q8")})
+        out = rp.apply([entry("mr:0101-a", "IT", lead("Fictópoli"), self.ITEM)], GAZ, {}, both)
+        self.assertEqual(out[0]["places"][1]["wikidata"], "Q8")
+        stray = dict(self.PLACES_IT, **{"A Fittocastro@mr:0102-b": self.PLACES_IT["A Fittocastro"]})
+        with self.assertRaisesRegex(ValueError, "mr:0102-b"):
+            rp.apply([entry("mr:0101-a", "IT", lead("Fictópoli"), self.ITEM)], GAZ, {}, stray)
+
     def test_missing_and_stray_entries_are_errors(self):
         with self.assertRaisesRegex(ValueError, "no entry in places_it"):
             rp.apply([entry("mr:0101-a", "IT", lead("Fictópoli"), self.ITEM)], GAZ, {}, {})
