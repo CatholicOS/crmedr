@@ -105545,7 +105545,7 @@
         "basis": "death",
         "source": "wikidata"
       },
-      "note": "The cave is the Caves of Manē (Manēay ayrk‘) on Mount Sepuh (Q47530516), in the district of Daranali (Daranaghik‘, Q4155003) near Kemah (Q1023301) in the valley of the Western Euphrates (Karasu, Q1728989), Erzincan, Turkey; it lies far upstream of the confluence of the Karasu and the Murat (Q913193), so the Martyrology's \"confluence\" is loose. Agathangelos (History 4.13) has Gregory found \"on the mountain called the Caves of Mane, in the province of Daranalik\". Movses Khorenatsi (History of the Armenians II.91, tr. R. Bedrosian) names the mountain after Mani, a companion of Hripsime who lived there \"in some caves of the rocks\", and says \"It was in this cave that the blessed Gregory also resided\"; shepherds buried him there unrecognized, and his remains were later found by the ascetic Garnik, \"who brought them to the village of T'ordan\" (Tortan, Q10756769, the monastery of Surp Pırgiç on the mountain's western slope, a separate site). A. Manoukian (Fundamental Armenology 1 (9), 2019, pp. 170-171) identifies the hermitage with the Avag Monastery, \"also known among Armenians as 'Hankist Lousavorch‘i Vank‘' or 'Maneay Cave'\", and Armenian Wikipedia places the cave Manēay ayr beside the spring of the Great Illuminator Monastery (Q107324554) on the western slope of Mount Sepuh. The cave's exact position is not mapped."
+      "note": "The cave is the Caves of Manē (Manēay ayrk‘) on Mount Sepuh (Q47530516), in the district of Daranali (Daranaghik‘, Q4155003) near Kemah (Q1023301) in the valley of the Western Euphrates (Karasu, Q1728989), Erzincan, Turkey, upstream of the confluence of the Karasu and the Murat (Q913193): the Martyrology locates it only broadly. Agathangelos (History 4.13) has Gregory found \"on the mountain called the Caves of Mane, in the province of Daranalik\". Movses Khorenatsi (History of the Armenians II.91, tr. R. Bedrosian) names the mountain after Mani, a companion of Hripsime who lived there \"in some caves of the rocks\", and says \"It was in this cave that the blessed Gregory also resided\"; shepherds buried him there unrecognized, and his remains were later found by the ascetic Garnik, \"who brought them to the village of T'ordan\" (Tortan, Q10756769, the monastery of Surp Pırgiç on the mountain's western slope, a separate site). A. Manoukian (Fundamental Armenology 1 (9), 2019, pp. 170-171) identifies the hermitage with the Avag Monastery, \"also known among Armenians as 'Hankist Lousavorch‘i Vank‘' or 'Maneay Cave'\", and Armenian Wikipedia places the cave Manēay ayr beside the spring of the Great Illuminator Monastery (Q107324554) on the western slope of Mount Sepuh. The cave's exact position is not mapped."
     },
     {
       "id": "mr:0930-eusebia-massiliae",
@@ -112095,10 +112095,9 @@
       "typology": "dies_natalis",
       "places": [
         {
-          "role": "death",
+          "role": "birth",
           "la": "Muri in Lucánia",
-          "it": "A Materdomini in Campania",
-          "source": "lead",
+          "source": "curated",
           "wikidata": "Q52613",
           "label": "Muro Lucano",
           "country": "IT"
@@ -112109,9 +112108,7 @@
         "basis": "death",
         "source": "wikidata"
       },
-      "edition_notes": {
-        "martyrologium_romanum_2004": "Source error: \"Muri in Lucánia\" (Muro Lucano, his birthplace); he died at Materdomini near Caposele in Campania."
-      }
+      "note": "Muro Lucano (Muri in Lucánia) is his birthplace; he died at Materdomini near Caposele in Campania, where he is buried. The heading with Muro is already in the earlier editions."
     },
     {
       "id": "mr:1016-anicetus-koplinski-et-iosephus-jankowski",

@@ -321,8 +321,8 @@ ENTRY_NOTES = {
     "mr:0930-gregorius-illuminator": (
         "The cave is the Caves of Manē (Manēay ayrk‘) on Mount Sepuh (Q47530516), in the district of Daranali "
         "(Daranaghik‘, Q4155003) near Kemah (Q1023301) in the valley of the Western Euphrates (Karasu, Q1728989), "
-        "Erzincan, Turkey; it lies far upstream of "
-        "the confluence of the Karasu and the Murat (Q913193), so the Martyrology's \"confluence\" is loose. "
+        "Erzincan, Turkey, upstream of "
+        "the confluence of the Karasu and the Murat (Q913193): the Martyrology locates it only broadly. "
         "Agathangelos "
         "(History 4.13) has Gregory found \"on the mountain called the Caves of Mane, in the province of "
         "Daranalik\". Movses Khorenatsi (History of the Armenians II.91, tr. R. Bedrosian) names the mountain "
@@ -334,6 +334,10 @@ ENTRY_NOTES = {
         "\"also known among Armenians as 'Hankist Lousavorch‘i Vank‘' or 'Maneay Cave'\", and Armenian "
         "Wikipedia places the cave Manēay ayr beside the spring of the Great Illuminator Monastery (Q107324554) on the "
         "western slope of Mount Sepuh. The cave's exact position is not mapped."
+    ),
+    "mr:1016-gerardus-maiella": (
+        "Muro Lucano (Muri in Lucánia) is his birthplace; he died at Materdomini near Caposele in "
+        "Campania, where he is buried. The heading with Muro is already in the earlier editions."
     ),
     "mr:1218-gatianus-turonum": "The site of the Christian cemetery at Tours where Gatian was buried is not identified.",
     "mr:0724-balduinus-claravallensis": "The original abbey of San Matteo, on the hill of Monticchio in the plain of Rieti, is not identified; the map shows San Pastore near Contigliano, where its community moved in 1234, after Baldwin's time.",
@@ -4693,12 +4697,6 @@ REVIEW_EDITION_NOTES = {
         EDITION_EN: (
             "Translation error: \"degrees of love\" where the Latin has \"per gradus ánimæ\" (of "
             "the soul by degrees)."
-        ),
-    },
-    "mr:1016-gerardus-maiella": {
-        EDITION_LA: (
-            "Source error: \"Muri in Lucánia\" (Muro Lucano, his birthplace); he died at "
-            "Materdomini near Caposele in Campania."
         ),
     },
     "mr:1019-gratus-iluronis": {

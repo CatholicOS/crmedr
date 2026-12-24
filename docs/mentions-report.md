@@ -19,7 +19,7 @@ Eulogies with persons or places but no text of their own in this edition: `mr:07
 
 | Mentions | Expected | Marked | Share | How |
 | --- | --- | --- | --- | --- |
-| Places in the text | 6474 | 6416 | 99.1% | as printed 6211, back-reference 36, curated 169 |
+| Places in the text | 6473 | 6415 | 99.1% | as printed 6210, back-reference 36, curated 169 |
 | Persons in the text | 7389 | 7447 | 100.8% | curated 290, gap 153, given name 125, mentioned 1636, stem 11, surname 12, titled 7, unlisted 19, untitled 32, verbatim 5162 |
 | Persons in footnotes | 1406 | 1394 | 99.1% | curated 1009, gap 3, mentioned 14, stem 4, surname 104, unlisted 4, verbatim 256 |
 | Events in the text | 555 | 555 | 100.0% | curated 555 |
