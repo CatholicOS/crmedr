@@ -1599,6 +1599,35 @@ class ItalianOnlyPlaceTest(unittest.TestCase):
                                  lambda k: None, lambda where: text)
         self.assertEqual(out["qid"], "Q220")  # the sole Latin-backed place, as before #310
 
+    def test_a_widened_mark_prefers_the_italian_only_printing_it_contains(self):
+        opening = {"role": "death", "la": "Fictocastri", "it": "A Fittocastro", "source": "lead"}
+        body = {"role": "burial", "it": "Fittocastro", "source": "curated", "occurrence_it": 2}
+        text = "A Fittocastro, san Nemo, sepolto poi A Fittocastro."
+        s = text.rindex("A Fittocastro")
+        m = {"kind": "place", "where": "text", "start": s, "end": s + 13, "check": em.check("A Fittocastro")}
+        qid = lambda it: "Q1" if "la" in it else "Q7"  # noqa: E731
+        out = em.curated_mention(m, [opening, body], "it", qid, lambda k: None, lambda where: text)
+        self.assertEqual(out["qid"], "Q7")
+        ms = [out]
+        em.curated_place_roles(ms, [opening, body], text, "it", qid)
+        self.assertEqual(ms[0]["roles"], [{"role": "burial"}])
+
+    def test_the_opening_is_not_looked_for_at_an_italian_only_printing(self):
+        opening = {"role": "death", "la": "Londínii", "it": "A Londra", "source": "lead", "via": "mr:0101-w"}
+        body = {"role": "burial", "it": "a Londra", "source": "curated"}
+        text = "Ivi, san Nemo, sepolto poi a Londra."
+        s = text.index("a Londra")
+        qid = lambda it: "Q84" if "la" in it else None  # noqa: E731
+        ivi = {"kind": "place", "where": "text", "start": 0, "end": 3, "form": "Ivi", "qid": None}
+        later = {"kind": "place", "where": "text", "start": s, "end": s + 8, "form": "a Londra", "qid": None}
+        ms = [ivi, later]
+        em.curated_place_roles(ms, [opening, body], text, "it", qid)
+        self.assertEqual((ivi["qid"], ivi["roles"], later["qid"], later["roles"]),
+                         ("Q84", [{"role": "death"}], None, [{"role": "burial"}]))
+        auto, _, _ = em.eulogy_mentions(text, [], [opening, body], [], lang="it", place_qid=qid,
+                                        person_qid=lambda n: None)
+        self.assertEqual([(m["start"], m["roles"]) for m in auto], [(0, [{"role": "death"}]), (s, [{"role": "burial"}])])
+
     def test_a_footnote_mark_is_matched_by_its_form(self):
         a = {"role": "death", "la": "Romæ", "source": "curated", "occurrence": 1}
         b = {"role": "burial", "la": "Romæ", "source": "curated", "occurrence": 2}

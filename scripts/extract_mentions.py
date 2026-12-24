@@ -247,12 +247,16 @@ def eulogy_mentions(text, notes, places, persons, *, lang, place_qid, person_qid
         review.append({"op": op, "kind": kind, "where": where, "start": start, "end": end,
                        "form": source(where)[start:end] if span else None, **extra, "reasoning": reasoning})
 
+    # The printings of the places printed only in the Italian are theirs: the opening place is not looked for
+    # there (it falls back to its back reference, "Ivi").
+    italian_only = [nth_place(text, it[lang], it.get("occurrence_it", 1)) for it in places
+                    if it.get(lang) and "la" not in it]
     for item in places:
         form = item.get(lang)
         if not form:
             continue
         if item["source"] == "lead":
-            span, how = find_place(text, form, spans("place", "text")), "as printed"
+            span, how = find_place(text, form, spans("place", "text") + [s for s in italian_only if s]), "as printed"
             if span is None and "via" in item:
                 span, how = back_ref_span(text, lang), "back-reference"
         else:
@@ -598,8 +602,8 @@ def curated_mention(m, items, lang, place_qid, person_qid, source):
         # An Italian-only place is taken at its own printing only: it has no earlier QID to keep by form.
         item = None if form is None else (
             next((it for it in here if printing.get(id(it)) == (out["start"], out["end"])), None)
-            or next((it for it in here if it[lang] == form and ("la" in it or m["where"] != "text")), None)
-            or next((it for it in here if "la" not in it and _inside(printing.get(id(it)), out)), None))
+            or next((it for it in here if "la" not in it and _inside(printing.get(id(it)), out)), None)
+            or next((it for it in here if it[lang] == form and ("la" in it or m["where"] != "text")), None))
         if item is None and len(latin) == 1:
             item = latin[0]
         out["qid"] = place_qid(item) if item else None
@@ -627,6 +631,7 @@ def curated_place_roles(ms, items, text, lang, place_qid=lambda item: None):
     # no other place's role, resolved or not.
     printings = {id(it): nth_place(text, it[lang], it.get(occurrence, 1)) for it in items
                  if it.get(lang) and it["source"] != "lead"}
+    by_id = {id(it): it for it in items}
 
     def owned_by_another(m, item):
         return any(_inside(span, m) for i, span in printings.items() if i != id(item))
@@ -636,7 +641,9 @@ def curated_place_roles(ms, items, text, lang, place_qid=lambda item: None):
         if not form:
             continue
         if item["source"] == "lead":
-            span = find_place(text, form) or (back_ref_span(text, lang) if "via" in item else None)
+            # Not at the printing of a place printed only in the Italian (it is that place's): the back reference.
+            taken = [s for i, s in printings.items() if s and "la" not in by_id[i]]
+            span = find_place(text, form, taken) or (back_ref_span(text, lang) if "via" in item else None)
             m = next((m for m in marks if span == (m["start"], m["end"])), None)
             if m is not None and m.get("qid") is None:
                 m["qid"] = place_qid(item)  # a back reference ("Ivi") names no form its mention could be matched by
