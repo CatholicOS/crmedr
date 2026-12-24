@@ -585,8 +585,11 @@ def curated_mention(m, items, lang, place_qid, person_qid, source):
             out["others"] = other_persons(out["others"], lambda o: person_qid(person_key(o)))
     else:
         here = [it for it in items if it.get(lang)]  # a place printed only in the other edition is not a candidate
+        # The sole-place fallback counts the Latin-backed places only, as it did before places printed only in
+        # the Italian: one of those is matched by its form, never taken for a mark that names another place.
+        latin = [it for it in items if "la" in it]
         item = next((it for it in here if out["form"] is not None and it[lang] == out["form"]),
-                    here[0] if len(here) == 1 else None)
+                    latin[0] if len(latin) == 1 else None)
         out["qid"] = place_qid(item) if item else None
     return out
 

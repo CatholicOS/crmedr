@@ -1504,6 +1504,13 @@ class ItalianOnlyPlaceTest(unittest.TestCase):
                                  lambda k: None, lambda where: "Ibídem, sancti Nemonis.")
         self.assertEqual(out["qid"], "Q220")
 
+    def test_an_italian_only_place_does_not_take_over_an_unmatched_italian_mark(self):
+        latin = {"role": "death", "la": "Romæ", "source": "lead"}  # no Italian form
+        m = {"kind": "place", "where": "text", "start": 0, "end": 6, "check": "x"}
+        qids = lambda it: {"Romæ": "Q220"}.get(it.get("la")) or self.PLACES_IT.get(it.get("it"), {}).get("wikidata")  # noqa: E731
+        out = em.curated_mention(m, [latin, self.PLACE], "it", qids, lambda k: None, lambda where: "A Roma, san Nemo.")
+        self.assertEqual(out["qid"], "Q220")  # the sole Latin-backed place, as before #310
+
     def test_a_place_filed_under_a_twin_keeps_its_scoped_decision(self):
         place = dict(self.PLACE, decided_as="mr:0101-own")
         scoped = {"A Fittocastro in Fittia@mr:0101-own": {"wikidata": "Q9", "status": "reviewed"}}

@@ -49,6 +49,14 @@ class ItalianOnly(unittest.TestCase):
         self.assertEqual(ep.eulogy_places(places, g)["mr:0101-x"],
                          [{"role": "death", "it": "A Fittocastro", "qid": "Q7", "label": "Fittocastro"}])
 
+    def test_the_latin_printing_is_kept_for_the_same_item(self):
+        places = {"places": {"mr:0101-x": [{"role": "death", "it": "A Fittocastro", "source": "curated"},
+                                           {"role": "death", "la": "Fictocastri", "source": "lead"}]}}
+        g = {"places": {"Fictocastri": {"wikidata": "Q7", "label": "Fittocastro"}},
+             "places_it": {"A Fittocastro": {"wikidata": "Q7", "label": "Fittocastro"}}}
+        self.assertEqual(ep.eulogy_places(places, g)["mr:0101-x"],
+                         [{"role": "death", "la": "Fictocastri", "qid": "Q7", "label": "Fittocastro"}])
+
 
 if __name__ == "__main__":
     unittest.main()

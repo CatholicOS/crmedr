@@ -20,15 +20,21 @@ def eulogy_places(places_doc, gazetteer):
     gaz, gaz_it = gazetteer["places"], gazetteer.get("places_it", {})
     out = {}
     for mrid, rows in places_doc["places"].items():
-        seen, found = set(), []
+        seen, found = {}, []  # (role, qid) -> its row in found
         for row in rows:
             entry = item_entry(gaz, gaz_it, row, mrid)
             qid = entry.get("wikidata") if entry else None
-            if not qid or (row["role"], qid) in seen:
+            if not qid:
                 continue
-            seen.add((row["role"], qid))
             printed = {"la": row["la"]} if "la" in row else {"it": row["it"]}
-            found.append({"role": row["role"], **printed, "qid": qid, "label": entry.get("label")})
+            if (row["role"], qid) in seen:
+                kept = seen[(row["role"], qid)]
+                if "la" in printed and "la" not in kept:  # the Latin printing is kept for its readers
+                    del kept["it"]
+                    kept["la"] = printed["la"]
+                continue
+            seen[(row["role"], qid)] = {"role": row["role"], **printed, "qid": qid, "label": entry.get("label")}
+            found.append(seen[(row["role"], qid)])
         out[mrid] = found
     return out
 

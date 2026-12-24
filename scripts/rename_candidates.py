@@ -165,7 +165,8 @@ def link_places(record, places):
     eulogy's opening place (its first place with role death), only when the record place has no
     `genitive` of its own; a place with none is left as it is."""
     out = dict(record, places=[dict(p) for p in record.get("places") or []])
-    opening = next((e["qid"] for e in places if e.get("role") == "death" and e.get("qid")), None)
+    # The opening place is printed in the Latin: a place printed only in the Italian is not it.
+    opening = next((e["qid"] for e in places if e.get("role") == "death" and e.get("qid") and e.get("la")), None)
     for p in out["places"]:
         printed = _folded(p.get("printed"))
         qid = next((e["qid"] for e in places if e.get("qid") and printed in _folded(e.get("la"))), None) \

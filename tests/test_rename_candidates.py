@@ -590,6 +590,11 @@ class GenitiveMapTest(unittest.TestCase):
             record = rec("Petronius", [], [place(kind, "locative", "Bononia", "Bologna")])
             self.assertEqual(rc.link_places(record, opening)["places"][0].get("qid"), qid, kind)
 
+    def test_link_does_not_take_an_italian_only_place_for_the_opening(self):
+        opening = [{"role": "death", "it": "A Fittocastro", "qid": "Q7"}]
+        record = rec("Petronius", [], [place("see", "locative", "Bononia", "Bologna")])
+        self.assertIsNone(rc.link_places(record, opening)["places"][0].get("qid"))
+
     def test_link_keeps_a_record_place_with_its_own_genitive(self):
         opening = [{"role": "death", "la": "In Æmília", "qid": "Q1263"}]
         record = rec("Petronius", [], [place("see", "locative", "Bononia", "Bologna", genitive="Bononiae")])
