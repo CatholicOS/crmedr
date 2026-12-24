@@ -632,6 +632,7 @@ def curated_place_roles(ms, items, text, lang, place_qid=lambda item: None):
     printings = {id(it): nth_place(text, it[lang], it.get(occurrence, 1)) for it in items
                  if it.get(lang) and it["source"] != "lead"}
     by_id = {id(it): it for it in items}
+    shared_italian_only = {s for i, s in printings.items() if s and "la" not in by_id[i]}
 
     def owned_by_another(m, item):
         return any(_inside(span, m) for i, span in printings.items() if i != id(item))
@@ -653,8 +654,10 @@ def curated_place_roles(ms, items, text, lang, place_qid=lambda item: None):
         else:
             span = nth_place(text, form, item.get("occurrence" if lang == "la" else "occurrence_it", 1))
             m = next((m for m in marks if span == (m["start"], m["end"])), None)
-            if m is None and span and "la" not in item:  # its mark widened by a span edit, linked to it
-                m = next((m for m in marks if m.get("qid") == place_qid(item) and _inside(span, m)), None)
+            if m is None and span:  # its mark widened by a span edit, linked to it
+                m = next((m for m in marks if m.get("qid") == place_qid(item) and _inside(span, m)
+                          # a Latin-backed place joins the widened mark of an Italian-only place printed with it
+                          and ("la" not in item or span in shared_italian_only)), None)
         if m is not None:
             m.setdefault("roles", []).append(role_of(item))
         elif item["source"] != "lead":

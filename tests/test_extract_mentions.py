@@ -1628,6 +1628,16 @@ class ItalianOnlyPlaceTest(unittest.TestCase):
                                         person_qid=lambda n: None)
         self.assertEqual([(m["start"], m["roles"]) for m in auto], [(0, [{"role": "death"}]), (s, [{"role": "burial"}])])
 
+    def test_a_widened_mark_keeps_a_latin_backed_role_of_its_printing(self):
+        burial = dict(self.PLACE, role="burial")
+        birth = {"role": "birth", "la": "Fictocastri", "it": "A Fittocastro in Fittia", "source": "curated"}
+        text = "A Fittocastro in Fittia, san Nemo."
+        ms = [{"kind": "place", "where": "text", "start": 0, "end": 24, "form": text[:24], "qid": "Q7"}]
+        for items in ([burial, birth], [birth, burial]):
+            ms = [{"kind": "place", "where": "text", "start": 0, "end": 24, "form": text[:24], "qid": "Q7"}]
+            review = em.curated_place_roles(ms, items, text, "it", lambda it: "Q7")
+            self.assertEqual((sorted(r["role"] for r in ms[0]["roles"]), review), (["birth", "burial"], []))
+
     def test_a_footnote_mark_is_matched_by_its_form(self):
         a = {"role": "death", "la": "Romæ", "source": "curated", "occurrence": 1}
         b = {"role": "burial", "la": "Romæ", "source": "curated", "occurrence": 2}
