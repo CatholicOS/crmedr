@@ -75,7 +75,7 @@
 | 5 | 7 | `mr:0905-gulielmus-browne` | * | GB | dies_natalis |  |  |
 | 5 | 8 | `mr:0905-florentius-dumontet-de-cardaillac` | * | FR | dies_natalis |  |  |
 | 5 | 9 | `mr:0905-petrus-nguyen-van-tu-et-iosephus-hoang-luong-canh` |  | VN | dies_natalis |  |  |
-| 5 | 10 | `mr:0905-teresia-calcuttae` | * | IN | dies_natalis |  |  |
+| 5 | 10 | `mr:0905-teresia-calcuttae` | * | IN | dies_natalis |  | 2004 Latin: Error: "ex Epíro nata": she was born in Skopje (ancient Scupi, in Dardania; now North Macedonia), which was never part of Epirus. The Holy See's biography for her beatification (2003) and the booklet of her canonization (2016) both give Skopje. The Italian (CEI) edition reads "nata in Albania", taking Epirus for Albania: her family was Albanian, but she was not born there. 2004 Italian: Error: "nata in Albania": she was born in Skopje (now North Macedonia), not in Albania; her family was Albanian. The Latin has "ex Epíro nata" (born in Epirus), which is no closer: Skopje was never part of Epirus. 2004 English: Error: "born in Epirus": she was born in Skopje (ancient Scupi, in Dardania; now North Macedonia), which was never part of Epirus. The Latin has "ex Epíro nata"; the Italian (CEI) edition reads "nata in Albania". |
 | 6 | 1 | `mr:0906-zacharias-propheta` |  | PS | commemoratio |  |  |
 | 6 | 2 | `mr:0906-onesiphorus-discipulus` |  | TR | commemoratio |  |  |
 | 6 | 3 | `mr:0906-donatianus-et-socii` |  | TN | commemoratio |  |  |
