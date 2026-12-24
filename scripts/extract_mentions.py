@@ -588,12 +588,14 @@ def curated_mention(m, items, lang, place_qid, person_qid, source):
         # The sole-place fallback counts the Latin-backed places only, as it did before places printed only in
         # the Italian: one of those is matched by its form, never taken for a mark that names another place.
         latin = [it for it in items if "la" in it]
-        form = out["form"]
-        item = next((it for it in here if form is not None and it[lang] == form), None)
-        if item is None and form is not None:  # a mark widened by a span edit ("A Materdomini in Campania,")
-            src = source(m["where"]) or ""
-            item = next((it for it in here if "la" not in it and _inside(
-                nth_place(src, it[lang], it.get("occurrence_it", 1)), out)), None)
+        form, src = out["form"], source(m["where"]) or ""
+        # An Italian-only place whose selected printing is this mark, then any place printed as it, then an
+        # Italian-only place printed inside a mark widened by a span edit ("A Materdomini in Campania,").
+        printing = {id(it): nth_place(src, it[lang], it.get("occurrence_it", 1)) for it in here if "la" not in it}
+        item = None if form is None else (
+            next((it for it in here if printing.get(id(it)) == (out["start"], out["end"])), None)
+            or next((it for it in here if it[lang] == form), None)
+            or next((it for it in here if _inside(printing.get(id(it)), out)), None))
         if item is None and len(latin) == 1:
             item = latin[0]
         out["qid"] = place_qid(item) if item else None
