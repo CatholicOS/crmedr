@@ -1544,6 +1544,27 @@ class ItalianOnlyPlaceTest(unittest.TestCase):
         out = em.curated_mention(m, [opening, body], "it", qid, lambda k: None, lambda where: text)
         self.assertEqual(out["qid"], "Q7")
 
+    def test_body_places_printed_alike_keep_their_printings_in_either_order(self):
+        birth = {"role": "birth", "la": "Fictocastri", "it": "A Fittocastro", "source": "curated", "occurrence_it": 1}
+        burial = {"role": "burial", "it": "A Fittocastro", "source": "curated", "occurrence_it": 2}
+        text = "A Fittocastro nacque san Nemo, sepolto poi A Fittocastro."
+        qid = lambda it: "Q1" if "la" in it else "Q7"  # noqa: E731
+        spans = [(0, 13), (text.rindex("A Fittocastro"), len(text) - 1)]
+        for items in ([birth, burial], [burial, birth]):
+            got = [em.curated_mention({"kind": "place", "where": "text", "start": s, "end": e,
+                                       "check": em.check(text[s:e])}, items, "it", qid, lambda k: None,
+                                      lambda where: text)["qid"] for s, e in spans]
+            self.assertEqual(got, ["Q1", "Q7"])
+
+    def test_the_opening_role_does_not_fall_back_to_another_place_s_mark(self):
+        opening = {"role": "death", "la": "Fictocastri", "it": "A Fittocastro", "source": "lead"}
+        body = {"role": "burial", "it": "A Fittocastro", "source": "curated", "occurrence_it": 2}
+        text = "A Fittocastro, san Nemo, sepolto poi A Fittocastro."
+        s = text.rindex("A Fittocastro")
+        ms = [{"kind": "place", "where": "text", "start": s, "end": s + 13, "form": "A Fittocastro", "qid": "Q7"}]
+        em.curated_place_roles(ms, [opening, body], text, "it", lambda it: "Q1" if "la" in it else "Q7")
+        self.assertEqual(ms[0]["roles"], [{"role": "burial"}])
+
     def test_a_widened_mark_takes_every_role_of_its_printing(self):
         death, burial = dict(self.PLACE), dict(self.PLACE, role="burial")
         text = "A Fittocastro in Fittia, san Nemo."

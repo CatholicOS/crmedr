@@ -589,13 +589,14 @@ def curated_mention(m, items, lang, place_qid, person_qid, source):
         # the Italian: one of those is matched by its form, never taken for a mark that names another place.
         latin = [it for it in items if "la" in it]
         form, src = out["form"], source(m["where"]) or ""
-        # An Italian-only place whose selected printing is this mark, then any place printed as it, then an
+        # A body place whose selected printing is this mark, then any place printed as it, then an
         # Italian-only place printed inside a mark widened by a span edit ("A Materdomini in Campania,").
-        printing = {id(it): nth_place(src, it[lang], it.get("occurrence_it", 1)) for it in here if "la" not in it}
+        occurrence = "occurrence" if lang == "la" else "occurrence_it"
+        printing = {id(it): nth_place(src, it[lang], it.get(occurrence, 1)) for it in here if it["source"] != "lead"}
         item = None if form is None else (
             next((it for it in here if printing.get(id(it)) == (out["start"], out["end"])), None)
             or next((it for it in here if it[lang] == form), None)
-            or next((it for it in here if _inside(printing.get(id(it)), out)), None))
+            or next((it for it in here if "la" not in it and _inside(printing.get(id(it)), out)), None))
         if item is None and len(latin) == 1:
             item = latin[0]
         out["qid"] = place_qid(item) if item else None
@@ -627,7 +628,9 @@ def curated_place_roles(ms, items, text, lang, place_qid=lambda item: None):
             m = next((m for m in marks if span == (m["start"], m["end"])), None)
             if m is not None and m.get("qid") is None:
                 m["qid"] = place_qid(item)  # a back reference ("Ivi") names no form its mention could be matched by
-            m = m or next((m for m in marks if m["form"] == form and "roles" not in m), None)
+            # Else a mark printed as it, not one another place's decision owns (a body place printed alike).
+            m = m or next((m for m in marks if m["form"] == form and "roles" not in m
+                           and m.get("qid") in (None, place_qid(item))), None)
         else:
             span = nth_place(text, form, item.get("occurrence" if lang == "la" else "occurrence_it", 1))
             m = next((m for m in marks if span == (m["start"], m["end"])), None)
