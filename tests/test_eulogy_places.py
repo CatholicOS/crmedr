@@ -42,5 +42,15 @@ class EulogyPlaces(unittest.TestCase):
         self.assertEqual([p["qid"] for p in out["mr:0101-x"]], ["Q220"])
 
 
+class ItalianOnly(unittest.TestCase):
+    def test_left_out(self):
+        """The research these places feed reads the Latin: a place printed only in the Italian is left out."""
+        places = {"places": {"mr:0101-x": [{"role": "death", "it": "A Fittocastro", "source": "curated"},
+                                           {"role": "birth", "la": "Fictópoli", "source": "curated"}]}}
+        g = {"places": {"Fictópoli": {"wikidata": "Q1", "label": "F"}},
+             "places_it": {"A Fittocastro": {"wikidata": "Q7", "label": "Fittocastro"}}}
+        self.assertEqual(ep.eulogy_places(places, g)["mr:0101-x"],
+                         [{"role": "birth", "la": "Fictópoli", "qid": "Q1", "label": "F"}])
+
 if __name__ == "__main__":
     unittest.main()

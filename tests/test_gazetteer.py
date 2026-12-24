@@ -1575,3 +1575,53 @@ class AcceptCountryFromCandidateCountriesTest(unittest.TestCase):
         gaz, review = {}, bg.new_changeset([dict(op("Fictópoli", None, [babylon]))])
         n = bg.apply_decisions(gaz, review, bg.new_changeset([op("Fictópoli", "accept", [babylon])]), INDEX, client)
         self.assertEqual((n, gaz["Fictópoli"]["country"]), (1, "IQ"))
+
+
+class PlacesItTest(unittest.TestCase):
+    """The places printed only in the Italian, resolved by hand in places_it (#310)."""
+    PLACES = {"mr:0101-a": [{"role": "birth", "la": "Fictópoli", "source": "curated"},
+                            {"role": "death", "it": "A Fittocastro", "source": "curated"}]}
+    ENTRY = {"wikidata": "Q7", "label": "Fittocastro", "country": "IT", "status": "reviewed"}
+
+    def test_not_in_the_latin_index(self):
+        self.assertEqual(list(bg.place_index(self.PLACES)), ["Fictópoli"])
+
+    def test_valid(self):
+        self.assertEqual(bg.validate_places_it({"A Fittocastro": self.ENTRY}, self.PLACES), [])
+        self.assertEqual(bg.validate_places_it({"A Fittocastro@mr:0101-a": self.ENTRY}, self.PLACES), [])
+
+    def test_a_scope_without_a_eulogy_is_stray(self):
+        both = {"A Fittocastro": self.ENTRY, "A Fittocastro@": self.ENTRY}
+        self.assertTrue(any("'A Fittocastro@'" in e for e in bg.validate_places_it(both, self.PLACES)))
+
+    def test_missing_stray_and_unreviewed(self):
+        self.assertTrue(any("has no entry" in e for e in bg.validate_places_it({}, self.PLACES)))
+        stray = {"A Fittocastro": self.ENTRY, "A Altrove": self.ENTRY}
+        self.assertTrue(any("'A Altrove'" in e for e in bg.validate_places_it(stray, self.PLACES)))
+        auto = {"A Fittocastro": dict(self.ENTRY, status="auto")}
+        self.assertTrue(any("by hand" in e for e in bg.validate_places_it(auto, self.PLACES)))
+        no_qid = {"A Fittocastro": dict(self.ENTRY, wikidata=None)}
+        self.assertTrue(any("QID" in e for e in bg.validate_places_it(no_qid, self.PLACES)))
+
+    def test_the_entry_rules_of_the_latin_places_apply(self):
+        no_label = {"A Fittocastro": {k: v for k, v in self.ENTRY.items() if k != "label"}}
+        self.assertTrue(any("missing label" in e for e in bg.validate_places_it(no_label, self.PLACES)))
+        bad_country = {"A Fittocastro": dict(self.ENTRY, country="XX")}
+        self.assertTrue(any("ISO 3166-1" in e for e in bg.validate_places_it(bad_country, self.PLACES)))
+        unresolved = {"A Fittocastro": {"wikidata": "Q7", "status": "unresolved"}}
+        errors = bg.validate_places_it(unresolved, self.PLACES)
+        self.assertTrue(any("wikidata null" in e for e in errors) and any("note" in e for e in errors))
+        ok = {"A Fittocastro": {"wikidata": None, "status": "unresolved", "note": "not identified"}}
+        self.assertEqual(bg.validate_places_it(ok, self.PLACES), [])
+        self.assertTrue(all("places_it" in e for e in bg.validate_places_it(no_label, self.PLACES)))
+
+    def test_countries_need_a_null_country(self):
+        no_country = {"A Fittocastro": {"wikidata": "Q7", "label": "F", "countries": ["NL", "DE"], "status": "reviewed"}}
+        self.assertTrue(any("country null" in e for e in bg.validate_places_it(no_country, self.PLACES)))
+        ok = {"A Fittocastro": dict(no_country["A Fittocastro"], country=None)}
+        self.assertEqual(bg.validate_places_it(ok, self.PLACES), [])
+
+    def test_rendered_after_places(self):
+        out = json.loads(bg.render_json({}, {"A Fittocastro": self.ENTRY}))
+        self.assertEqual(list(out), ["$comment", "statuses", "places", "places_it"])
+        self.assertNotIn("places_it", json.loads(bg.render_json({})))

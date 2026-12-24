@@ -334556,6 +334556,19 @@
       ],
       "mr:1016-gerardus-maiella": [
         {
+          "kind": "place",
+          "where": "text",
+          "start": 0,
+          "end": 25,
+          "check": "85b9807d",
+          "qid": "Q2387428",
+          "roles": [
+            {
+              "role": "death"
+            }
+          ]
+        },
+        {
           "kind": "person",
           "where": "text",
           "start": 31,

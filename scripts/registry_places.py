@@ -26,7 +26,7 @@ import tempfile
 from pathlib import Path
 
 import extract_registry as reg
-from gazetteer_text import ISO_CODES, convention, lookup
+from gazetteer_text import ISO_CODES, SCOPE, convention, item_entry, lookup
 
 PLACE_FIELDS = ("wikidata", "label", "country", "countries", "text_says")
 CURATED = "data/countries_curated.json"
@@ -34,6 +34,13 @@ CURATED = "data/countries_curated.json"
 
 def _resolved(gazetteer, la, mr_id):
     g = lookup(gazetteer, la, mr_id)
+    return g if g and g.get("wikidata") else None
+
+
+def _resolved_item(gazetteer, gazetteer_it, item, mr_id):
+    """The resolved gazetteer entry of a place item: by its Latin, or by its Italian (places_it) for a
+    place printed only in the Italian."""
+    g = item_entry(gazetteer, gazetteer_it, item, mr_id)
     return g if g and g.get("wikidata") else None
 
 
@@ -101,8 +108,29 @@ def _place(item, g):
     return out
 
 
-def apply(entries, gazetteer, curated):
-    errors = validate(entries, gazetteer, curated)
+def validate_italian_only(entries, gazetteer_it):
+    """Every place printed only in the Italian resolves in places_it, and places_it has no other key."""
+    errors, printed = [], set()  # (phrase, eulogy) of each place printed only in the Italian
+    for e in entries:
+        if e.get("deprecated"):
+            continue
+        for p in e.get("places", []):
+            if "la" in p:
+                continue
+            printed.add((p["it"], e["id"]))
+            if f"{p['it']}{SCOPE}{e['id']}" not in gazetteer_it and p["it"] not in gazetteer_it:
+                errors.append(f"{e['id']}: the Italian-only place {p['it']!r} has no entry in places_it")
+    phrases = {phrase for phrase, _ in printed}
+    for key in sorted(gazetteer_it):
+        phrase, scoped, mr_id = key.partition(SCOPE)  # a global key, or a per-eulogy override beside it
+        if phrase not in phrases or (scoped and (phrase, mr_id) not in printed):
+            errors.append(f"places_it {key!r}: no Italian-only place of data/places.json prints it")
+    return errors
+
+
+def apply(entries, gazetteer, curated, gazetteer_it=None):
+    gazetteer_it = gazetteer_it or {}
+    errors = validate(entries, gazetteer, curated) + validate_italian_only(entries, gazetteer_it)
     if errors:
         raise ValueError("\n".join(errors))
     out = []
@@ -112,7 +140,7 @@ def apply(entries, gazetteer, curated):
             continue
         e = dict(e)
         if "places" in e:
-            e["places"] = [_place(p, _resolved(gazetteer, p["la"], e["id"])) for p in e["places"]]
+            e["places"] = [_place(p, _resolved_item(gazetteer, gazetteer_it, p, e["id"])) for p in e["places"]]
         lead = _lead(e)
         code = (_resolved(gazetteer, lead["la"], e["id"])["country"] if has_lead_country(e, gazetteer)
                 else _curated_country(curated[e["id"]]))
@@ -124,11 +152,12 @@ def apply(entries, gazetteer, curated):
 def load(repo_root):
     data = repo_root / "data"
     registry = json.loads((data / "martyrology_ids.json").read_text(encoding="utf-8"))
-    gazetteer = json.loads((data / "gazetteer.json").read_text(encoding="utf-8"))["places"]
+    gazetteer_doc = json.loads((data / "gazetteer.json").read_text(encoding="utf-8"))
+    gazetteer, gazetteer_it = gazetteer_doc["places"], gazetteer_doc.get("places_it", {})
     curated = json.loads((repo_root / CURATED).read_text(encoding="utf-8"))["countries"]
     entries = registry["entries"]
     places = reg.load_places(repo_root, {e["id"] for e in entries if not e.get("deprecated")})
-    return reg.add_places(entries, places), gazetteer, curated
+    return reg.add_places(entries, places), gazetteer, curated, gazetteer_it
 
 
 def render(entries, repo_root):
@@ -148,9 +177,9 @@ def main(argv):
     check = "--check" in argv
     rest = [a for a in argv if a != "--check"]
     repo_root = Path(rest[0]) if rest else Path(__file__).resolve().parent.parent
-    entries, gazetteer, curated = load(repo_root)
+    entries, gazetteer, curated, gazetteer_it = load(repo_root)
     try:
-        out = apply(entries, gazetteer, curated)
+        out = apply(entries, gazetteer, curated, gazetteer_it)
     except ValueError as e:
         print(f"invalid {CURATED}:\n{e}", file=sys.stderr)
         return 1
