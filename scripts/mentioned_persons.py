@@ -479,6 +479,8 @@ def places_inside(entries, text, spans):
     """The curated place entries printed (their `occurrence`th printing) inside one of `spans` of `text`."""
     out = []
     for it in entries:
+        if "la" not in it:
+            continue  # printed only in the Italian
         found = occurrences(text, it["la"])
         n = it.get("occurrence") or 1
         if 1 <= n <= len(found):

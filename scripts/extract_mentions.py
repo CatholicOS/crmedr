@@ -40,7 +40,7 @@ from collections import Counter
 from pathlib import Path
 
 from extract_typology import load_texts
-from gazetteer_text import fold, lookup
+from gazetteer_text import fold, item_entry
 from mentions_italian import ItalianNames, by_position, curated_forms, runs, surname_span
 from extract_places import ROLES
 from mentions_text import (back_ref_span, find_person, find_place, fold_map, free, from_utf16, nth_place,
@@ -247,12 +247,16 @@ def eulogy_mentions(text, notes, places, persons, *, lang, place_qid, person_qid
         review.append({"op": op, "kind": kind, "where": where, "start": start, "end": end,
                        "form": source(where)[start:end] if span else None, **extra, "reasoning": reasoning})
 
+    # The printings of the places printed only in the Italian are theirs: the opening place is not looked for
+    # there (it falls back to its back reference, "Ivi").
+    italian_only = [nth_place(text, it[lang], it.get("occurrence_it", 1)) for it in places
+                    if it.get(lang) and "la" not in it]
     for item in places:
         form = item.get(lang)
         if not form:
             continue
         if item["source"] == "lead":
-            span, how = find_place(text, form, spans("place", "text")), "as printed"
+            span, how = find_place(text, form, spans("place", "text") + [s for s in italian_only if s]), "as printed"
             if span is None and "via" in item:
                 span, how = back_ref_span(text, lang), "back-reference"
         else:
@@ -264,9 +268,9 @@ def eulogy_mentions(text, notes, places, persons, *, lang, place_qid, person_qid
             continue
         if span is None or not free(span, spans("place", "text")):
             ask("add_mention", "place", "text", None, f"the place as printed ({form}) was not found",
-                qid=place_qid(item["la"]))
+                qid=place_qid(item))
             continue
-        add("place", "text", span, how, qid=place_qid(item["la"]), roles=[role_of(item)])
+        add("place", "text", span, how, qid=place_qid(item), roles=[role_of(item)])
 
     # Persons share a name by name_key, as extract_persons.py numbers them ("Tuấn", "Tuân").
     def group(p):
@@ -584,13 +588,34 @@ def curated_mention(m, items, lang, place_qid, person_qid, source):
         if out.get("others"):
             out["others"] = other_persons(out["others"], lambda o: person_qid(person_key(o)))
     else:
-        item = next((it for it in items if out["form"] is not None and it.get(lang) == out["form"]),
-                    items[0] if len(items) == 1 else None)
-        out["qid"] = place_qid(item["la"]) if item else None
+        here = [it for it in items if it.get(lang)]  # a place printed only in the other edition is not a candidate
+        # The sole-place fallback counts the Latin-backed places only, as it did before places printed only in
+        # the Italian: one of those is matched by its form, never taken for a mark that names another place.
+        latin = [it for it in items if "la" in it]
+        form, src = out["form"], source(m["where"]) or ""
+        # A body place whose selected printing is this mark, then any place printed as it, then an
+        # Italian-only place printed inside a mark widened by a span edit ("A Materdomini in Campania,").
+        occurrence = "occurrence" if lang == "la" else "occurrence_it"
+        # The occurrences count in the eulogy's text: a footnote mark is matched by its form.
+        printing = {id(it): nth_place(src, it[lang], it.get(occurrence, 1)) for it in here
+                    if it["source"] != "lead"} if m["where"] == "text" else {}
+        # An Italian-only place is taken at its own printing only: it has no earlier QID to keep by form.
+        item = None if form is None else (
+            next((it for it in here if printing.get(id(it)) == (out["start"], out["end"])), None)
+            or next((it for it in here if "la" not in it and _inside(printing.get(id(it)), out)), None)
+            or next((it for it in here if it[lang] == form and ("la" in it or m["where"] != "text")), None))
+        if item is None and len(latin) == 1:
+            item = latin[0]
+        out["qid"] = place_qid(item) if item else None
     return out
 
 
-def curated_place_roles(ms, items, text, lang, place_qid=lambda la: None):
+def _inside(span, mark):
+    """Whether `span` (start, end), when found, lies within the mark's span."""
+    return bool(span) and mark["start"] <= span[0] and span[1] <= mark["end"]
+
+
+def curated_place_roles(ms, items, text, lang, place_qid=lambda item: None):
     """Set the roles of a curated eulogy's place mentions in its text, by printing:
     an item marks the mention on the printing it points at (an opening place, the
     first free printing of its phrase, else a mention printed as it). A body place
@@ -601,17 +626,38 @@ def curated_place_roles(ms, items, text, lang, place_qid=lambda la: None):
     marks = [m for m in ms if m["kind"] == "place" and m["where"] == "text"]
     for m in marks:
         m.pop("roles", None)
+    occurrence = "occurrence" if lang == "la" else "occurrence_it"
+    # The selected printing of each body place: a mark on one belongs to that place, and a fallback gives it
+    # no other place's role, resolved or not.
+    printings = {id(it): nth_place(text, it[lang], it.get(occurrence, 1)) for it in items
+                 if it.get(lang) and it["source"] != "lead"}
+    by_id = {id(it): it for it in items}
+    shared_italian_only = {s for i, s in printings.items() if s and "la" not in by_id[i]}
+
+    def owned_by_another(m, item):
+        return any(_inside(span, m) for i, span in printings.items() if i != id(item))
+
     for item in items:
         form = item.get(lang)
         if not form:
             continue
         if item["source"] == "lead":
-            span = find_place(text, form) or (back_ref_span(text, lang) if "via" in item else None)
-            m = next((m for m in marks if span == (m["start"], m["end"])), None) or next(
-                (m for m in marks if m["form"] == form and "roles" not in m), None)
+            # Not at the printing of a place printed only in the Italian (it is that place's): the back reference.
+            taken = [s for i, s in printings.items() if s and "la" not in by_id[i]]
+            span = find_place(text, form, taken) or (back_ref_span(text, lang) if "via" in item else None)
+            m = next((m for m in marks if span == (m["start"], m["end"])), None)
+            if m is not None and m.get("qid") is None:
+                m["qid"] = place_qid(item)  # a back reference ("Ivi") names no form its mention could be matched by
+            # Else a mark printed as it, not one another place's decision owns (a body place printed alike).
+            m = m or next((m for m in marks if m["form"] == form and "roles" not in m
+                           and m.get("qid") in (None, place_qid(item)) and not owned_by_another(m, item)), None)
         else:
             span = nth_place(text, form, item.get("occurrence" if lang == "la" else "occurrence_it", 1))
             m = next((m for m in marks if span == (m["start"], m["end"])), None)
+            if m is None and span:  # its mark widened by a span edit, linked to it
+                m = next((m for m in marks if m.get("qid") == place_qid(item) and _inside(span, m)
+                          # a Latin-backed place joins the widened mark of an Italian-only place printed with it
+                          and ("la" not in item or span in shared_italian_only)), None)
         if m is not None:
             m.setdefault("roles", []).append(role_of(item))
         elif item["source"] != "lead":
@@ -622,21 +668,24 @@ def curated_place_roles(ms, items, text, lang, place_qid=lambda la: None):
             if span and (not covering or nests((*span, "place"), [(m["start"], m["end"], m["kind"]) for m in ms
                                                                    if m["where"] == "text"])):
                 m = {"kind": "place", "where": "text", "start": span[0], "end": span[1], "form": text[span[0]:span[1]],
-                     "qid": place_qid(item["la"]), "roles": [role_of(item)]}
+                     "qid": place_qid(item), "roles": [role_of(item)]}
                 ms.append(m)
                 marks.append(m)
             elif span:
                 review.append({"op": "add_mention", "kind": "place", "where": "text", "start": span[0], "end": span[1],
-                               "form": text[span[0]:span[1]], "qid": place_qid(item["la"]),
+                               "form": text[span[0]:span[1]], "qid": place_qid(item),
                                "reasoning": f"the place {form} is printed inside the mark of {covering['form']}"})
             else:
                 review.append({"op": "add_mention", "kind": "place", "where": "text", "start": None, "end": None,
                                "form": None, "qid": None,
                                "reasoning": f"the curated mentions have no mark for the place {form}"})
-    if len(items) == 1:
+    # The sole Latin-backed place gives its role to an unmatched mark, as its QID (curated_mention): a place
+    # printed only in the Italian takes a mark by its form only.
+    latin = [it for it in items if "la" in it]
+    if len(latin) == 1:
         for m in marks:
-            if "roles" not in m:
-                m["roles"] = [role_of(items[0])]
+            if "roles" not in m and m.get("qid") in (None, place_qid(latin[0])) and not owned_by_another(m, latin[0]):
+                m["roles"] = [role_of(latin[0])]
     return review
 
 
@@ -722,6 +771,8 @@ def place_source(m, places, lang):
     kind = "opening place" if item.get("source") == "lead" else "curated body place"
     if lang == "la":
         return f"the {kind} {item['la']!r}", kind != "opening place"
+    if "la" not in item:
+        return f"the Italian-only {kind} {m['form']!r}", True
     return f"the Italian place {m['form']!r} of the {kind} {item['la']!r}", kind != "opening place"
 
 
@@ -791,18 +842,20 @@ def with_unlisted_persons(ms, rv, counts, text, notes, items, names, lang, place
 
 
 def build_edition(lang, texts, notes, places, persons, gazetteer, person_items, curated, events=None, unmarked=None,
-                  mentioned=None, commemorated=None):
+                  mentioned=None, commemorated=None, gazetteer_it=None):
     """One edition's mentions by eulogy (code points), its review items by eulogy, and its counts. `unmarked`:
     by eulogy, the persons the curators left unmarked (data/mentions_curated.json), as {"name", "n"?}.
     `mentioned`: by eulogy, the persons it only mentions with their marks
     (data/persons_mentioned.json), marked on those spans rather than matched; `commemorated`: QID -> the
-    eulogies that commemorate it (`commemorated_items`)."""
+    eulogies that commemorate it (`commemorated_items`); `gazetteer_it`: the gazetteer's places_it, which
+    resolves the places printed only in the Italian."""
     out, review = {}, {}
     counts = {"expected": Counter(), "found": Counter(), "review": Counter(), "no_text": []}
 
     for mrid in sorted(set(places) | set(persons) | set(curated)):
-        def place_qid(la, mrid=mrid):
-            return (lookup(gazetteer, la, mrid) or {}).get("wikidata")
+        def place_qid(item, mrid=mrid):
+            # A place filed under a twin is decided under its own eulogy's ID (file_under_twins).
+            return (item_entry(gazetteer, gazetteer_it, item, item.get("decided_as", mrid)) or {}).get("wikidata")
 
         items, everyone = places.get(mrid, []), persons.get(mrid, [])
         names = [p for p in everyone if p.get("role") != "mentioned"]  # the mentioned: by their marks
@@ -1091,7 +1144,9 @@ def file_under_twins(entries, texts, places, persons):
             continue
         for by_id in (places, persons):
             if mrid in by_id and twin not in by_id:
-                by_id[twin] = by_id.pop(mrid)
+                moved = by_id.pop(mrid)
+                # A place keeps the ID its gazetteer decision is scoped to ("phrase@ID"), not the twin's.
+                by_id[twin] = [dict(it, decided_as=it.get("decided_as", mrid)) for it in moved] if by_id is places else moved
                 twins[mrid] = twin
                 if by_id is persons:
                     person_twins[mrid] = twin
@@ -1134,7 +1189,8 @@ def extract(texts_repo, repo_root, review_path):
     data = repo_root / "data"
     places = _read(data / "places.json")["places"]
     persons = _read(data / "persons.json")["editions"][PERSONS_EDITION]
-    gazetteer = _read(data / "gazetteer.json", {"places": {}})["places"]
+    gazetteer_doc = _read(data / "gazetteer.json", {"places": {}})
+    gazetteer, gazetteer_it = gazetteer_doc["places"], gazetteer_doc.get("places_it", {})
     person_items = _read(data / "person_items.json", {"persons": {}})["persons"]
     curated_doc = _read(data / "mentions_curated.json", {"editions": {}})
     curated, unmarked = curated_doc["editions"], curated_doc.get("unmarked", {})
@@ -1163,7 +1219,7 @@ def extract(texts_repo, repo_root, review_path):
             lang, *sources[edition], ed_places, ed_persons, gazetteer,
             {person_twins.get(k, k): v for k, v in person_items.items()},  # the decisions follow their persons
             curated.get(edition, {}), events, unmarked.get(edition, {}),
-            {person_twins.get(k, k): v for k, v in mentioned.items()}, commemorated)
+            {person_twins.get(k, k): v for k, v in mentioned.items()}, commemorated, gazetteer_it)
         counts[edition]["twin"] = twins
 
     def source(edition, mrid, where):

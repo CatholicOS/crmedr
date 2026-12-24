@@ -750,6 +750,40 @@ class UnrecordedTest(unittest.TestCase):
                       p.render_report(r))
 
 
+class ItalianOnlyTest(unittest.TestCase):
+    """A curated place printed only in the Italian: `it` and no `la` (#310)."""
+    TX = {"mr:0105-a": "Fictopoli, sancti Ficti, qui adhuc iuvenis quievit."}
+    IT = {"mr:0105-a": "A Fittocastro, san Fitto, che si addormentò ancora giovane."}
+
+    def errors(self, items):
+        return p.validate_curated({"mr:0105-a": items}, self.TX, {"mr:0105-a"}, {}, self.IT)
+
+    def test_valid_and_built_without_la(self):
+        items = [{"role": "birth", "la": "Fictopoli"}, {"role": "death", "it": "A Fittocastro"}]
+        self.assertEqual(self.errors(items), [])
+        r = p.build([("mr:0105-a", 1, 5)], self.TX, {"mr:0105-a": "dies_natalis"}, {"mr:0105-a": items},
+                    not_a_place={"mr:0105-a": "two places"}, texts_it=self.IT)
+        self.assertEqual(r["places"]["mr:0105-a"],
+                         [{"role": "birth", "la": "Fictopoli", "source": "curated"},
+                          {"role": "death", "it": "A Fittocastro", "source": "curated"}])
+        p.validate(r, self.TX, {"mr:0105-a"}, set(), {"mr:0105-a": "dies_natalis"}, {"mr:0105-a": items},
+                   long_ok={}, texts_it=self.IT)
+        self.assertIn("- `mr:0105-a` death: A Fittocastro", p.render_report(r))
+
+    def test_italian_must_be_verbatim(self):
+        self.assertTrue(self.errors([{"role": "death", "it": "A Fittolandia"}]))
+
+    def test_no_latin_occurrence_without_la(self):
+        self.assertTrue(self.errors([{"role": "death", "it": "A Fittocastro", "occurrence": 2}]))
+
+    def test_neither_la_nor_it_is_rejected(self):
+        self.assertTrue(self.errors([{"role": "death"}]))
+
+    def test_duplicate_is_rejected(self):
+        item = {"role": "death", "it": "A Fittocastro"}
+        self.assertTrue(any("duplicate" in e for e in self.errors([item, dict(item)])))
+
+
 if __name__ == "__main__":
     unittest.main()
 

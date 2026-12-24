@@ -165,3 +165,12 @@ def phrase_of(key):
 def lookup(gazetteer, la, mr_id):
     """The gazetteer entry of the phrase `la` in eulogy `mr_id`: its per-eulogy entry, else its own."""
     return gazetteer.get(f"{la}{SCOPE}{mr_id}") or gazetteer.get(la)
+
+
+def item_entry(gazetteer, gazetteer_it, item, mr_id):
+    """The gazetteer entry of a place item of eulogy `mr_id`: by its Latin in `gazetteer` (the
+    gazetteer's places), or, for a place printed only in the Italian (no `la`), by its Italian in
+    `gazetteer_it` (the gazetteer's places_it)."""
+    if "la" in item:
+        return lookup(gazetteer, item["la"], mr_id)
+    return lookup(gazetteer_it or {}, item["it"], mr_id)

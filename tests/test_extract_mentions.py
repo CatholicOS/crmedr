@@ -18,7 +18,7 @@ BASIL_PLACE = {"role": "burial", "la": "Cæsaréæ in Cappadócia", "it": "A Ces
 
 def mentions_of(text, places=(), persons=(), notes=(), lang="la", qids=None):
     return em.eulogy_mentions(text, list(notes), list(places), list(persons), lang=lang,
-                              place_qid=GAZETTEER.get, person_qid=lambda n: (qids or {}).get(n))
+                              place_qid=lambda it: GAZETTEER.get(it["la"]), person_qid=lambda n: (qids or {}).get(n))
 
 
 class EulogyMentionsTest(unittest.TestCase):
@@ -42,6 +42,16 @@ class EulogyMentionsTest(unittest.TestCase):
         self.assertEqual(ms, [{"kind": "place", "where": "text", "start": 0, "end": 15, "form": "Sempre a Londra",
                                "qid": "Q84", "roles": [{"role": "death"}]}])
         self.assertEqual(hows, [("place", True, "back-reference")])
+
+    def test_a_curated_back_reference_beside_an_italian_only_place_keeps_its_qid(self):
+        lead = {"role": "death", "la": "Londínii in Anglia", "it": "A Londra in Inghilterra", "source": "lead",
+                "via": "mr:0101-x"}
+        only_it = {"role": "burial", "it": "Fittocastro", "source": "curated"}
+        text = "Sempre a Londra, beato Tommaso, sepolto a Fittocastro."
+        ms = [{"kind": "place", "where": "text", "start": 0, "end": 15, "form": "Sempre a Londra", "qid": None}]
+        qids = {"A Londra in Inghilterra": "Q84", "Fittocastro": "Q7"}
+        em.curated_place_roles(ms, [lead, only_it], text, "it", lambda it: qids.get(it["it"]))
+        self.assertEqual((ms[0]["qid"], ms[0]["roles"]), ("Q84", [{"role": "death"}]))
 
     def test_a_place_without_a_form_in_this_language_is_not_expected(self):
         place = {"role": "death", "la": "Romæ", "source": "lead"}
@@ -637,7 +647,7 @@ class FootnoteTest(unittest.TestCase):
     def test_a_footnote_mention_is_relative_to_its_footnote(self):
         ms, _, hows = em.eulogy_mentions(BASIL_TEXT, self.NOTES["mr:0101-basilius"], [],
                                          [{"name": "Nemo", "where": {"footnote": 2}}], lang="la",
-                                         place_qid=GAZETTEER.get, person_qid=lambda n: None)
+                                         place_qid=lambda it: GAZETTEER.get(it["la"]), person_qid=lambda n: None)
         self.assertEqual((ms[0]["where"], ms[0]["start"], ms[0]["form"]), ({"footnote": 2}, 0, "Nemínis"))
         self.assertEqual(hows, [("person", False, "stem")])
 
@@ -884,10 +894,13 @@ class MainTest(unittest.TestCase):
     def test_each_kind_is_filed_apart(self):
         # The twin names persons of its own but no place: the current eulogy's place is filed under it.
         entries = [{"id": "mr:0101-a", "same_eulogy": ["mr:0614-b"]}]
-        places, persons, twins, person_twins = em.file_under_twins(entries, {"mr:0614-b": "x"}, {"mr:0101-a": [1]},
+        place = {"role": "death", "la": "Fictópoli", "source": "lead"}
+        places, persons, twins, person_twins = em.file_under_twins(entries, {"mr:0614-b": "x"}, {"mr:0101-a": [place]},
                                                                    {"mr:0101-a": [3], "mr:0614-b": [4]})
+        # The place keeps the ID its gazetteer decision is scoped to.
         self.assertEqual((twins, places, persons),
-                         ({"mr:0101-a": "mr:0614-b"}, {"mr:0614-b": [1]}, {"mr:0101-a": [3], "mr:0614-b": [4]}))
+                         ({"mr:0101-a": "mr:0614-b"}, {"mr:0614-b": [place | {"decided_as": "mr:0101-a"}]},
+                          {"mr:0101-a": [3], "mr:0614-b": [4]}))
         # Only the place moved: the person decisions and the Latin marks stay with the current eulogy.
         self.assertEqual(person_twins, {})
 
@@ -1136,7 +1149,7 @@ class PlaceRolesTest(unittest.TestCase):
         items = [{"role": "death", "la": "Romæ", "source": "lead"},
                  {"role": "birth", "la": "Parisiis", "source": "curated"}]
         qids = {"Parisiis": "Q90"}
-        self.assertEqual(em.curated_place_roles(ms, items, text, "la", qids.get), [])
+        self.assertEqual(em.curated_place_roles(ms, items, text, "la", lambda it: qids.get(it["la"])), [])
         self.assertEqual(ms[1], {"kind": "place", "where": "text", "start": 24, "end": 32, "form": "Parisiis",
                                  "qid": "Q90", "roles": [{"role": "birth"}]})
 
@@ -1147,7 +1160,7 @@ class PlaceRolesTest(unittest.TestCase):
                "name": "Conradus", "qid": None}]
         items = [{"role": "death", "la": "Romæ", "source": "lead"},
                  {"role": "birth", "la": "Placentia", "source": "curated"}]
-        review = em.curated_place_roles(ms, items, text, "la", {"Placentia": "Q13362"}.get)
+        review = em.curated_place_roles(ms, items, text, "la", lambda it: {"Placentia": "Q13362"}.get(it["la"]))
         self.assertEqual(review, [])
         self.assertEqual([(m["kind"], m["start"], m["end"], m.get("qid")) for m in ms[2:]],
                          [("place", 24, 33, "Q13362")])
@@ -1157,7 +1170,7 @@ class PlaceRolesTest(unittest.TestCase):
         ms = [{"kind": "person", "where": "text", "start": 27, "end": 36, "form": "Michaelis",
                "name": "Michael", "qid": None}]
         items = [{"role": "cult", "la": "basilicae Sancti Michaelis via Salaria", "source": "curated"}]
-        review = em.curated_place_roles(ms, items, text, "la", {"basilicae Sancti Michaelis via Salaria": "Q1"}.get)
+        review = em.curated_place_roles(ms, items, text, "la", lambda it: {"basilicae Sancti Michaelis via Salaria": "Q1"}.get(it["la"]))
         self.assertEqual(review, [])
         self.assertEqual([(m["kind"], m["form"]) for m in ms[1:]], [("place", "basilicae Sancti Michaelis via Salaria")])
 
@@ -1168,7 +1181,7 @@ class PlaceRolesTest(unittest.TestCase):
                "name": "Conradus", "qid": None}]
         items = [{"role": "death", "la": "In civitate Placentiae", "source": "lead"},
                  {"role": "birth", "la": "Placentiae", "source": "curated"}]
-        review = em.curated_place_roles(ms, items, text, "la", {"Placentiae": "Q13362"}.get)
+        review = em.curated_place_roles(ms, items, text, "la", lambda it: {"Placentiae": "Q13362"}.get(it["la"]))
         self.assertEqual([(r["start"], r["end"], r["form"], r["qid"]) for r in review], [(12, 22, "Placentiae", "Q13362")])
         self.assertIn("inside the mark of In civitate Placentiae", review[0]["reasoning"])
         self.assertEqual(len(ms), 2)
@@ -1466,6 +1479,186 @@ class MentionedPersonsTest(unittest.TestCase):
         root = Path(__file__).resolve().parent.parent
         places = json.loads((root / "data" / "places.json").read_text(encoding="utf-8"))["places"]
         self.assertNotIn("Mediolanénsi", [p["la"] for p in places["mr:0119-bassianus-laudis-pompeiae"]])
+
+
+class ItalianOnlyPlaceTest(unittest.TestCase):
+    """A place printed only in the Italian (#310) is marked in the Italian with its places_it item."""
+    PLACE = {"role": "death", "it": "A Fittocastro in Fittia", "source": "curated"}
+    PLACES_IT = {"A Fittocastro in Fittia": {"wikidata": "Q7", "status": "reviewed"}}
+
+    def edition(self, lang, text):
+        return em.build_edition(lang, {"mr:0101-x": text}, {}, {"mr:0101-x": [self.PLACE]}, {}, {}, {}, {},
+                                gazetteer_it=self.PLACES_IT)
+
+    def test_marked_in_the_italian(self):
+        out, review, _ = self.edition("it", "A Fittocastro in Fittia, san Nemo.")
+        self.assertEqual([(m["start"], m["end"], m["qid"], m["roles"]) for m in out["mr:0101-x"]],
+                         [(0, 23, "Q7", [{"role": "death"}])])
+        self.assertEqual(review.get("mr:0101-x", []), [])
+
+    def test_a_curated_latin_mark_keeps_its_only_latin_place(self):
+        """An Italian-only item beside the Latin one does not take away the Latin mark's fallback QID."""
+        latin = {"role": "death", "la": "Romæ", "source": "lead", "via": "mr:0101-w"}
+        m = {"kind": "place", "where": "text", "start": 0, "end": 7, "check": "x"}
+        out = em.curated_mention(m, [latin, self.PLACE], "la", lambda it: {"Romæ": "Q220"}.get(it.get("la")),
+                                 lambda k: None, lambda where: "Ibídem, sancti Nemonis.")
+        self.assertEqual(out["qid"], "Q220")
+
+    def test_an_italian_only_place_does_not_take_over_an_unmatched_italian_mark(self):
+        latin = {"role": "death", "la": "Romæ", "source": "lead"}  # no Italian form
+        m = {"kind": "place", "where": "text", "start": 0, "end": 6, "check": "x"}
+        qids = lambda it: {"Romæ": "Q220"}.get(it.get("la")) or self.PLACES_IT.get(it.get("it"), {}).get("wikidata")  # noqa: E731
+        out = em.curated_mention(m, [latin, self.PLACE], "it", qids, lambda k: None, lambda where: "A Roma, san Nemo.")
+        self.assertEqual(out["qid"], "Q220")  # the sole Latin-backed place, as before #310
+
+    def test_a_widened_mark_keeps_its_italian_only_place(self):
+        # Gerard Majella: Muro in the Latin, Materdomini only in the Italian; a span edit took in the comma.
+        muro = {"role": "birth", "la": "Muri in Lucánia", "it": "A Muro Lucano", "source": "curated"}
+        text = "A Fittocastro in Fittia, san Nemo."
+        m = {"kind": "place", "where": "text", "start": 0, "end": 24, "check": em.check(text[:24])}
+        qid = lambda it: "Q52613" if "la" in it else "Q7"  # noqa: E731
+        out = em.curated_mention(m, [muro, self.PLACE], "it", qid, lambda k: None, lambda where: text)
+        self.assertEqual((out["form"], out["qid"]), ("A Fittocastro in Fittia,", "Q7"))
+        ms = [out]
+        self.assertEqual(em.curated_place_roles(ms, [muro, self.PLACE], text, "it", qid), [{"op": "add_mention",
+                         "kind": "place", "where": "text", "start": None, "end": None, "form": None, "qid": None,
+                         "reasoning": "the curated mentions have no mark for the place A Muro Lucano"}])
+        self.assertEqual(ms[0]["roles"], [{"role": "death"}])
+
+    def test_a_widened_mark_takes_an_italian_only_place_only_at_its_printing(self):
+        york = {"role": "burial", "it": "York", "source": "curated", "occurrence_it": 2}
+        latin = {"role": "death", "la": "Neo-Eboráci", "source": "lead"}
+        text = "Sempre a New York, san Nemo, già vescovo di York."
+        m = {"kind": "place", "where": "text", "start": 0, "end": 17, "check": em.check(text[:17])}
+        qid = lambda it: "Q60" if "la" in it else "Q42462"  # noqa: E731
+        out = em.curated_mention(m, [latin, york], "it", qid, lambda k: None, lambda where: text)
+        self.assertEqual(out["qid"], "Q60")  # the second "York" is not inside the opening mark
+
+    def test_a_mark_takes_the_italian_only_place_printed_at_it(self):
+        opening = {"role": "death", "la": "Fictocastri", "it": "A Fittocastro", "source": "lead"}
+        body = {"role": "burial", "it": "A Fittocastro", "source": "curated", "occurrence_it": 2}
+        text = "A Fittocastro, san Nemo, sepolto poi A Fittocastro."
+        s = text.rindex("A Fittocastro")
+        m = {"kind": "place", "where": "text", "start": s, "end": s + 13, "check": em.check("A Fittocastro")}
+        qid = lambda it: "Q1" if "la" in it else "Q7"  # noqa: E731
+        out = em.curated_mention(m, [opening, body], "it", qid, lambda k: None, lambda where: text)
+        self.assertEqual(out["qid"], "Q7")
+
+    def test_body_places_printed_alike_keep_their_printings_in_either_order(self):
+        birth = {"role": "birth", "la": "Fictocastri", "it": "A Fittocastro", "source": "curated", "occurrence_it": 1}
+        burial = {"role": "burial", "it": "A Fittocastro", "source": "curated", "occurrence_it": 2}
+        text = "A Fittocastro nacque san Nemo, sepolto poi A Fittocastro."
+        qid = lambda it: "Q1" if "la" in it else "Q7"  # noqa: E731
+        spans = [(0, 13), (text.rindex("A Fittocastro"), len(text) - 1)]
+        for items in ([birth, burial], [burial, birth]):
+            got = [em.curated_mention({"kind": "place", "where": "text", "start": s, "end": e,
+                                       "check": em.check(text[s:e])}, items, "it", qid, lambda k: None,
+                                      lambda where: text)["qid"] for s, e in spans]
+            self.assertEqual(got, ["Q1", "Q7"])
+
+    def test_the_opening_role_does_not_fall_back_to_another_place_s_mark(self):
+        opening = {"role": "death", "la": "Fictocastri", "it": "A Fittocastro", "source": "lead"}
+        body = {"role": "burial", "it": "A Fittocastro", "source": "curated", "occurrence_it": 2}
+        text = "A Fittocastro, san Nemo, sepolto poi A Fittocastro."
+        s = text.rindex("A Fittocastro")
+        ms = [{"kind": "place", "where": "text", "start": s, "end": s + 13, "form": "A Fittocastro", "qid": "Q7"}]
+        em.curated_place_roles(ms, [opening, body], text, "it", lambda it: "Q1" if "la" in it else "Q7")
+        self.assertEqual(ms[0]["roles"], [{"role": "burial"}])
+
+    def test_a_widened_mark_takes_every_role_of_its_printing(self):
+        death, burial = dict(self.PLACE), dict(self.PLACE, role="burial")
+        text = "A Fittocastro in Fittia, san Nemo."
+        ms = [{"kind": "place", "where": "text", "start": 0, "end": 24, "form": text[:24], "qid": "Q7"}]
+        em.curated_place_roles(ms, [death, burial], text, "it", lambda it: "Q7")
+        self.assertEqual((len(ms), ms[0]["roles"]), (1, [{"role": "death"}, {"role": "burial"}]))
+
+    def test_the_sole_latin_place_still_gives_its_role_beside_an_italian_only_place(self):
+        latin = {"role": "death", "la": "Romæ", "source": "lead"}
+        ms = [{"kind": "place", "where": "text", "start": 0, "end": 5, "form": "Ibidem", "qid": "Q220"}]
+        em.curated_place_roles(ms, [latin, self.PLACE], "Ibidem, sancti Nemonis.", "la",
+                               lambda it: "Q220" if "la" in it else "Q7")
+        self.assertEqual(ms[0]["roles"], [{"role": "death"}])
+
+    def test_the_sole_latin_role_is_not_given_to_another_place_s_mark(self):
+        latin = {"role": "death", "la": "Romæ", "it": "A Roma", "source": "lead"}
+        unresolved = {"role": "burial", "it": "A Fittocastro", "source": "curated", "occurrence_it": 2}
+        text = "A Fittocastro, san Nemo, sepolto poi A Fittocastro."
+        s = text.rindex("A Fittocastro")
+        other = {"kind": "place", "where": "text", "start": 0, "end": 13, "form": "A Fittocastro", "qid": "Q9"}
+        owned = {"kind": "place", "where": "text", "start": s, "end": s + 13, "form": "A Fittocastro", "qid": None}
+        ms = [other, owned]
+        em.curated_place_roles(ms, [latin, unresolved], text, "it", lambda it: "Q220" if "la" in it else None)
+        self.assertEqual((other.get("roles"), owned["roles"]), (None, [{"role": "burial"}]))
+
+    def test_an_italian_only_place_is_not_taken_by_form_away_from_its_printing(self):
+        latin = {"role": "death", "la": "Romæ", "source": "lead"}  # no Italian form
+        body = {"role": "burial", "it": "A Fittocastro", "source": "curated", "occurrence_it": 2}
+        text = "A Fittocastro, san Nemo, sepolto poi A Fittocastro."
+        m = {"kind": "place", "where": "text", "start": 0, "end": 13, "check": em.check("A Fittocastro")}
+        out = em.curated_mention(m, [latin, body], "it", lambda it: "Q220" if "la" in it else "Q7",
+                                 lambda k: None, lambda where: text)
+        self.assertEqual(out["qid"], "Q220")  # the sole Latin-backed place, as before #310
+
+    def test_a_widened_mark_prefers_the_italian_only_printing_it_contains(self):
+        opening = {"role": "death", "la": "Fictocastri", "it": "A Fittocastro", "source": "lead"}
+        body = {"role": "burial", "it": "Fittocastro", "source": "curated", "occurrence_it": 2}
+        text = "A Fittocastro, san Nemo, sepolto poi A Fittocastro."
+        s = text.rindex("A Fittocastro")
+        m = {"kind": "place", "where": "text", "start": s, "end": s + 13, "check": em.check("A Fittocastro")}
+        qid = lambda it: "Q1" if "la" in it else "Q7"  # noqa: E731
+        out = em.curated_mention(m, [opening, body], "it", qid, lambda k: None, lambda where: text)
+        self.assertEqual(out["qid"], "Q7")
+        ms = [out]
+        em.curated_place_roles(ms, [opening, body], text, "it", qid)
+        self.assertEqual(ms[0]["roles"], [{"role": "burial"}])
+
+    def test_the_opening_is_not_looked_for_at_an_italian_only_printing(self):
+        opening = {"role": "death", "la": "Londínii", "it": "A Londra", "source": "lead", "via": "mr:0101-w"}
+        body = {"role": "burial", "it": "a Londra", "source": "curated"}
+        text = "Ivi, san Nemo, sepolto poi a Londra."
+        s = text.index("a Londra")
+        qid = lambda it: "Q84" if "la" in it else None  # noqa: E731
+        ivi = {"kind": "place", "where": "text", "start": 0, "end": 3, "form": "Ivi", "qid": None}
+        later = {"kind": "place", "where": "text", "start": s, "end": s + 8, "form": "a Londra", "qid": None}
+        ms = [ivi, later]
+        em.curated_place_roles(ms, [opening, body], text, "it", qid)
+        self.assertEqual((ivi["qid"], ivi["roles"], later["qid"], later["roles"]),
+                         ("Q84", [{"role": "death"}], None, [{"role": "burial"}]))
+        auto, _, _ = em.eulogy_mentions(text, [], [opening, body], [], lang="it", place_qid=qid,
+                                        person_qid=lambda n: None)
+        self.assertEqual([(m["start"], m["roles"]) for m in auto], [(0, [{"role": "death"}]), (s, [{"role": "burial"}])])
+
+    def test_a_widened_mark_keeps_a_latin_backed_role_of_its_printing(self):
+        burial = dict(self.PLACE, role="burial")
+        birth = {"role": "birth", "la": "Fictocastri", "it": "A Fittocastro in Fittia", "source": "curated"}
+        text = "A Fittocastro in Fittia, san Nemo."
+        ms = [{"kind": "place", "where": "text", "start": 0, "end": 24, "form": text[:24], "qid": "Q7"}]
+        for items in ([burial, birth], [birth, burial]):
+            ms = [{"kind": "place", "where": "text", "start": 0, "end": 24, "form": text[:24], "qid": "Q7"}]
+            review = em.curated_place_roles(ms, items, text, "it", lambda it: "Q7")
+            self.assertEqual((sorted(r["role"] for r in ms[0]["roles"]), review), (["birth", "burial"], []))
+
+    def test_a_footnote_mark_is_matched_by_its_form(self):
+        a = {"role": "death", "la": "Romæ", "source": "curated", "occurrence": 1}
+        b = {"role": "burial", "la": "Romæ", "source": "curated", "occurrence": 2}
+        note = "Romæ et iterum Romæ."
+        s = note.rindex("Romæ")
+        m = {"kind": "place", "where": {"footnote": 1}, "start": s, "end": s + 4, "check": em.check("Romæ")}
+        out = em.curated_mention(m, [a, b], "la", lambda it: {1: "QA", 2: "QB"}[it["occurrence"]],
+                                 lambda k: None, lambda where: note)
+        self.assertEqual(out["qid"], "QA")
+
+    def test_a_place_filed_under_a_twin_keeps_its_scoped_decision(self):
+        place = dict(self.PLACE, decided_as="mr:0101-own")
+        scoped = {"A Fittocastro in Fittia@mr:0101-own": {"wikidata": "Q9", "status": "reviewed"}}
+        out, _, _ = em.build_edition("it", {"mr:0101-x": "A Fittocastro in Fittia, san Nemo."}, {},
+                                     {"mr:0101-x": [place]}, {}, {}, {}, {}, gazetteer_it=dict(self.PLACES_IT, **scoped))
+        self.assertEqual([m["qid"] for m in out["mr:0101-x"]], ["Q9"])
+
+    def test_not_in_the_latin(self):
+        out, _, counts = self.edition("la", "Fictocastri, sancti Nemonis.")
+        self.assertEqual(out.get("mr:0101-x", []), [])
+        self.assertEqual(counts["expected"][("place", True)], 0)
 
 
 if __name__ == "__main__":

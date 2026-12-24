@@ -207,5 +207,35 @@ class CheckTest(unittest.TestCase):
             self.assertEqual(e["places"][-1]["la"], "Cæsaréæ")
 
 
+class ItalianOnlyTest(unittest.TestCase):
+    """A place printed only in the Italian resolves through the gazetteer's places_it (#310)."""
+    ITEM = {"role": "death", "it": "A Fittocastro", "source": "curated"}
+    PLACES_IT = {"A Fittocastro": {"wikidata": "Q7", "label": "Fittocastro", "country": "IT", "status": "reviewed"}}
+
+    def test_resolved_from_places_it(self):
+        out = rp.apply([entry("mr:0101-a", "IT", lead("Fictópoli"), self.ITEM)], GAZ, {}, self.PLACES_IT)
+        self.assertEqual(out[0]["places"][1], self.ITEM | {"wikidata": "Q7", "label": "Fittocastro", "country": "IT"})
+        self.assertEqual(out[0]["country"], "FR")  # the opening place still decides the country
+
+    def test_a_per_eulogy_override_beside_the_global_entry(self):
+        both = dict(self.PLACES_IT, **{"A Fittocastro@mr:0101-a": dict(self.PLACES_IT["A Fittocastro"], wikidata="Q8")})
+        out = rp.apply([entry("mr:0101-a", "IT", lead("Fictópoli"), self.ITEM)], GAZ, {}, both)
+        self.assertEqual(out[0]["places"][1]["wikidata"], "Q8")
+        stray = dict(self.PLACES_IT, **{"A Fittocastro@mr:0102-b": self.PLACES_IT["A Fittocastro"]})
+        with self.assertRaisesRegex(ValueError, "mr:0102-b"):
+            rp.apply([entry("mr:0101-a", "IT", lead("Fictópoli"), self.ITEM)], GAZ, {}, stray)
+
+    def test_a_scope_without_a_eulogy_is_stray(self):
+        both = dict(self.PLACES_IT, **{"A Fittocastro@": self.PLACES_IT["A Fittocastro"]})
+        with self.assertRaisesRegex(ValueError, "'A Fittocastro@'"):
+            rp.apply([entry("mr:0101-a", "IT", lead("Fictópoli"), self.ITEM)], GAZ, {}, both)
+
+    def test_missing_and_stray_entries_are_errors(self):
+        with self.assertRaisesRegex(ValueError, "no entry in places_it"):
+            rp.apply([entry("mr:0101-a", "IT", lead("Fictópoli"), self.ITEM)], GAZ, {}, {})
+        with self.assertRaisesRegex(ValueError, "no Italian-only place"):
+            rp.apply([entry("mr:0101-a", "IT", lead("Fictópoli"))], GAZ, {}, self.PLACES_IT)
+
+
 if __name__ == "__main__":
     unittest.main()
