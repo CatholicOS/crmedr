@@ -1525,6 +1525,22 @@ class ItalianOnlyPlaceTest(unittest.TestCase):
                          "reasoning": "the curated mentions have no mark for the place A Muro Lucano"}])
         self.assertEqual(ms[0]["roles"], [{"role": "death"}])
 
+    def test_a_widened_mark_takes_an_italian_only_place_only_at_its_printing(self):
+        york = {"role": "burial", "it": "York", "source": "curated", "occurrence_it": 2}
+        latin = {"role": "death", "la": "Neo-Eboráci", "source": "lead"}
+        text = "Sempre a New York, san Nemo, già vescovo di York."
+        m = {"kind": "place", "where": "text", "start": 0, "end": 17, "check": em.check(text[:17])}
+        qid = lambda it: "Q60" if "la" in it else "Q42462"  # noqa: E731
+        out = em.curated_mention(m, [latin, york], "it", qid, lambda k: None, lambda where: text)
+        self.assertEqual(out["qid"], "Q60")  # the second "York" is not inside the opening mark
+
+    def test_a_widened_mark_takes_every_role_of_its_printing(self):
+        death, burial = dict(self.PLACE), dict(self.PLACE, role="burial")
+        text = "A Fittocastro in Fittia, san Nemo."
+        ms = [{"kind": "place", "where": "text", "start": 0, "end": 24, "form": text[:24], "qid": "Q7"}]
+        em.curated_place_roles(ms, [death, burial], text, "it", lambda it: "Q7")
+        self.assertEqual((len(ms), ms[0]["roles"]), (1, [{"role": "death"}, {"role": "burial"}]))
+
     def test_the_sole_latin_place_still_gives_its_role_beside_an_italian_only_place(self):
         latin = {"role": "death", "la": "Romæ", "source": "lead"}
         ms = [{"kind": "place", "where": "text", "start": 0, "end": 5, "form": "Ibidem", "qid": "Q220"}]

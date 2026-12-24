@@ -38,6 +38,7 @@ Standard library only. Reads no private sources.
 import datetime
 import json
 import math
+import os
 import re
 import sys
 from pathlib import Path
@@ -658,7 +659,10 @@ def write_state(repo_root, gazetteer, review, index, not_processed=()):
         sys.exit("invalid gazetteer:\n" + "\n".join(errors))
     data = repo_root / "data"
     places_it = _read_json(data / "gazetteer.json", {}).get("places_it")  # decided by hand: kept as it is
-    (data / "gazetteer.json").write_text(render_json(gazetteer, places_it), encoding="utf-8")
+    # Written whole and then moved into place: an interrupted write leaves the old file, with its places_it.
+    tmp = data / "gazetteer.json.tmp"
+    tmp.write_text(render_json(gazetteer, places_it), encoding="utf-8")
+    os.replace(tmp, data / "gazetteer.json")
     (data / "gazetteer_review.json").write_text(
         json.dumps(review, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     (repo_root / "docs" / "gazetteer-report.md").write_text(

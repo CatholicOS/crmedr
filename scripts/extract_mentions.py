@@ -591,11 +591,18 @@ def curated_mention(m, items, lang, place_qid, person_qid, source):
         form = out["form"]
         item = next((it for it in here if form is not None and it[lang] == form), None)
         if item is None and form is not None:  # a mark widened by a span edit ("A Materdomini in Campania,")
-            item = next((it for it in here if "la" not in it and it[lang] in form), None)
+            src = source(m["where"]) or ""
+            item = next((it for it in here if "la" not in it and _inside(
+                nth_place(src, it[lang], it.get("occurrence_it", 1)), out)), None)
         if item is None and len(latin) == 1:
             item = latin[0]
         out["qid"] = place_qid(item) if item else None
     return out
+
+
+def _inside(span, mark):
+    """Whether `span` (start, end), when found, lies within the mark's span."""
+    return bool(span) and mark["start"] <= span[0] and span[1] <= mark["end"]
 
 
 def curated_place_roles(ms, items, text, lang, place_qid=lambda item: None):
@@ -623,8 +630,7 @@ def curated_place_roles(ms, items, text, lang, place_qid=lambda item: None):
             span = nth_place(text, form, item.get("occurrence" if lang == "la" else "occurrence_it", 1))
             m = next((m for m in marks if span == (m["start"], m["end"])), None)
             if m is None and span and "la" not in item:  # its mark widened by a span edit, linked to it
-                m = next((m for m in marks if "roles" not in m and m.get("qid") == place_qid(item)
-                          and m["start"] <= span[0] and span[1] <= m["end"]), None)
+                m = next((m for m in marks if m.get("qid") == place_qid(item) and _inside(span, m)), None)
         if m is not None:
             m.setdefault("roles", []).append(role_of(item))
         elif item["source"] != "lead":

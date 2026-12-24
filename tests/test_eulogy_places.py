@@ -43,29 +43,14 @@ class EulogyPlaces(unittest.TestCase):
 
 
 class ItalianOnly(unittest.TestCase):
-    def test_resolved_by_places_it(self):
-        places = {"places": {"mr:0101-x": [{"role": "death", "it": "A Fittocastro", "source": "curated"}]}}
-        g = {"places": {}, "places_it": {"A Fittocastro": {"wikidata": "Q7", "label": "Fittocastro"}}}
-        self.assertEqual(ep.eulogy_places(places, g)["mr:0101-x"],
-                         [{"role": "death", "it": "A Fittocastro", "qid": "Q7", "label": "Fittocastro"}])
-
-    def test_the_latin_printing_is_kept_for_the_same_item(self):
+    def test_left_out(self):
+        """The research these places feed reads the Latin: a place printed only in the Italian is left out."""
         places = {"places": {"mr:0101-x": [{"role": "death", "it": "A Fittocastro", "source": "curated"},
-                                           {"role": "death", "la": "Fictocastri", "source": "lead"}]}}
-        g = {"places": {"Fictocastri": {"wikidata": "Q7", "label": "Fittocastro"}},
+                                           {"role": "birth", "la": "Fictópoli", "source": "curated"}]}}
+        g = {"places": {"Fictópoli": {"wikidata": "Q1", "label": "F"}},
              "places_it": {"A Fittocastro": {"wikidata": "Q7", "label": "Fittocastro"}}}
         self.assertEqual(ep.eulogy_places(places, g)["mr:0101-x"],
-                         [{"role": "death", "la": "Fictocastri", "qid": "Q7", "label": "Fittocastro"}])
-
-    def test_a_promoted_row_takes_its_latin_position(self):
-        places = {"places": {"mr:0101-x": [{"role": "death", "it": "A Fittocastro", "source": "curated"},
-                                           {"role": "death", "la": "Alibi", "source": "curated"},
-                                           {"role": "death", "la": "Fictocastri", "source": "curated"}]}}
-        g = {"places": {"Fictocastri": {"wikidata": "Q1"}, "Alibi": {"wikidata": "Q2"}},
-             "places_it": {"A Fittocastro": {"wikidata": "Q1"}}}
-        self.assertEqual([(p["la"], p["qid"]) for p in ep.eulogy_places(places, g)["mr:0101-x"]],
-                         [("Alibi", "Q2"), ("Fictocastri", "Q1")])
-
+                         [{"role": "birth", "la": "Fictópoli", "qid": "Q1", "label": "F"}])
 
 if __name__ == "__main__":
     unittest.main()
