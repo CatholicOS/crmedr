@@ -884,10 +884,13 @@ class MainTest(unittest.TestCase):
     def test_each_kind_is_filed_apart(self):
         # The twin names persons of its own but no place: the current eulogy's place is filed under it.
         entries = [{"id": "mr:0101-a", "same_eulogy": ["mr:0614-b"]}]
-        places, persons, twins, person_twins = em.file_under_twins(entries, {"mr:0614-b": "x"}, {"mr:0101-a": [1]},
+        place = {"role": "death", "la": "Fictópoli", "source": "lead"}
+        places, persons, twins, person_twins = em.file_under_twins(entries, {"mr:0614-b": "x"}, {"mr:0101-a": [place]},
                                                                    {"mr:0101-a": [3], "mr:0614-b": [4]})
+        # The place keeps the ID its gazetteer decision is scoped to.
         self.assertEqual((twins, places, persons),
-                         ({"mr:0101-a": "mr:0614-b"}, {"mr:0614-b": [1]}, {"mr:0101-a": [3], "mr:0614-b": [4]}))
+                         ({"mr:0101-a": "mr:0614-b"}, {"mr:0614-b": [place | {"decided_as": "mr:0101-a"}]},
+                          {"mr:0101-a": [3], "mr:0614-b": [4]}))
         # Only the place moved: the person decisions and the Latin marks stay with the current eulogy.
         self.assertEqual(person_twins, {})
 
@@ -1490,6 +1493,13 @@ class ItalianOnlyPlaceTest(unittest.TestCase):
         out = em.curated_mention(m, [latin, self.PLACE], "la", lambda it: {"Romæ": "Q220"}.get(it.get("la")),
                                  lambda k: None, lambda where: "Ibídem, sancti Nemonis.")
         self.assertEqual(out["qid"], "Q220")
+
+    def test_a_place_filed_under_a_twin_keeps_its_scoped_decision(self):
+        place = dict(self.PLACE, decided_as="mr:0101-own")
+        scoped = {"A Fittocastro in Fittia@mr:0101-own": {"wikidata": "Q9", "status": "reviewed"}}
+        out, _, _ = em.build_edition("it", {"mr:0101-x": "A Fittocastro in Fittia, san Nemo."}, {},
+                                     {"mr:0101-x": [place]}, {}, {}, {}, {}, gazetteer_it=dict(self.PLACES_IT, **scoped))
+        self.assertEqual([m["qid"] for m in out["mr:0101-x"]], ["Q9"])
 
     def test_not_in_the_latin(self):
         out, _, counts = self.edition("la", "Fictocastri, sancti Nemonis.")

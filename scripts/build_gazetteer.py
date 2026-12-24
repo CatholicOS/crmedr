@@ -331,7 +331,7 @@ def _countries_problems(e):
     """A place in several countries (Frisia: NL and DE): reviewed, country null, and two or more
     distinct ISO codes, each as COUNTRY_CONVENTIONS writes it."""
     countries = e["countries"]
-    if e.get("status") not in DECIDED_BY_HAND or e.get("country") is not None:
+    if e.get("status") not in DECIDED_BY_HAND or "country" not in e or e["country"] is not None:
         return ["countries needs status reviewed or jev, and country null"]
     if not isinstance(countries, list) or len(countries) < 2 or not all(isinstance(c, str) for c in countries):
         return [f"countries {countries!r} is not a list of two or more codes (one country goes in country)"]

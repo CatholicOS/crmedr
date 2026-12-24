@@ -1611,6 +1611,12 @@ class PlacesItTest(unittest.TestCase):
         self.assertEqual(bg.validate_places_it(ok, self.PLACES), [])
         self.assertTrue(all("places_it" in e for e in bg.validate_places_it(no_label, self.PLACES)))
 
+    def test_countries_need_a_null_country(self):
+        no_country = {"A Fittocastro": {"wikidata": "Q7", "label": "F", "countries": ["NL", "DE"], "status": "reviewed"}}
+        self.assertTrue(any("country null" in e for e in bg.validate_places_it(no_country, self.PLACES)))
+        ok = {"A Fittocastro": dict(no_country["A Fittocastro"], country=None)}
+        self.assertEqual(bg.validate_places_it(ok, self.PLACES), [])
+
     def test_rendered_after_places(self):
         out = json.loads(bg.render_json({}, {"A Fittocastro": self.ENTRY}))
         self.assertEqual(list(out), ["$comment", "statuses", "places", "places_it"])

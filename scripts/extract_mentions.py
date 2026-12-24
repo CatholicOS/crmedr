@@ -806,7 +806,8 @@ def build_edition(lang, texts, notes, places, persons, gazetteer, person_items, 
 
     for mrid in sorted(set(places) | set(persons) | set(curated)):
         def place_qid(item, mrid=mrid):
-            return (item_entry(gazetteer, gazetteer_it, item, mrid) or {}).get("wikidata")
+            # A place filed under a twin is decided under its own eulogy's ID (file_under_twins).
+            return (item_entry(gazetteer, gazetteer_it, item, item.get("decided_as", mrid)) or {}).get("wikidata")
 
         items, everyone = places.get(mrid, []), persons.get(mrid, [])
         names = [p for p in everyone if p.get("role") != "mentioned"]  # the mentioned: by their marks
@@ -1095,7 +1096,9 @@ def file_under_twins(entries, texts, places, persons):
             continue
         for by_id in (places, persons):
             if mrid in by_id and twin not in by_id:
-                by_id[twin] = by_id.pop(mrid)
+                moved = by_id.pop(mrid)
+                # A place keeps the ID its gazetteer decision is scoped to ("phrase@ID"), not the twin's.
+                by_id[twin] = [dict(it, decided_as=it.get("decided_as", mrid)) for it in moved] if by_id is places else moved
                 twins[mrid] = twin
                 if by_id is persons:
                     person_twins[mrid] = twin
