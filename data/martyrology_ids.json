@@ -95079,6 +95079,11 @@
         "year": 1997,
         "basis": "death",
         "source": "wikidata"
+      },
+      "edition_notes": {
+        "martyrologium_romanum_2004": "Error: \"ex Epíro nata\": she was born in Skopje (ancient Scupi, in Dardania; now North Macedonia), which was never part of Epirus. The Holy See's biography for her beatification (2003) and the booklet of her canonization (2016) both give Skopje. The Italian (CEI) edition reads \"nata in Albania\", taking Epirus for Albania: her family was Albanian, but she was not born there.",
+        "martyrologium_romanum_2004_it_IT": "Error: \"nata in Albania\": she was born in Skopje (now North Macedonia), not in Albania; her family was Albanian. The Latin has \"ex Epíro nata\" (born in Epirus), which is no closer: Skopje was never part of Epirus.",
+        "martyrologium_romanum_2004_en_unofficial": "Error: \"born in Epirus\": she was born in Skopje (ancient Scupi, in Dardania; now North Macedonia), which was never part of Epirus. The Latin has \"ex Epíro nata\"; the Italian (CEI) edition reads \"nata in Albania\"."
       }
     },
     {

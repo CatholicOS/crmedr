@@ -2266,6 +2266,26 @@ EDITION_NOTES = {
         )
         for edition in (EDITION_LA, EDITION_IT)
     },
+    # St Teresa of Calcutta: the Latin and the English have her born in Epirus, the CEI in Albania.
+    "mr:0905-teresia-calcuttae": {
+        EDITION_LA: (
+            "Error: \"ex Epíro nata\": she was born in Skopje (ancient Scupi, in Dardania; now "
+            "North Macedonia), which was never part of Epirus. The Holy See's biography for her "
+            "beatification (2003) and the booklet of her canonization (2016) both give Skopje. The "
+            "Italian (CEI) edition reads \"nata in Albania\", taking Epirus for Albania: her family "
+            "was Albanian, but she was not born there."
+        ),
+        EDITION_IT: (
+            "Error: \"nata in Albania\": she was born in Skopje (now North Macedonia), not in "
+            "Albania; her family was Albanian. The Latin has \"ex Epíro nata\" (born in Epirus), "
+            "which is no closer: Skopje was never part of Epirus."
+        ),
+        EDITION_EN: (
+            "Error: \"born in Epirus\": she was born in Skopje (ancient Scupi, in Dardania; now "
+            "North Macedonia), which was never part of Epirus. The Latin has \"ex Epíro nata\"; the "
+            "Italian (CEI) edition reads \"nata in Albania\"."
+        ),
+    },
     # Printed in the Latin and the English, not in the CEI (PRINT_ONLY_ENTRIES): the Latin
     # commemorates the bishop twice, and the CEI keeps only the 14 May eulogy.
     "mr:0104-abrunculus-lingonensis": {
