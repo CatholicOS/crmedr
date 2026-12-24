@@ -592,10 +592,13 @@ def curated_mention(m, items, lang, place_qid, person_qid, source):
         # A body place whose selected printing is this mark, then any place printed as it, then an
         # Italian-only place printed inside a mark widened by a span edit ("A Materdomini in Campania,").
         occurrence = "occurrence" if lang == "la" else "occurrence_it"
-        printing = {id(it): nth_place(src, it[lang], it.get(occurrence, 1)) for it in here if it["source"] != "lead"}
+        # The occurrences count in the eulogy's text: a footnote mark is matched by its form.
+        printing = {id(it): nth_place(src, it[lang], it.get(occurrence, 1)) for it in here
+                    if it["source"] != "lead"} if m["where"] == "text" else {}
+        # An Italian-only place is taken at its own printing only: it has no earlier QID to keep by form.
         item = None if form is None else (
             next((it for it in here if printing.get(id(it)) == (out["start"], out["end"])), None)
-            or next((it for it in here if it[lang] == form), None)
+            or next((it for it in here if it[lang] == form and ("la" in it or m["where"] != "text")), None)
             or next((it for it in here if "la" not in it and _inside(printing.get(id(it)), out)), None))
         if item is None and len(latin) == 1:
             item = latin[0]
@@ -619,6 +622,15 @@ def curated_place_roles(ms, items, text, lang, place_qid=lambda item: None):
     marks = [m for m in ms if m["kind"] == "place" and m["where"] == "text"]
     for m in marks:
         m.pop("roles", None)
+    occurrence = "occurrence" if lang == "la" else "occurrence_it"
+    # The selected printing of each body place: a mark on one belongs to that place, and a fallback gives it
+    # no other place's role, resolved or not.
+    printings = {id(it): nth_place(text, it[lang], it.get(occurrence, 1)) for it in items
+                 if it.get(lang) and it["source"] != "lead"}
+
+    def owned_by_another(m, item):
+        return any(_inside(span, m) for i, span in printings.items() if i != id(item))
+
     for item in items:
         form = item.get(lang)
         if not form:
@@ -630,7 +642,7 @@ def curated_place_roles(ms, items, text, lang, place_qid=lambda item: None):
                 m["qid"] = place_qid(item)  # a back reference ("Ivi") names no form its mention could be matched by
             # Else a mark printed as it, not one another place's decision owns (a body place printed alike).
             m = m or next((m for m in marks if m["form"] == form and "roles" not in m
-                           and m.get("qid") in (None, place_qid(item))), None)
+                           and m.get("qid") in (None, place_qid(item)) and not owned_by_another(m, item)), None)
         else:
             span = nth_place(text, form, item.get("occurrence" if lang == "la" else "occurrence_it", 1))
             m = next((m for m in marks if span == (m["start"], m["end"])), None)
@@ -662,7 +674,7 @@ def curated_place_roles(ms, items, text, lang, place_qid=lambda item: None):
     latin = [it for it in items if "la" in it]
     if len(latin) == 1:
         for m in marks:
-            if "roles" not in m:
+            if "roles" not in m and m.get("qid") in (None, place_qid(latin[0])) and not owned_by_another(m, latin[0]):
                 m["roles"] = [role_of(latin[0])]
     return review
 
