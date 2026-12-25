@@ -96,6 +96,8 @@ class PersonIdTest(unittest.TestCase):
                          "ioanna-sailland-d-espinatz")
         self.assertEqual(person_slug({"name": "Petrus Hong Pyŏng-ju", "where": "text"}), "petrus-hong-pyong-ju")
         self.assertEqual(person_slug({"name": "Cæcilia", "where": "text"}), "caecilia")
+        self.assertEqual(person_slug({"name": "Anna Kukołowicz", "where": "text"}), "anna-kukolowicz")
+        self.assertEqual(person_slug({"name": "Łucja Đurić", "where": "text"}), "lucja-duric")
         self.assertEqual(person_id("mr:0212-martyres-abitinenses", {"name": "Felix", "n": 3, "where": "text"}),
                          "mr:0212-martyres-abitinenses/felix-3")
 
