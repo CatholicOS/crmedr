@@ -86,6 +86,24 @@ def person_key(p):
     return name if n == 1 else f"{name}#{n}"
 
 
+def person_slug(p):
+    """The person's part of their ID: the Latin name folded to ASCII (accents dropped, æ as ae, œ as oe),
+    lowercase, each run of other characters (a space, a hyphen, an apostrophe) one hyphen; then "-n" for
+    the nth person of a name the eulogy repeats (n from 2). "Saturninus iunior" -> "saturninus-iunior",
+    the second Felix -> "felix-2", "Ioanna Sailland d’Espinatz" -> "ioanna-sailland-d-espinatz"."""
+    slug = "-".join(re.findall(r"[a-z0-9]+", fold(p["name"])))
+    n = p.get("n")
+    return slug if n in (None, 1) else f"{slug}-{n}"
+
+
+def person_id(mrid, p):
+    """A person's ID: their eulogy's ID, "/", and their slug (person_slug), e.g.
+    mr:0212-martyres-abitinenses/felix-2. It names the same person in every edition, since the Italian
+    marks carry the Latin name and n; the reader's link /e/<person ID> opens the eulogy with the
+    person's marks highlighted."""
+    return f"{mrid}/{person_slug(p)}"
+
+
 def valid_where(where):
     """A mention's `where`: "text", or {"footnote": n} with n an integer from 1."""
     if where == "text":
