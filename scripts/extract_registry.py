@@ -2266,6 +2266,23 @@ EDITION_NOTES = {
         )
         for edition in (EDITION_LA, EDITION_IT)
     },
+    # Bl. François Migoret-Lamberdière (Martyrs of Laval): the Latin and the CEI footnotes print
+    # "Lambardière"; Angot's dictionary of the Mayenne has "Migoret-Lamberdière" for the family.
+    "mr:0121-ioannes-baptista-turpin-du-cormier-et-socii": {
+        edition: (
+            f"Name: footnote 1 prints \"{printed}\". The historical form of the surname is "
+            "Migoret-Lamberdière: so A. Angot, Dictionnaire historique, topographique et biographique "
+            "de la Mayenne III, s.v. \"Migoret-Lamberdière\", for his family of Lassay and four of its "
+            "members (François, born at Lassay on 28 August 1727, curé of Rennes-en-Grenouilles); so "
+            "also the diocese of Laval. The Roman documents vary: the brief of beatification (19 June "
+            "1955) has \"Franciscus Migoret Lambeardière\" (AAS 47 (1955) p. 448; also its index), the "
+            "decrees on the martyrdom and de tuto have \"Franciscus Migoret\" alone (pp. 465, 469), and "
+            "the draft of the Martyrology in Notitiae 276-277 (1989) has \"Migoret Lambardière\". The "
+            "baptismal register has not been checked."
+        )
+        for edition, printed in ((EDITION_LA, "Franciscus Migoret Lambardière"),
+                                 (EDITION_IT, "Francesco Migoret Lambardière"))
+    },
     # St Teresa of Calcutta: the Latin and the English have her born in Epirus, the CEI in Albania.
     "mr:0905-teresia-calcuttae": {
         EDITION_LA: (
