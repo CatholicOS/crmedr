@@ -81,3 +81,50 @@ class WithMentionedTest(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class PersonIdTest(unittest.TestCase):
+    """A person's ID: the eulogy's ID, "/", the folded name, "-n" for the nth of a repeated name."""
+
+    def test_the_slug_folds_the_name_and_numbers_a_repeat(self):
+        from persons_text import person_id, person_slug
+        self.assertEqual(person_slug({"name": "Felix", "where": "text"}), "felix")
+        self.assertEqual(person_slug({"name": "Felix", "n": 2, "where": {"footnote": 1}}), "felix-2")
+        self.assertEqual(person_slug({"name": "Felix", "n": None, "where": "text"}), "felix")
+        self.assertEqual(person_slug({"name": "Saturninus iunior", "where": "text"}), "saturninus-iunior")
+        self.assertEqual(person_slug({"name": "Ioanna Sailland d’Espinatz", "where": "text"}),
+                         "ioanna-sailland-d-espinatz")
+        self.assertEqual(person_slug({"name": "Petrus Hong Pyŏng-ju", "where": "text"}), "petrus-hong-pyong-ju")
+        self.assertEqual(person_slug({"name": "Cæcilia", "where": "text"}), "caecilia")
+        self.assertEqual(person_slug({"name": "Anna Kukołowicz", "where": "text"}), "anna-kukolowicz")
+        self.assertEqual(person_slug({"name": "Łucja Đurić", "where": "text"}), "lucja-duric")
+        self.assertEqual(person_id("mr:0212-martyres-abitinenses", {"name": "Felix", "n": 3, "where": "text"}),
+                         "mr:0212-martyres-abitinenses/felix-3")
+
+    def test_the_ids_are_written_first(self):
+        import json
+        from extract_persons import render_json
+        doc = json.loads(render_json({"mr:x": [{"name": "Felix", "where": "text"},
+                                               {"name": "Felix", "n": 2, "where": {"footnote": 1}}]}))
+        persons = doc["editions"]["martyrologium_romanum_2004"]["mr:x"]
+        self.assertEqual([list(p)[0] for p in persons], ["id", "id"])
+        self.assertEqual([p["id"] for p in persons], ["mr:x/felix", "mr:x/felix-2"])
+
+    def test_two_persons_with_one_id_are_an_error(self):
+        from extract_persons import validate
+        persons = {"mr:x": [{"name": "Ioannes Baptista", "where": "text"},
+                            {"name": "Ioannes-Baptista", "n": 2, "where": "text"},
+                            {"name": "Ioannes Baptista", "n": 2, "where": "text"}]}
+        errors = validate(persons, {}, {"mr:x"})
+        self.assertTrue(any("two persons have the person ID mr:x/ioannes-baptista-2" in e for e in errors), errors)
+
+    def test_the_committed_ids_are_unique_and_rebuilt(self):
+        import json
+        from persons_text import person_id
+        doc = json.loads((Path(__file__).resolve().parent.parent / "data" / "persons.json").read_text(encoding="utf-8"))
+        seen = set()
+        for mrid, persons in doc["editions"]["martyrologium_romanum_2004"].items():
+            for p in persons:
+                self.assertEqual(p["id"], person_id(mrid, p))
+                self.assertNotIn(p["id"], seen)
+                seen.add(p["id"])

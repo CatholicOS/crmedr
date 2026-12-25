@@ -81,6 +81,7 @@ per eulogy and name: a bare *Ioannes* is a different person in every eulogy.
 ```
 
 - Eulogies in print order (month, day, entry); persons in the order printed, the text first.
+- Each person carries an `id` (added 2026-12-25): the eulogy's ID, `/`, the name folded to ASCII (accents dropped, æ as ae, œ as oe, a stroke letter transliterated: ł as l, đ and ð as d), lowercase, each run of other characters one hyphen, and `-n` for the nth person of a repeated name: `mr:0212-martyres-abitinenses/felix-2`. It is unique in the file, built by `persons_text.person_id`; martyrology-frontend#300 adds the reader's link `/e/<person ID>`; external databases (Cathopedia) record it to tell apart persons of one name.
 - `where.footnote` is the footnote's 1-based position among the eulogy's footnotes, as the
   frontend numbers its anchors (`fn-<edition>-<id>-<n>`).
 - Current IDs only. A eulogy that names no one (a feast of the Lord, an anonymous group) has
