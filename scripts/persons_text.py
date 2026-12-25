@@ -104,9 +104,13 @@ def person_slug(p):
 
 def person_id(mrid, p):
     """A person's ID: their eulogy's ID, "/", and their slug (person_slug), e.g.
-    mr:0212-martyres-abitinenses/felix-2. It names the same person in every edition, since the Italian
-    marks carry the Latin name and n. martyrology-frontend#300 adds the reader's link /e/<person ID>,
-    to open the eulogy with the person's marks highlighted."""
+    mr:0212-martyres-abitinenses/felix-2. It follows the eulogy's ID: within a eulogy it names the same
+    person in every edition, since the Italian marks carry the Latin name and n, but a eulogy an edition
+    prints on another day (a same_eulogy twin) has its own ID, so its persons have IDs of their own there.
+    Other databases (Cathopedia) record it, so a curated change that renames or renumbers a person moves
+    their ID: say so in the change, so the records can be reconciled by their Wikidata items.
+    martyrology-frontend#300 adds the reader's link /e/<person ID>, to open the eulogy with the person's
+    marks highlighted."""
     return f"{mrid}/{person_slug(p)}"
 
 

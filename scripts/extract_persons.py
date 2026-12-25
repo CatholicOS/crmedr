@@ -293,7 +293,9 @@ def validate(persons_by_id, footnotes_by_id, current_ids):
                 errors.append(f"{mrid}: {p['name']!r} folds to no letters, so it has no person ID")
         slugs = [person_slug(p) for p in persons]
         for slug in sorted({s for s in slugs if slugs.count(s) > 1}):
-            errors.append(f"{mrid}: two persons have the person ID {mrid}/{slug}: give one of them n")
+            errors.append(f"{mrid}: two persons have the person ID {mrid}/{slug}: give one of them n if "
+                          "they share a name; names that differ only by accents or a stroke letter (Ł, L) "
+                          "fold alike and cannot be numbered apart, so one must be spelled otherwise")
         for key, ns in numbered.items():
             if sorted(ns) != list(range(1, len(ns) + 1)):
                 errors.append(f"{mrid}: the persons named {key!r} are numbered {sorted(ns)}, not 1, 2, 3…")
