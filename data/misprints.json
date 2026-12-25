@@ -87,6 +87,14 @@
       "verified": "print (the PDF of the translation prints it so)"
     },
     {
+      "id": "mr:0620-franciscus-pacheco-et-socii",
+      "edition": "martyrologium_romanum_2004_it_IT",
+      "footnote": 1,
+      "printed": "Sadmatsu",
+      "intended": "Sadamatsu",
+      "verified": "page image and text layer (p. 483, footnote 17; the Latin print has Sadamatsu)"
+    },
+    {
       "id": "mr:0630-vincentius-do-yen",
       "edition": "martyrologium_romanum_2004_en_unofficial",
       "printed": "Hdi Duding",
@@ -99,6 +107,21 @@
       "printed": "un Inghilterra",
       "intended": "in Inghilterra",
       "verified": "print"
+    },
+    {
+      "id": "mr:0710-emmanuel-ruiz-et-socii",
+      "edition": "martyrologium_romanum_2004_it_IT",
+      "footnote": 1,
+      "printed": "Pinzao",
+      "intended": "Pinazo",
+      "verified": "page image and text layer (p. 533, footnote 21; the Latin print has Pinazo)"
+    },
+    {
+      "id": "mr:0726-eduardus-thwing-et-robertus-nutter",
+      "edition": "martyrologium_romanum_2004_it_IT",
+      "printed": "Twing",
+      "intended": "Thwing",
+      "verified": "page image and text layer (p. 579; the Latin print has Thwing)"
     },
     {
       "id": "mr:0801-adelheidis-mardosewicz-et-socii",
@@ -114,6 +137,29 @@
       "printed": "Inghiltera",
       "intended": "Inghilterra",
       "verified": "print"
+    },
+    {
+      "id": "mr:0901-petrus-rivera-et-socii",
+      "edition": "martyrologium_romanum_2004_it_IT",
+      "printed": "Múñoz",
+      "intended": "Muñoz",
+      "verified": "page image and text layer (p. 689; the Latin print has Muñoz)"
+    },
+    {
+      "id": "mr:0902-ioannes-maria-du-lau-et-socii",
+      "edition": "martyrologium_romanum_2004_it_IT",
+      "footnote": 1,
+      "printed": "Lejardiniere",
+      "intended": "Lejardinier",
+      "verified": "page image and text layer (p. 691, footnote 43; the Latin print has Lejardinier)"
+    },
+    {
+      "id": "mr:0902-ioannes-maria-du-lau-et-socii",
+      "edition": "martyrologium_romanum_2004_it_IT",
+      "footnote": 1,
+      "printed": "Lemeunierre",
+      "intended": "Lemeunier",
+      "verified": "page image and text layer (p. 691, footnote 43; the Latin print has Lemeunier)"
     },
     {
       "id": "mr:0905-teresia-calcuttae",

@@ -281,6 +281,7 @@ class MisprintTest(unittest.TestCase):
                           "e maria", "compagn", "Gonhxa",
                           "nell’odiena", "un Inghilterra", "Inghiltera", "vicno", "prospicente",
                           "Bellrreguart", "monastériii", "Emillia", "Subícolo",
+                          "Sadmatsu", "Pinzao", "Twing", "Múñoz", "Lejardiniere", "Lemeunierre",
                           "BalĐinucci", "Bdu N9", "EaSaint", "EuchariSaint", "FerĐinand", "Hdi Duding", "ReaĐing", "Vil", "accorĐing", "beheaĐing", "builĐings", "carĐinals", "defenĐing", "founĐing", "kinson", "leaSaint", "outstanĐing", "preceĐing", "prieSaint", "reaĐing", "rebuilĐing", "shedĐing", "spreaĐing", "tala"})
 
 
