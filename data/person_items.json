@@ -14170,7 +14170,9 @@
       },
       "Plechelmus": {
         "wikidata": "Q3392202",
-        "status": "reviewed"
+        "status": "reviewed",
+        "decided": "research",
+        "note": "Plechelm, commemorated in his own eulogy (15 July); here only named as Wiro's companion in evangelizing the region (curator, 2026-12-27)."
       },
       "Wiro": {
         "wikidata": "Q1268108",
@@ -15338,7 +15340,9 @@
       },
       "Callistus": {
         "wikidata": "Q122376",
-        "status": "reviewed"
+        "status": "reviewed",
+        "decided": "research",
+        "note": "Pope Callistus I, commemorated in his own eulogy (14 October); here only named as Urbanus's predecessor (curator, 2026-12-27)."
       }
     },
     "mr:0519-verena-butler": {
@@ -43476,7 +43480,9 @@
     "mr:1129-iacobus-sarugensis": {
       "Ephraem": {
         "wikidata": "Q200608",
-        "status": "reviewed"
+        "status": "reviewed",
+        "decided": "research",
+        "note": "Ephrem the Syrian, commemorated in his own eulogy (9 June); here only named as a doctor honoured with Jacob (curator, 2026-12-27)."
       },
       "Iacobus": {
         "wikidata": "Q947711",

@@ -57462,7 +57462,11 @@
           "end": 89,
           "check": "5ec26f7b",
           "name": "Plechelmus",
-          "qid": "Q3392202"
+          "qid": "Q3392202",
+          "role": "mentioned",
+          "commemorated_in": [
+            "mr:0715-plechelmus-ruraemundae"
+          ]
         },
         {
           "kind": "person",
@@ -62169,7 +62173,11 @@
           "end": 89,
           "check": "856ff1dc",
           "name": "Callistus",
-          "qid": "Q122376"
+          "qid": "Q122376",
+          "role": "mentioned",
+          "commemorated_in": [
+            "mr:1014-callistus-i"
+          ]
         }
       ],
       "mr:0519-verena-butler": [
@@ -155776,8 +155784,7 @@
           "qid": "Q200608",
           "role": "mentioned",
           "commemorated_in": [
-            "mr:0609-ephraem-nisibi",
-            "mr:1129-iacobus-sarugensis"
+            "mr:0609-ephraem-nisibi"
           ]
         }
       ],
@@ -172626,7 +172633,11 @@
           "end": 165,
           "check": "c7fd1125",
           "name": "Ephraem",
-          "qid": "Q200608"
+          "qid": "Q200608",
+          "role": "mentioned",
+          "commemorated_in": [
+            "mr:0609-ephraem-nisibi"
+          ]
         },
         {
           "kind": "place",
@@ -181446,7 +181457,6 @@
           "qid": "Q122376",
           "role": "mentioned",
           "commemorated_in": [
-            "mr:0519-urbanus-i",
             "mr:1014-callistus-i"
           ]
         }
@@ -242424,7 +242434,11 @@
           "end": 133,
           "check": "8ebdbeb7",
           "name": "Plechelmus",
-          "qid": "Q3392202"
+          "qid": "Q3392202",
+          "role": "mentioned",
+          "commemorated_in": [
+            "mr:0715-plechelmus-ruraemundae"
+          ]
         },
         {
           "kind": "person",
@@ -247126,7 +247140,11 @@
           "end": 107,
           "check": "cc423fd8",
           "name": "Callistus",
-          "qid": "Q122376"
+          "qid": "Q122376",
+          "role": "mentioned",
+          "commemorated_in": [
+            "mr:1014-callistus-i"
+          ]
         }
       ],
       "mr:0519-verena-butler": [
@@ -340668,8 +340686,7 @@
           "qid": "Q200608",
           "role": "mentioned",
           "commemorated_in": [
-            "mr:0609-ephraem-nisibi",
-            "mr:1129-iacobus-sarugensis"
+            "mr:0609-ephraem-nisibi"
           ]
         }
       ],
@@ -357557,7 +357574,11 @@
           "end": 216,
           "check": "b574c072",
           "name": "Ephraem",
-          "qid": "Q200608"
+          "qid": "Q200608",
+          "role": "mentioned",
+          "commemorated_in": [
+            "mr:0609-ephraem-nisibi"
+          ]
         }
       ],
       "mr:1129-illuminata-tuderti": [

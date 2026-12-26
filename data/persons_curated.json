@@ -2112,11 +2112,6 @@
       "where": "text"
     },
     {
-      "name": "Plechelmus",
-      "where": "text",
-      "it": "Plechelmo"
-    },
-    {
       "name": "Otgerus",
       "where": "text",
       "it": "Odgero"
@@ -2217,11 +2212,6 @@
     {
       "name": "Urbanus I",
       "where": "text"
-    },
-    {
-      "name": "Callistus",
-      "where": "text",
-      "it": "Callisto"
     }
   ],
   "mr:0523-lucius-et-socii": [
@@ -10036,11 +10026,6 @@
     {
       "name": "Iacobus",
       "where": "text"
-    },
-    {
-      "name": "Ephraem",
-      "where": "text",
-      "it": "Efrem"
     }
   ],
   "mr:1201-edmundus-campion-et-socii": [
