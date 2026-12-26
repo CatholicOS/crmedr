@@ -8341,7 +8341,7 @@
           "end": 138,
           "check": "549bbafb",
           "name": "Polycarpus",
-          "qid": null
+          "qid": "Q192371"
         }
       ],
       "mr:0119-ioannes-ravennae": [
@@ -10187,7 +10187,7 @@
           "end": 154,
           "check": "6ea2d0eb",
           "name": "Vincentius",
-          "qid": null
+          "qid": "Q318974"
         },
         {
           "kind": "place",
@@ -25078,6 +25078,7 @@
           "qid": "Q192371",
           "role": "mentioned",
           "commemorated_in": [
+            "mr:0119-germanicus-smyrnae",
             "mr:0223-polycarpus-smyrnae"
           ]
         }
@@ -48458,6 +48459,7 @@
           "qid": "Q192371",
           "role": "mentioned",
           "commemorated_in": [
+            "mr:0119-germanicus-smyrnae",
             "mr:0223-polycarpus-smyrnae"
           ]
         }
@@ -81021,6 +81023,7 @@
           "qid": "Q192371",
           "role": "mentioned",
           "commemorated_in": [
+            "mr:0119-germanicus-smyrnae",
             "mr:0223-polycarpus-smyrnae"
           ]
         },
@@ -150598,6 +150601,7 @@
           "qid": "Q192371",
           "role": "mentioned",
           "commemorated_in": [
+            "mr:0119-germanicus-smyrnae",
             "mr:0223-polycarpus-smyrnae"
           ]
         },
@@ -193461,7 +193465,7 @@
           "end": 173,
           "check": "4a895da9",
           "name": "Polycarpus",
-          "qid": null
+          "qid": "Q192371"
         }
       ],
       "mr:0119-ioannes-ravennae": [
@@ -195320,7 +195324,7 @@
           "end": 150,
           "check": "5c2fade3",
           "name": "Vincentius",
-          "qid": null
+          "qid": "Q318974"
         }
       ],
       "mr:0122-vincentius-caesaraugustanus": [
@@ -210096,6 +210100,7 @@
           "qid": "Q192371",
           "role": "mentioned",
           "commemorated_in": [
+            "mr:0119-germanicus-smyrnae",
             "mr:0223-polycarpus-smyrnae"
           ]
         }
@@ -233422,6 +233427,7 @@
           "qid": "Q192371",
           "role": "mentioned",
           "commemorated_in": [
+            "mr:0119-germanicus-smyrnae",
             "mr:0223-polycarpus-smyrnae"
           ]
         }
@@ -265923,6 +265929,7 @@
           "qid": "Q192371",
           "role": "mentioned",
           "commemorated_in": [
+            "mr:0119-germanicus-smyrnae",
             "mr:0223-polycarpus-smyrnae"
           ]
         },
@@ -335462,6 +335469,7 @@
           "qid": "Q192371",
           "role": "mentioned",
           "commemorated_in": [
+            "mr:0119-germanicus-smyrnae",
             "mr:0223-polycarpus-smyrnae"
           ]
         },
