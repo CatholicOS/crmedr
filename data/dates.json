@@ -1156,7 +1156,8 @@
    "source": "wikidata"
   },
   "mr:0119-germanicus-smyrnae": {
-   "year": 156,
+   "from": 155,
+   "to": 156,
    "basis": "death",
    "source": "wikidata"
   },
@@ -1381,7 +1382,9 @@
    "source": "wikidata"
   },
   "mr:0122-valerius-caesaraugustanus": {
-   "year": 315,
+   "from": 304,
+   "to": 315,
+   "circa": true,
    "source": "wikidata"
   },
   "mr:0122-vincentius-caesaraugustanus": {
