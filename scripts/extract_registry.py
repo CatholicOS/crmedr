@@ -2266,6 +2266,29 @@ EDITION_NOTES = {
         )
         for edition in (EDITION_LA, EDITION_IT)
     },
+    # Martyrs of Laval: the Latin and the CEI footnotes print "Morvin de la Gérardière", where the
+    # acts of beatification have "Morin de la Girardière", and "Migoret Lambardière", where Angot's
+    # dictionary of the Mayenne has "Migoret-Lamberdière" for the family.
+    "mr:0121-ioannes-baptista-turpin-du-cormier-et-socii": {
+        edition: (
+            f"Names: footnote 1 prints \"{morvin}\" and \"{migoret}\". (1) The acts of the "
+            "beatification have \"Iulianus Franciscus Morin de la Girardière\": the brief of "
+            "beatification (19 June 1955), AAS 47 (1955) p. 447; the decrees on the martyrdom and de "
+            "tuto, pp. 465, 469; and the volume's index. \"Morvin de la Gérardière\" first appears in "
+            "the draft of the Martyrology in Notitiae 276-277 (1989). (2) The historical form of the "
+            "surname is Migoret-Lamberdière: so A. Angot, Dictionnaire historique, topographique et "
+            "biographique de la Mayenne III, s.v. \"Migoret-Lamberdière\", for his family of Lassay "
+            "and four of its members (François, born at Lassay on 28 August 1727, curé of "
+            "Rennes-en-Grenouilles); so also the diocese of Laval. The Roman documents vary: the brief "
+            "has \"Franciscus Migoret Lambeardière\" (p. 448; also its index), the decrees "
+            "\"Franciscus Migoret\" alone (pp. 465, 469), and Notitiae 276-277 (1989) \"Migoret "
+            "Lambardière\". The baptismal register has not been checked."
+        )
+        for edition, morvin, migoret in (
+            (EDITION_LA, "Iulianus Franciscus Morvin de la Gérardière", "Franciscus Migoret Lambardière"),
+            (EDITION_IT, "Giuliano Francesco Morvin de la Gérardière", "Francesco Migoret Lambardière"),
+        )
+    },
     # St Teresa of Calcutta: the Latin and the English have her born in Epirus, the CEI in Albania.
     "mr:0905-teresia-calcuttae": {
         EDITION_LA: (
