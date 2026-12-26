@@ -1814,6 +1814,10 @@
       "Zeno": {
         "wikidata": "Q141882985",
         "status": "reviewed"
+      },
+      "Melanippus": {
+        "wikidata": "Q143123575",
+        "status": "reviewed"
       }
     },
     "mr:0118-deicolus-lutrensis": {
@@ -1845,6 +1849,10 @@
       "Monica Pichery": {
         "wikidata": "Q115450922",
         "status": "auto"
+      },
+      "Victoria Gusteau": {
+        "wikidata": "Q143123596",
+        "status": "reviewed"
       }
     },
     "mr:0118-margarita-budae": {
@@ -2481,6 +2489,18 @@
         "wikidata": "Q1830",
         "status": "reviewed",
         "decided": "jev"
+      },
+      "Epolonus": {
+        "wikidata": "Q143123630",
+        "status": "reviewed"
+      },
+      "Prilidanus": {
+        "wikidata": "Q143123622",
+        "status": "reviewed"
+      },
+      "Urbanus": {
+        "wikidata": "Q143123614",
+        "status": "reviewed"
       }
     },
     "mr:0124-exsuperantius-cinguli": {
@@ -2782,6 +2802,14 @@
       },
       "Xenophon": {
         "wikidata": "Q16327428",
+        "status": "reviewed"
+      },
+      "Arcadius": {
+        "wikidata": "Q143123647",
+        "status": "reviewed"
+      },
+      "Ioannes": {
+        "wikidata": "Q143123638",
         "status": "reviewed"
       }
     },
