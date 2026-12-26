@@ -1724,6 +1724,28 @@
           }
         ]
       }
+    },
+    {
+      "name": "Polycarpus",
+      "where": "text",
+      "marks": {
+        "la": [
+          {
+            "where": "text",
+            "start": 129,
+            "end": 138,
+            "check": "549bbafb"
+          }
+        ],
+        "it": [
+          {
+            "where": "text",
+            "start": 164,
+            "end": 173,
+            "check": "4a895da9"
+          }
+        ]
+      }
     }
   ],
   "mr:0119-ioannes-ravennae": [

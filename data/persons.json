@@ -2267,11 +2267,6 @@
           "where": "text"
         },
         {
-          "id": "mr:0119-germanicus-smyrnae/polycarpus",
-          "name": "Polycarpus",
-          "where": "text"
-        },
-        {
           "id": "mr:0119-germanicus-smyrnae/marcus-antoninus",
           "name": "Marcus Antoninus",
           "where": "text",
@@ -2280,6 +2275,12 @@
         {
           "id": "mr:0119-germanicus-smyrnae/lucius-aurelius",
           "name": "Lucius Aurelius",
+          "where": "text",
+          "role": "mentioned"
+        },
+        {
+          "id": "mr:0119-germanicus-smyrnae/polycarpus",
+          "name": "Polycarpus",
           "where": "text",
           "role": "mentioned"
         }
