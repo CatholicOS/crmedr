@@ -1311,6 +1311,14 @@ intended:
 - Italian (CEI) edition, June 2, footnote to entry 2 (mr:0602-pothinus-et-socii): "Emillia" for
   *Emilia* in the list of the martyrs of Lyons (the Latin has *Æmilia*), verified on the page
   image (p. 443) and in its OCR layer.
+- Italian (CEI) edition, names of the martyrs, each verified on the page image and in its text
+  layer, against the Latin print's spelling:
+  - June 20, footnote 17 (mr:0620-franciscus-pacheco-et-socii, p. 483): "Sadmatsu" for *Sadamatsu*;
+  - July 10, footnote 21 (mr:0710-emmanuel-ruiz-et-socii, p. 533): "Pinzao" for *Pinazo*;
+  - July 26 (mr:0726-eduardus-thwing-et-robertus-nutter, p. 579): "Twing" for *Thwing*;
+  - September 1 (mr:0901-petrus-rivera-et-socii, p. 689): "Múñoz" for *Muñoz*;
+  - September 2, footnote 43 (mr:0902-ioannes-maria-du-lau-et-socii, p. 691): "Lejardiniere" for
+    *Lejardinier* and "Lemeunierre" for *Lemeunier*.
 - Italian (CEI) edition, also inside quoted place designations (`places[].it` keeps
   the printed form):
   - March 5 (mr:0305-phoca-sinopes): "nell’odiena" for *nell’odierna*;
