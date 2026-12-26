@@ -2267,11 +2267,6 @@
           "where": "text"
         },
         {
-          "id": "mr:0119-germanicus-smyrnae/polycarpus",
-          "name": "Polycarpus",
-          "where": "text"
-        },
-        {
           "id": "mr:0119-germanicus-smyrnae/marcus-antoninus",
           "name": "Marcus Antoninus",
           "where": "text",
@@ -2280,6 +2275,12 @@
         {
           "id": "mr:0119-germanicus-smyrnae/lucius-aurelius",
           "name": "Lucius Aurelius",
+          "where": "text",
+          "role": "mentioned"
+        },
+        {
+          "id": "mr:0119-germanicus-smyrnae/polycarpus",
+          "name": "Polycarpus",
           "where": "text",
           "role": "mentioned"
         }
@@ -17054,14 +17055,15 @@
           "where": "text"
         },
         {
-          "id": "mr:0508-wiro-ruraemundae/plechelmus",
-          "name": "Plechelmus",
-          "where": "text"
-        },
-        {
           "id": "mr:0508-wiro-ruraemundae/otgerus",
           "name": "Otgerus",
           "where": "text"
+        },
+        {
+          "id": "mr:0508-wiro-ruraemundae/plechelmus",
+          "name": "Plechelmus",
+          "where": "text",
+          "role": "mentioned"
         }
       ],
       "mr:0508-amatus-ronconi": [
@@ -18349,7 +18351,8 @@
         {
           "id": "mr:0519-urbanus-i/callistus",
           "name": "Callistus",
-          "where": "text"
+          "where": "text",
+          "role": "mentioned"
         }
       ],
       "mr:0519-parthenius-et-calogerus": [
@@ -54602,7 +54605,8 @@
         {
           "id": "mr:1129-iacobus-sarugensis/ephraem",
           "name": "Ephraem",
-          "where": "text"
+          "where": "text",
+          "role": "mentioned"
         }
       ],
       "mr:1129-radbodus-ultraiectensis": [

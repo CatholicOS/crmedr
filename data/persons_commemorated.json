@@ -647,7 +647,6 @@
       "mr:0501-herminius-philippus-pampuri"
     ],
     "Q122376": [
-      "mr:0519-urbanus-i",
       "mr:1014-callistus-i"
     ],
     "Q124775": [
@@ -1170,8 +1169,7 @@
       "mr:0127-vitalianus-papa"
     ],
     "Q200608": [
-      "mr:0609-ephraem-nisibi",
-      "mr:1129-iacobus-sarugensis"
+      "mr:0609-ephraem-nisibi"
     ],
     "Q200895": [
       "mr:0205-agatha-catanae"
@@ -1981,6 +1979,7 @@
       "mr:0309-dominicus-savio"
     ],
     "Q318974": [
+      "mr:0122-valerius-caesaraugustanus",
       "mr:0122-vincentius-caesaraugustanus"
     ],
     "Q318980": [
@@ -8073,7 +8072,6 @@
       "mr:0112-martinus-de-sancta-cruce"
     ],
     "Q3392202": [
-      "mr:0508-wiro-ruraemundae",
       "mr:0715-plechelmus-ruraemundae"
     ],
     "Q3393948": [
@@ -20431,6 +20429,27 @@
     ],
     "Q142884596": [
       "mr:0617-nicandrus-et-marcianus"
+    ],
+    "Q143123575": [
+      "mr:0118-cosconius-et-socii"
+    ],
+    "Q143123596": [
+      "mr:0118-felicitas-pricet-et-socii"
+    ],
+    "Q143123614": [
+      "mr:0124-babylas-antiochiae"
+    ],
+    "Q143123622": [
+      "mr:0124-babylas-antiochiae"
+    ],
+    "Q143123630": [
+      "mr:0124-babylas-antiochiae"
+    ],
+    "Q143123638": [
+      "mr:0126-xenophon-et-maria"
+    ],
+    "Q143123647": [
+      "mr:0126-xenophon-et-maria"
     ]
   }
 }

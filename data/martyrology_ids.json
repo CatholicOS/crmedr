@@ -8234,7 +8234,9 @@
         }
       ],
       "date": {
-        "year": 315,
+        "from": 304,
+        "to": 315,
+        "circa": true,
         "source": "wikidata"
       }
     },
@@ -45665,9 +45667,7 @@
         }
       ],
       "date": {
-        "from": 730,
-        "to": 753,
-        "circa": true,
+        "year": 753,
         "basis": "death",
         "source": "wikidata"
       }
@@ -49320,8 +49320,7 @@
         }
       ],
       "date": {
-        "from": 222,
-        "to": 230,
+        "year": 230,
         "basis": "death",
         "source": "wikidata"
       },
@@ -128787,8 +128786,7 @@
         }
       ],
       "date": {
-        "from": 373,
-        "to": 521,
+        "year": 521,
         "basis": "death",
         "source": "wikidata"
       },

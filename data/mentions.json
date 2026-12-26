@@ -7823,7 +7823,7 @@
           "end": 59,
           "check": "9b63f2b5",
           "name": "Melanippus",
-          "qid": null
+          "qid": "Q143123575"
         }
       ],
       "mr:0118-deicolus-lutrensis": [
@@ -7961,7 +7961,7 @@
           "end": 113,
           "check": "39f48a5b",
           "name": "Victoria Gusteau",
-          "qid": null
+          "qid": "Q143123596"
         },
         {
           "kind": "event",
@@ -8341,7 +8341,11 @@
           "end": 138,
           "check": "549bbafb",
           "name": "Polycarpus",
-          "qid": null
+          "qid": "Q192371",
+          "role": "mentioned",
+          "commemorated_in": [
+            "mr:0223-polycarpus-smyrnae"
+          ]
         }
       ],
       "mr:0119-ioannes-ravennae": [
@@ -10187,7 +10191,7 @@
           "end": 154,
           "check": "6ea2d0eb",
           "name": "Vincentius",
-          "qid": null
+          "qid": "Q318974"
         },
         {
           "kind": "place",
@@ -10545,7 +10549,7 @@
           "end": 322,
           "check": "93115f87",
           "name": "Urbanus",
-          "qid": null
+          "qid": "Q143123614"
         },
         {
           "kind": "person",
@@ -10554,7 +10558,7 @@
           "end": 334,
           "check": "a6b94c9d",
           "name": "Prilidanus",
-          "qid": null
+          "qid": "Q143123622"
         },
         {
           "kind": "person",
@@ -10563,7 +10567,7 @@
           "end": 346,
           "check": "927667e2",
           "name": "Epolonus",
-          "qid": null
+          "qid": "Q143123630"
         }
       ],
       "mr:0124-exsuperantius-cinguli": [
@@ -11790,7 +11794,7 @@
           "end": 68,
           "check": "5aa55de9",
           "name": "Ioannes",
-          "qid": null
+          "qid": "Q143123638"
         },
         {
           "kind": "person",
@@ -11799,7 +11803,7 @@
           "end": 82,
           "check": "d42596e4",
           "name": "Arcadius",
-          "qid": null
+          "qid": "Q143123647"
         }
       ],
       "mr:0127-angela-merici": [
@@ -57458,7 +57462,11 @@
           "end": 89,
           "check": "5ec26f7b",
           "name": "Plechelmus",
-          "qid": "Q3392202"
+          "qid": "Q3392202",
+          "role": "mentioned",
+          "commemorated_in": [
+            "mr:0715-plechelmus-ruraemundae"
+          ]
         },
         {
           "kind": "person",
@@ -62165,7 +62173,11 @@
           "end": 89,
           "check": "856ff1dc",
           "name": "Callistus",
-          "qid": "Q122376"
+          "qid": "Q122376",
+          "role": "mentioned",
+          "commemorated_in": [
+            "mr:1014-callistus-i"
+          ]
         }
       ],
       "mr:0519-verena-butler": [
@@ -155772,8 +155784,7 @@
           "qid": "Q200608",
           "role": "mentioned",
           "commemorated_in": [
-            "mr:0609-ephraem-nisibi",
-            "mr:1129-iacobus-sarugensis"
+            "mr:0609-ephraem-nisibi"
           ]
         }
       ],
@@ -172622,7 +172633,11 @@
           "end": 165,
           "check": "c7fd1125",
           "name": "Ephraem",
-          "qid": "Q200608"
+          "qid": "Q200608",
+          "role": "mentioned",
+          "commemorated_in": [
+            "mr:0609-ephraem-nisibi"
+          ]
         },
         {
           "kind": "place",
@@ -181442,7 +181457,6 @@
           "qid": "Q122376",
           "role": "mentioned",
           "commemorated_in": [
-            "mr:0519-urbanus-i",
             "mr:1014-callistus-i"
           ]
         }
@@ -192943,7 +192957,7 @@
           "end": 76,
           "check": "0e4af14e",
           "name": "Melanippus",
-          "qid": null
+          "qid": "Q143123575"
         }
       ],
       "mr:0118-deicolus-lutrensis": [
@@ -193081,7 +193095,7 @@
           "end": 109,
           "check": "ab31830a",
           "name": "Victoria Gusteau",
-          "qid": null
+          "qid": "Q143123596"
         },
         {
           "kind": "event",
@@ -193461,7 +193475,11 @@
           "end": 173,
           "check": "4a895da9",
           "name": "Polycarpus",
-          "qid": null
+          "qid": "Q192371",
+          "role": "mentioned",
+          "commemorated_in": [
+            "mr:0223-polycarpus-smyrnae"
+          ]
         }
       ],
       "mr:0119-ioannes-ravennae": [
@@ -195320,7 +195338,7 @@
           "end": 150,
           "check": "5c2fade3",
           "name": "Vincentius",
-          "qid": null
+          "qid": "Q318974"
         }
       ],
       "mr:0122-vincentius-caesaraugustanus": [
@@ -195665,7 +195683,7 @@
           "end": 386,
           "check": "e8aea3db",
           "name": "Urbanus",
-          "qid": null
+          "qid": "Q143123614"
         },
         {
           "kind": "person",
@@ -195674,7 +195692,7 @@
           "end": 397,
           "check": "9da2fc64",
           "name": "Prilidanus",
-          "qid": null
+          "qid": "Q143123622"
         },
         {
           "kind": "person",
@@ -195683,7 +195701,7 @@
           "end": 408,
           "check": "76f6a0a5",
           "name": "Epolonus",
-          "qid": null
+          "qid": "Q143123630"
         }
       ],
       "mr:0124-exsuperantius-cinguli": [
@@ -196910,7 +196928,7 @@
           "end": 62,
           "check": "244696cb",
           "name": "Ioannes",
-          "qid": null
+          "qid": "Q143123638"
         },
         {
           "kind": "person",
@@ -196919,7 +196937,7 @@
           "end": 72,
           "check": "15d1010f",
           "name": "Arcadius",
-          "qid": null
+          "qid": "Q143123647"
         }
       ],
       "mr:0127-angela-merici": [
@@ -242416,7 +242434,11 @@
           "end": 133,
           "check": "8ebdbeb7",
           "name": "Plechelmus",
-          "qid": "Q3392202"
+          "qid": "Q3392202",
+          "role": "mentioned",
+          "commemorated_in": [
+            "mr:0715-plechelmus-ruraemundae"
+          ]
         },
         {
           "kind": "person",
@@ -247118,7 +247140,11 @@
           "end": 107,
           "check": "cc423fd8",
           "name": "Callistus",
-          "qid": "Q122376"
+          "qid": "Q122376",
+          "role": "mentioned",
+          "commemorated_in": [
+            "mr:1014-callistus-i"
+          ]
         }
       ],
       "mr:0519-verena-butler": [
@@ -340660,8 +340686,7 @@
           "qid": "Q200608",
           "role": "mentioned",
           "commemorated_in": [
-            "mr:0609-ephraem-nisibi",
-            "mr:1129-iacobus-sarugensis"
+            "mr:0609-ephraem-nisibi"
           ]
         }
       ],
@@ -357549,7 +357574,11 @@
           "end": 216,
           "check": "b574c072",
           "name": "Ephraem",
-          "qid": "Q200608"
+          "qid": "Q200608",
+          "role": "mentioned",
+          "commemorated_in": [
+            "mr:0609-ephraem-nisibi"
+          ]
         }
       ],
       "mr:1129-illuminata-tuderti": [

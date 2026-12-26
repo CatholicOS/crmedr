@@ -1814,6 +1814,10 @@
       "Zeno": {
         "wikidata": "Q141882985",
         "status": "reviewed"
+      },
+      "Melanippus": {
+        "wikidata": "Q143123575",
+        "status": "reviewed"
       }
     },
     "mr:0118-deicolus-lutrensis": {
@@ -1845,6 +1849,10 @@
       "Monica Pichery": {
         "wikidata": "Q115450922",
         "status": "auto"
+      },
+      "Victoria Gusteau": {
+        "wikidata": "Q143123596",
+        "status": "reviewed"
       }
     },
     "mr:0118-margarita-budae": {
@@ -1939,6 +1947,12 @@
         "wikidata": "Q1433",
         "status": "reviewed",
         "decided": "jev"
+      },
+      "Polycarpus": {
+        "wikidata": "Q192371",
+        "status": "reviewed",
+        "decided": "research",
+        "note": "Polycarp of Smyrna, commemorated in his own eulogy (23 February); here only named as Germanicus's teacher (curator, 2026-12-26)."
       }
     },
     "mr:0119-ioannes-ravennae": {
@@ -2390,6 +2404,10 @@
       "Valerius": {
         "wikidata": "Q1393825",
         "status": "auto"
+      },
+      "Vincentius": {
+        "wikidata": "Q318974",
+        "status": "reviewed"
       }
     },
     "mr:0122-vincentius-caesaraugustanus": {
@@ -2473,6 +2491,18 @@
         "wikidata": "Q1830",
         "status": "reviewed",
         "decided": "jev"
+      },
+      "Epolonus": {
+        "wikidata": "Q143123630",
+        "status": "reviewed"
+      },
+      "Prilidanus": {
+        "wikidata": "Q143123622",
+        "status": "reviewed"
+      },
+      "Urbanus": {
+        "wikidata": "Q143123614",
+        "status": "reviewed"
       }
     },
     "mr:0124-exsuperantius-cinguli": {
@@ -2774,6 +2804,14 @@
       },
       "Xenophon": {
         "wikidata": "Q16327428",
+        "status": "reviewed"
+      },
+      "Arcadius": {
+        "wikidata": "Q143123647",
+        "status": "reviewed"
+      },
+      "Ioannes": {
+        "wikidata": "Q143123638",
         "status": "reviewed"
       }
     },
@@ -14132,7 +14170,9 @@
       },
       "Plechelmus": {
         "wikidata": "Q3392202",
-        "status": "reviewed"
+        "status": "reviewed",
+        "decided": "research",
+        "note": "Plechelm, commemorated in his own eulogy (15 July); here only named as Wiro's companion in evangelizing the region (curator, 2026-12-27)."
       },
       "Wiro": {
         "wikidata": "Q1268108",
@@ -15300,7 +15340,9 @@
       },
       "Callistus": {
         "wikidata": "Q122376",
-        "status": "reviewed"
+        "status": "reviewed",
+        "decided": "research",
+        "note": "Pope Callistus I, commemorated in his own eulogy (14 October); here only named as Urbanus's predecessor (curator, 2026-12-27)."
       }
     },
     "mr:0519-verena-butler": {
@@ -43438,7 +43480,9 @@
     "mr:1129-iacobus-sarugensis": {
       "Ephraem": {
         "wikidata": "Q200608",
-        "status": "reviewed"
+        "status": "reviewed",
+        "decided": "research",
+        "note": "Ephrem the Syrian, commemorated in his own eulogy (9 June); here only named as a doctor honoured with Jacob (curator, 2026-12-27)."
       },
       "Iacobus": {
         "wikidata": "Q947711",

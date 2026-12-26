@@ -1381,7 +1381,9 @@
    "source": "wikidata"
   },
   "mr:0122-valerius-caesaraugustanus": {
-   "year": 315,
+   "from": 304,
+   "to": 315,
+   "circa": true,
    "source": "wikidata"
   },
   "mr:0122-vincentius-caesaraugustanus": {
@@ -7476,9 +7478,7 @@
    "source": "wikidata"
   },
   "mr:0508-wiro-ruraemundae": {
-   "from": 730,
-   "to": 753,
-   "circa": true,
+   "year": 753,
    "basis": "death",
    "source": "wikidata"
   },
@@ -8128,8 +8128,7 @@
    "source": "wikidata"
   },
   "mr:0519-urbanus-i": {
-   "from": 222,
-   "to": 230,
+   "year": 230,
    "basis": "death",
    "source": "wikidata"
   },
@@ -21105,8 +21104,7 @@
    "source": "wikidata"
   },
   "mr:1129-iacobus-sarugensis": {
-   "from": 373,
-   "to": 521,
+   "year": 521,
    "basis": "death",
    "source": "wikidata"
   },
