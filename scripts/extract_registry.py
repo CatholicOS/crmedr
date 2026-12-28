@@ -2282,7 +2282,11 @@ EDITION_NOTES = {
             "Rennes-en-Grenouilles); so also the diocese of Laval. The Roman documents vary: the brief "
             "has \"Franciscus Migoret Lambeardière\" (p. 448; also its index), the decrees "
             "\"Franciscus Migoret\" alone (pp. 465, 469), and Notitiae 276-277 (1989) \"Migoret "
-            "Lambardière\". The baptismal register has not been checked."
+            "Lambardière\". The baptismal register of Lassay (Saint-Fraimbault), Archives "
+            "départementales de la Mayenne, E dépôt 94/E10, view 140, records instead the baptism on "
+            "29 August 1728: \"Le 29. aoust. 1728, a été baptisé françois migoret, fils d'andré et de "
+            "marie Cosseron\", Angot's parents, with no Migoret baptism around 28 August 1727; the "
+            "year in Angot is a slip. The register writes the surname \"Migoret\" alone."
         )
         for edition, morvin, migoret in (
             (EDITION_LA, "Iulianus Franciscus Morvin de la Gérardière", "Franciscus Migoret Lambardière"),
