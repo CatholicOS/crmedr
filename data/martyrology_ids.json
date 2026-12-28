@@ -39251,8 +39251,7 @@
         }
       ],
       "date": {
-        "from": 177,
-        "to": 178,
+        "year": 178,
         "basis": "death",
         "source": "wikidata"
       }
@@ -39891,8 +39890,7 @@
         }
       ],
       "date": {
-        "from": 177,
-        "to": 178,
+        "year": 178,
         "basis": "death",
         "source": "wikidata"
       }
@@ -51517,8 +51515,7 @@
         }
       ],
       "date": {
-        "from": 1837,
-        "to": 1839,
+        "year": 1839,
         "basis": "death",
         "source": "wikidata"
       }
@@ -51763,9 +51760,10 @@
         }
       ],
       "date": {
-        "to": 1630,
+        "from": 501,
+        "to": 600,
         "basis": "death",
-        "source": "edition"
+        "source": "wikidata"
       },
       "edition_notes": {
         "martyrologium_romanum_2004_en_unofficial": "Translation error: \"Moutier-la-Celle\" where the Latin has \"cœnóbio Mentuníaco\" (Mantenay)."
@@ -96688,6 +96686,7 @@
       ],
       "date": {
         "year": 546,
+        "circa": true,
         "basis": "death",
         "source": "wikidata"
       }
@@ -101040,7 +101039,7 @@
         }
       ],
       "date": {
-        "from": 1837,
+        "from": 1838,
         "to": 1867,
         "circa": true,
         "source": "wikidata"
@@ -116339,8 +116338,7 @@
       "country": "PS",
       "typology": "dies_natalis",
       "date": {
-        "from": 62,
-        "to": 107,
+        "year": 62,
         "circa": true,
         "basis": "death",
         "source": "wikidata"
@@ -131508,7 +131506,7 @@
         }
       ],
       "date": {
-        "year": 558,
+        "year": 559,
         "basis": "death",
         "source": "wikidata"
       },
