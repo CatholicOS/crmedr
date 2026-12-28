@@ -131192,6 +131192,20 @@
       "de": "Nemesius von Alexandria"
     }
   },
+  "Q59562131": {
+    "description": {
+      "en": "Persian presbyter, martyred with Simeon bar Sabbae (d. c. 345)",
+      "it": "presbitero persiano, martire con Simeone bar Sabba (m. 345 circa)"
+    },
+    "born": null,
+    "died": {
+      "year": 345,
+      "precision": "year",
+      "circa": false
+    },
+    "image": null,
+    "wikipedia": {}
+  },
   "Q59685636": {
     "description": {
       "fr": "martyr et saint chrétien, fêté le 14 mars"
@@ -153856,20 +153870,6 @@
     },
     "born": null,
     "died": null,
-    "image": null,
-    "wikipedia": {}
-  },
-  "Q141980786": {
-    "description": {
-      "en": "Persian presbyter, martyred with Simeon bar Sabbae (d. c. 345)",
-      "it": "presbitero persiano, martire con Simeone bar Sabba (m. 345 circa)"
-    },
-    "born": null,
-    "died": {
-      "year": 345,
-      "precision": "year",
-      "circa": false
-    },
     "image": null,
     "wikipedia": {}
   },
