@@ -1446,14 +1446,6 @@
         "source": "lead"
       }
     ],
-    "mr:0111-franciscus-antonius-placidi": [
-      {
-        "role": "death",
-        "la": "In vico Bellegra in Látio Itáliæ",
-        "it": "A Bellegra nel Lazio",
-        "source": "lead"
-      }
-    ],
     "mr:0111-franciscus-rogaczewski": [
       {
         "role": "death",
@@ -1541,6 +1533,14 @@
         "role": "death",
         "la": "In erémo Iudǽæ",
         "it": "In un eremo della Giudea",
+        "source": "lead"
+      }
+    ],
+    "mr:0111-thomas-de-cora": [
+      {
+        "role": "death",
+        "la": "In vico Bellegra in Látio Itáliæ",
+        "it": "A Bellegra nel Lazio",
         "source": "lead"
       }
     ],
@@ -5079,14 +5079,6 @@
         "source": "curated"
       }
     ],
-    "mr:0207-aegidius-maria-a-sancto-ioseph": [
-      {
-        "role": "death",
-        "la": "Neápoli in Campánia",
-        "it": "A Napoli",
-        "source": "lead"
-      }
-    ],
     "mr:0207-anselmus-polanco-et-philippus-ripoll": [
       {
         "role": "death",
@@ -5117,6 +5109,14 @@
         "it": "A Parigi in Francia",
         "source": "lead",
         "via": "mr:0207-ioanna-maria-rendu"
+      }
+    ],
+    "mr:0207-franciscus-pontillo": [
+      {
+        "role": "death",
+        "la": "Neápoli in Campánia",
+        "it": "A Napoli",
+        "source": "lead"
       }
     ],
     "mr:0207-iacobus-sales-et-gulielmus-saultemouche": [
@@ -34105,6 +34105,14 @@
         "source": "lead"
       }
     ],
+    "mr:0911-laurentius-villanueva-larrayoz": [
+      {
+        "role": "death",
+        "la": "Barcinóne in Hispánia",
+        "it": "A Barcellona in Spagna",
+        "source": "lead"
+      }
+    ],
     "mr:0911-leudinus-tulli": [
       {
         "role": "death",
@@ -34159,14 +34167,6 @@
         "la": "Ararem",
         "it": "Saône",
         "source": "curated"
-      }
-    ],
-    "mr:0911-petrus-de-alcantara": [
-      {
-        "role": "death",
-        "la": "Barcinóne in Hispánia",
-        "it": "A Barcellona in Spagna",
-        "source": "lead"
       }
     ],
     "mr:0911-protus-et-hyacinthus": [

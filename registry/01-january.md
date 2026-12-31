@@ -150,7 +150,7 @@
 | 11 | 8 | `mr:0111-paulinus-aquileiensis` | * | IT | dies_natalis |  |  |
 | 11 | 9 | `mr:0111-bernardus-scammacca` | * | IT | dies_natalis |  | 2004 Italian: Translation error: "Bernardino" where the Latin has "Bernárdi" (Bernardo). |
 | 11 | 10 | `mr:0111-gulielmus-carter` | * | GB | dies_natalis |  |  |
-| 11 | 11 | `mr:0111-franciscus-antonius-placidi` |  | IT | dies_natalis |  |  |
+| 11 | 11 | `mr:0111-thomas-de-cora` |  | IT | dies_natalis |  |  |
 | 11 | 12 | `mr:0111-franciscus-rogaczewski` | * | PL | dies_natalis |  |  |
 | 12 | 1 | `mr:0112-arcadius-caesareae` |  | DZ | dies_natalis |  | 2004 English: Translation error: the city is omitted; the Latin has "Cæsaréæ in Mauretánia" (at Caesarea in Mauretania). |
 | 12 | 2 | `mr:0112-tigrius-et-eutropius` |  | TR | dies_natalis |  |  |

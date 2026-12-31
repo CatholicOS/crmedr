@@ -668,11 +668,6 @@
    "basis": "death",
    "source": "wikidata"
   },
-  "mr:0111-franciscus-antonius-placidi": {
-   "year": 1729,
-   "basis": "death",
-   "source": "wikidata"
-  },
   "mr:0111-franciscus-rogaczewski": {
    "year": 1940,
    "basis": "death",
@@ -715,6 +710,11 @@
   },
   "mr:0111-theodosius-coenobiarcha": {
    "year": 529,
+   "basis": "death",
+   "source": "wikidata"
+  },
+  "mr:0111-thomas-de-cora": {
+   "year": 1729,
    "basis": "death",
    "source": "wikidata"
   },
@@ -2352,11 +2352,6 @@
    "basis": "death",
    "source": "wikidata"
   },
-  "mr:0207-aegidius-maria-a-sancto-ioseph": {
-   "year": 1812,
-   "basis": "death",
-   "source": "wikidata"
-  },
   "mr:0207-anselmus-polanco-et-philippus-ripoll": {
    "year": 1939,
    "basis": "death",
@@ -2369,6 +2364,11 @@
   },
   "mr:0207-eugenia-smet": {
    "year": 1871,
+   "basis": "death",
+   "source": "wikidata"
+  },
+  "mr:0207-franciscus-pontillo": {
+   "year": 1812,
    "basis": "death",
    "source": "wikidata"
   },
@@ -16015,6 +16015,13 @@
    "basis": "death",
    "source": "wikidata"
   },
+  "mr:0911-laurentius-villanueva-larrayoz": {
+   "from": 1901,
+   "to": 2000,
+   "circa": true,
+   "basis": "death",
+   "source": "estimate"
+  },
   "mr:0911-leudinus-tulli": {
    "year": 673,
    "basis": "death",
@@ -16034,13 +16041,6 @@
    "year": 490,
    "basis": "death",
    "source": "wikidata"
-  },
-  "mr:0911-petrus-de-alcantara": {
-   "from": 1901,
-   "to": 2000,
-   "circa": true,
-   "basis": "death",
-   "source": "estimate"
   },
   "mr:0911-protus-et-hyacinthus": {
    "to": 1630,

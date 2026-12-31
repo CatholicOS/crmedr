@@ -145,6 +145,27 @@ martyrs *post óbitum sancti Symeónis*, so Symeon there is a person mentioned, 
 
 **Paul Dương** (curator, 2026-12-23): mr:0603-petrus-dong → mr:0603-paulus-dong. All three 2004 editions name the martyr of 3 June 1862 Peter (*Petri Ðông*), but the Holy See names him Paul in the brief of beatification (AAS 43, 1951, p. 308), in the decretal letter of canonization *Quasi semine sanguinis* (1988) and in its list of the 117 martyrs, and no other of the 117 died on 3 June. *Petrus* is recorded as a misprint in data/misprints.json and the ID follows the corrected name; the texts stay as printed, and data/persons_variants_curated.json keeps *Petrus Dong* as the printed form. The old ID is not kept as deprecated, as for the Holy Innocents: the identifiers had not yet been released.
 
+**Secular or religious name, three IDs moved** (curator, 2026-12-29 and 2026-12-31, from the review of the 222
+persons printed «Religious (Secular) Surname»; #325). By the rule of "Secular name first" below, the ID takes the
+secular name unless the person is known by the religious name:
+- mr:0207-aegidius-maria-a-sancto-ioseph → mr:0207-franciscus-pontillo. St Giles Mary of St Joseph is not known
+  by his religious name the way Pius of Pietrelcina is. *Pontillo* is the official form, not a misprint: the
+  decretal letter of canonization *Ite ergo* (2 June 1996) has «saeculari nomine Franciscus Pontillo appellatus»
+  and «ex Cataldo Pontillo et Gratia Procaccio»; *Postillo*, in the title of the Vatican's Italian biography
+  and on Wikipedia, is a variant. Person "Franciscus Pontillo", variant "Aegidius Maria a Sancto Ioseph Pontillo".
+- mr:0111-franciscus-antonius-placidi → mr:0111-thomas-de-cora. The other way: St Thomas of Cori is known by his
+  religious name (every Wikipedia article is titled "Tommaso da Cori" or its translation; none uses Placidi).
+  Person "Thomas de Cora", variants "Franciscus Antonius Placidi" and "Thomas de Cora Placidi".
+- mr:0911-petrus-de-alcantara → mr:0911-laurentius-villanueva-larrayoz (2026-12-29, #325). The fame of the name
+  is that of St Peter of Alcántara (mr:1018-petrus-de-alcantara), from whom the blessed took it, not his own.
+  Person "Laurentius Villanueva Larrayoz", variant "Petrus de Alcantara Villanueva Larrayoz".
+
+Two were weighed and kept: mr:0110-aegidius-di-bello keeps the religious name (devotion and the diocese of
+Acerenza say "Egidio da Laurenzana"; *Bernardino* appears only as an "al secolo" gloss), and
+mr:0104-oringa-menabuoi keeps the secular name (usage is split: Wikidata, Italian Wikipedia and Butler say Oringa,
+the local cult and the Augustinians Cristiana; neither is dominant enough for the exception). The old IDs are
+not kept as deprecated, for the same reason as Paul Dương's.
+
 **Deprecated twins** (curator, 2026-11-01, from the bare-names drafts of #74): a deprecated ID that is a bare
 name takes the discriminator of its current `same_eulogy` twin, 207 of them (mr:0714-henricus →
 mr:0714-henricus-imperator, mr:0105-simeon → mr:0105-simeon-stylitae). Where the twin is a group but the old

@@ -35,8 +35,9 @@
       "Francisca Salesia Aviat"
     ]
   },
-  "mr:0111-franciscus-antonius-placidi": {
-    "Franciscus Antonius Placidi": [
+  "mr:0111-thomas-de-cora": {
+    "Thomas de Cora": [
+      "Franciscus Antonius Placidi",
       "Thomas de Cora Placidi"
     ]
   },
@@ -108,6 +109,11 @@
   "mr:0203-claudina-thevenet": {
     "Claudina Thevenet": [
       "Maria a Sancto Ignatio Thevenet"
+    ]
+  },
+  "mr:0207-franciscus-pontillo": {
+    "Franciscus Pontillo": [
+      "Aegidius Maria a Sancto Ioseph Pontillo"
     ]
   },
   "mr:0207-eugenia-smet": {
@@ -783,9 +789,9 @@
       "Bonaventura de Barcinone Gran"
     ]
   },
-  "mr:0911-petrus-de-alcantara": {
-    "Petrus de Alcantara": [
-      "Laurentius Villanueva Larrayoz"
+  "mr:0911-laurentius-villanueva-larrayoz": {
+    "Laurentius Villanueva Larrayoz": [
+      "Petrus de Alcantara Villanueva Larrayoz"
     ]
   },
   "mr:0913-benvenutus-villalon-acebron": {
