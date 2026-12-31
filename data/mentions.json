@@ -209918,8 +209918,8 @@
           "kind": "person",
           "where": "text",
           "start": 17,
-          "end": 30,
-          "check": "d5aef9ff",
+          "end": 52,
+          "check": "ccfe1e83",
           "name": "Aemilia d'Oultremont",
           "qid": "Q1154440"
         },
@@ -332707,8 +332707,8 @@
           "kind": "person",
           "where": "text",
           "start": 15,
-          "end": 39,
-          "check": "cab9ca1b",
+          "end": 58,
+          "check": "adf60657",
           "name": "Felix de Nicola",
           "qid": "Q729811"
         }

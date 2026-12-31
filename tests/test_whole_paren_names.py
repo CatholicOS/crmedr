@@ -45,6 +45,35 @@ class WholeParenNameTest(unittest.TestCase):
         self.assertEqual(person_marks(text, [{"name": "Nemo a Iesu", "where": "text"}]),
                          ["Nemónis a Iesu (Fictínæ) d’Nemau"])
 
+    def test_a_particle_after_the_parenthesis_is_no_surname(self):
+        text = "Romæ, beáti Nemónis (Fictíni) de urbe Fíctia, religiósi."
+        self.assertEqual(person_marks(text, [{"name": "Nemo", "where": "text"}]), ["Nemónis"])
+
+    def test_a_particle_after_the_surname_is_left_out(self):
+        text = "Romæ, beáti Nemónis (Fictíni) Nemau de urbe Fíctia, religiósi."
+        self.assertEqual(person_marks(text, [{"name": "Nemo", "where": "text"}]), ["Nemónis (Fictíni) Nemau"])
+
+    def latin(self, text, found, places=()):
+        start = text.index(found)
+        a, b = em.with_paren_name(text, (start, start + len(found)), [], places)
+        return text[a:b]
+
+    def test_found_inside_the_parenthesis_goes_back_past_a_back_reference(self):
+        self.assertEqual(self.latin("Item Nemónis (Fictíni) Nemau, religiósi.", "Fictíni) Nemau"),
+                         "Nemónis (Fictíni) Nemau")
+
+    def test_found_inside_the_parenthesis_goes_back_only_to_after_a_title(self):
+        self.assertEqual(self.latin("Romæ Beáti Nemónis (Fictíni) Nemau, religiósi.", "Fictíni) Nemau"),
+                         "Nemónis (Fictíni) Nemau")
+
+    def test_a_place_marked_before_the_name_is_left_out(self):
+        self.assertEqual(self.latin("Romæ Nemónis (Fictíni) Nemau, religiósi.", "Fictíni) Nemau", [(0, 4)]),
+                         "Nemónis (Fictíni) Nemau")
+
+    def test_found_by_a_later_word_of_the_religious_name_goes_back_to_its_start(self):
+        self.assertEqual(self.latin("Romæ, Nema Fictína (Fictína) Nemau, vírgo.", "Fictína (Fictína) Nemau"),
+                         "Nema Fictína (Fictína) Nemau")
+
     def test_italian_widened_over_secular_name_and_surname(self):
         self.assertEqual(em.with_paren_tail("A Roma, beata Nema di Gesù (Fictina) Nemau, vergine.", (14, 27), []),
                          (14, 42))
@@ -54,6 +83,22 @@ class WholeParenNameTest(unittest.TestCase):
         place = text.index("Fictia")
         start, end = em.with_paren_tail(text, (14, 18), [(place, place + 6)])
         self.assertEqual(text[start:end], "Nemo (Fictino) Nemau")
+
+    def test_italian_the_surname_must_be_in_the_words_added(self):
+        # the secular name in the parenthesis is no evidence for the surname after it
+        text = "A Roma, beato Nemo (Fictino) Altro, sacerdote."
+        self.assertEqual(em.with_paren_tail(text, (14, 18), [], ["Nemo", "Fictino"]), (14, 18))
+
+    def test_italian_a_surname_clipped_by_another_mark_is_no_evidence(self):
+        text = "A Roma, beato Nemo (Fictino) Altro Nemau, sacerdote."
+        other = text.index("Nemau")
+        self.assertEqual(em.with_paren_tail(text, (14, 18), [(other, other + 5)], ["Nemau"]), (14, 18))
+
+    def test_italian_a_surname_opening_with_a_particle(self):
+        for surname in ("de Gordon", "d’Gordon"):
+            text = f"A Roma, beata Nema di Fictia (Fictina) {surname}, vergine."
+            start, end = em.with_paren_tail(text, (14, 28), [], ["Fictia", "Gordon"])
+            self.assertEqual(text[start:end], f"Nema di Fictia (Fictina) {surname}")
 
     def test_italian_without_a_surname_is_unchanged(self):
         self.assertEqual(em.with_paren_tail("A Roma, beata Nema (Fictina), vergine.", (14, 18), []), (14, 18))
