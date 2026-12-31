@@ -155,7 +155,8 @@ secular name unless the person is known by the religious name:
   and on Wikipedia, is a variant. Person "Franciscus Pontillo", variant "Aegidius Maria a Sancto Ioseph Pontillo".
 - mr:0111-franciscus-antonius-placidi → mr:0111-thomas-de-cora. The other way: St Thomas of Cori is known by his
   religious name (every Wikipedia article is titled "Tommaso da Cori" or its translation; none uses Placidi).
-  Person "Thomas de Cora", variants "Franciscus Antonius Placidi" and "Thomas de Cora Placidi".
+  Person "Thomas de Cora", variant "Franciscus Antonius Placidi" (2026-12-31: "Thomas de Cora Placidi" dropped; a
+  religious name that is a place is not written with the family surname after it).
 - mr:0911-petrus-de-alcantara → mr:0911-laurentius-villanueva-larrayoz (2026-12-29, #325). The fame of the name
   is that of St Peter of Alcántara (mr:1018-petrus-de-alcantara), from whom the blessed took it, not his own.
   Person "Laurentius Villanueva Larrayoz", variant "Petrus de Alcantara Villanueva Larrayoz".
