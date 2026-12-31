@@ -101,7 +101,7 @@
 | 7 | 9 | `mr:0207-antonius-de-stronconio` | * | IT | dies_natalis |  |  |
 | 7 | 10 | `mr:0207-thomas-sherwood` | * | GB | dies_natalis |  |  |
 | 7 | 11 | `mr:0207-iacobus-sales-et-gulielmus-saultemouche` | * | FR | dies_natalis |  |  |
-| 7 | 12 | `mr:0207-aegidius-maria-a-sancto-ioseph` |  | IT | dies_natalis |  |  |
+| 7 | 12 | `mr:0207-franciscus-pontillo` |  | IT | dies_natalis |  |  |
 | 7 | 13 | `mr:0207-ioannes-de-triora` |  | CN | dies_natalis |  |  |
 | 7 | 14 | `mr:0207-ioanna-maria-rendu` | * | FR | dies_natalis |  |  |
 | 7 | 15 | `mr:0207-eugenia-smet` | * | FR | dies_natalis |  |  |

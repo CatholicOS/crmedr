@@ -1331,11 +1331,12 @@
           "role": "mentioned"
         }
       ],
-      "mr:0111-franciscus-antonius-placidi": [
+      "mr:0111-thomas-de-cora": [
         {
-          "id": "mr:0111-franciscus-antonius-placidi/franciscus-antonius-placidi",
-          "name": "Franciscus Antonius Placidi",
+          "id": "mr:0111-thomas-de-cora/thomas-de-cora",
+          "name": "Thomas de Cora",
           "also": [
+            "Franciscus Antonius Placidi",
             "Thomas de Cora Placidi"
           ],
           "where": "text"
@@ -5526,10 +5527,13 @@
           "where": "text"
         }
       ],
-      "mr:0207-aegidius-maria-a-sancto-ioseph": [
+      "mr:0207-franciscus-pontillo": [
         {
-          "id": "mr:0207-aegidius-maria-a-sancto-ioseph/aegidius-maria-a-sancto-ioseph",
-          "name": "Aegidius Maria a Sancto Ioseph",
+          "id": "mr:0207-franciscus-pontillo/franciscus-pontillo",
+          "name": "Franciscus Pontillo",
+          "also": [
+            "Aegidius Maria a Sancto Ioseph Pontillo"
+          ],
           "where": "text"
         }
       ],
@@ -40927,12 +40931,12 @@
           "where": "text"
         }
       ],
-      "mr:0911-petrus-de-alcantara": [
+      "mr:0911-laurentius-villanueva-larrayoz": [
         {
-          "id": "mr:0911-petrus-de-alcantara/petrus-de-alcantara",
-          "name": "Petrus de Alcantara",
+          "id": "mr:0911-laurentius-villanueva-larrayoz/laurentius-villanueva-larrayoz",
+          "name": "Laurentius Villanueva Larrayoz",
           "also": [
-            "Laurentius Villanueva Larrayoz"
+            "Petrus de Alcantara Villanueva Larrayoz"
           ],
           "where": "text"
         }

@@ -163,7 +163,7 @@
 | 11 | 11 | `mr:0911-michael-gran` | * | IT | dies_natalis |  |  |
 | 11 | 12 | `mr:0911-franciscus-mayaudon` | * | FR | dies_natalis |  |  |
 | 11 | 13 | `mr:0911-ioannes-gabriel-perboyre` |  | CN | dies_natalis |  | 2004 Italian: Translation error: "provincia dello Hebei" where the Latin has "provínciæ Hubei" (Hubei, where Wuchang lies). |
-| 11 | 14 | `mr:0911-petrus-de-alcantara` | * | ES | dies_natalis |  |  |
+| 11 | 14 | `mr:0911-laurentius-villanueva-larrayoz` | * | ES | dies_natalis |  |  |
 | 11 | 15 | `mr:0911-iosephus-maria-segura-penades` | * | ES | dies_natalis |  |  |
 | 12 | (1) | `mr:0912-nomen-mariae` |  |  | celebratio |  |  |
 | 12 | 2 | `mr:0912-autonomus-bithyniae` |  | TR | dies_natalis |  |  |
