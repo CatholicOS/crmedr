@@ -159,7 +159,8 @@ secular name unless the person is known by the religious name:
   religious name that is a place is not written with the family surname after it).
 - mr:0911-petrus-de-alcantara → mr:0911-laurentius-villanueva-larrayoz (2026-12-29, #325). The fame of the name
   is that of St Peter of Alcántara (mr:1018-petrus-de-alcantara), from whom the blessed took it, not his own.
-  Person "Laurentius Villanueva Larrayoz", variant "Petrus de Alcantara Villanueva Larrayoz".
+  Person "Laurentius Villanueva Larrayoz", variant "Petrus de Alcantara" (2026-12-31: without the surname, since
+  the marker reaches "(Laurentius) Villanueva Larrayoz" itself).
 
 Two were weighed and kept: mr:0110-aegidius-di-bello keeps the religious name (devotion and the diocese of
 Acerenza say "Egidio da Laurenzana"; *Bernardino* appears only as an "al secolo" gloss), and

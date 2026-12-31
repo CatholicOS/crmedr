@@ -43,9 +43,9 @@ from extract_typology import load_texts
 from gazetteer_text import fold, item_entry
 from mentions_italian import ItalianNames, by_position, curated_forms, runs, surname_span
 from extract_places import ROLES
-from mentions_text import (back_ref_span, find_person, find_place, fold_map, free, from_utf16, nth_place,
+from mentions_text import (BACK_REF_LA, back_ref_span, find_person, find_place, fold_map, free, from_utf16, nth_place,
                            partial_span, utf16)
-from persons_text import name_key, name_subjects, person_key
+from persons_text import CAP, PAREN_NAME, name_key, name_subjects, person_key
 
 
 # The other name printed right after a person: "Kingae seu Cunegundis", "Dativus, qui et Sanator".
@@ -92,6 +92,75 @@ def with_surname_after(src, span, ends, taken):
         # Back to the run's start only from inside its parenthesis: never over an honorific ("Santa").
         return run if before.count("(") > before.count(")") else (span[0], run[1])
     return span
+
+
+# A title before a name, capitalized where a sentence opens with it: "Sancti Sarbélii (Ioséphi) Makhlūf".
+HONORIFIC = re.compile(r"(?:(?:S|s)anct(?:us|i|o|um|a|ae|æ|am)|(?:B|b)e[aá]t(?:us|i|o|um|a|ae|æ|am))\s+")
+
+
+# Particles left at the end of a surname run belong to what follows ("Nemau de urbe"), not to the name.
+LOWER_TAIL = re.compile(r"(?:\s+(?:de|del|della|la|y|da|do|dos|van|von))+\s*$")
+
+
+def _religious_start(religious):
+    """Where a religious name begins in the run of capitalized words PAREN_NAME read before a parenthesis:
+    after the last title in it ("Romæ Beáti Nemónis") and after a back-reference opening it ("Item")."""
+    at = 0
+    for t in re.finditer(r"(?:^|(?<=\s))" + HONORIFIC.pattern, religious):
+        at = t.end()
+    if at == 0 and (ref := re.match(BACK_REF_LA.pattern + r"\s+", religious)):
+        at = ref.end()
+    return at
+
+
+def with_paren_name(src, span, taken, places=()):
+    """A Latin person's span widened over the whole printed "Religious (Secular) Surname" it is part of,
+    whichever of the three it was found under: «Petri de Alcántara (Lauréntii) Villanueva Larráyoz»
+    whether found as "Petrus de Alcantara" or as "Laurentius Villanueva Larrayoz" (#325); unless the
+    words added are taken by another mention (`taken`: the persons' marks; a place inside the name, «de
+    Vindocíno», keeps its own mark inside the person's). Back to the start of the religious name, after a
+    title or a back-reference ("Item") opening the run and after a place marked before it (`places`:
+    «Romæ» of "Romæ Nemónis (Fictíni) Nemau")."""
+    for m in PAREN_NAME.finditer(src):
+        surname = LOWER_TAIL.sub("", " " + m.group(3).rstrip().rstrip(",;.:"))[1:]
+        if not re.search(CAP, surname):
+            continue  # no surname after the parenthesis ("Maríæ a Iesu (Vincéntiæ), ..."): nothing to add
+        start, end = m.start() + _religious_start(m.group(1)), m.start(3) + len(surname)
+        if end <= span[0] or start >= span[1]:
+            continue  # another person's name
+        start = max([start] + [b for a, b in places if start < b <= span[0]])
+        start = start + len(src[start:span[0]]) - len(src[start:span[0]].lstrip(" ,"))
+        wide = (min(start, span[0]), max(end, span[1]))
+        if free((wide[0], span[0]), taken) and free((span[1], wide[1]), taken):
+            return wide
+        return span
+    return span
+
+
+# The "(Secular) Surname" printed right after a religious name, the surname as PAREN_NAME reads it.
+PAREN_TAIL = re.compile(rf"\s*\(([^()]{{1,80}})\)\s*((?:(?:{CAP}|de|del|della|la|y|da|do|dos|van|von|d['’]\S+)"
+                        rf"(?:\s+|(?=[,;.:])|$))*)")
+
+
+def with_paren_tail(src, span, taken, surnames=()):
+    """A person's span that stops right before "(Secular) Surname" widened over it, up to the first word
+    another mention in `taken` (the persons' marks; a place keeps its own mark inside) takes: «Maria Rosa
+    (Eulalia) Durochet», «Agatangelo (Francesco) Nourry da Vendôme» (#325). Unchanged when no capitalized
+    word is left after the parenthesis, or when the person's `surnames` (the last words of their names)
+    are known and none of them is in the words added: another person's name."""
+    m = PAREN_TAIL.match(src, span[1])
+    if not m:
+        return span
+    end = m.start(2) + len(m.group(2).rstrip().rstrip(",;.:"))
+    end = min([end] + [a for a, b in taken if span[1] <= a < end])
+    end = span[1] + len(LOWER_TAIL.sub("", src[span[1]:end].rstrip()))
+    added = src[m.start(2):end] if end > m.start(2) else ""
+    if not re.search(CAP, added):
+        return span
+    folded = fold_map(added)[0]
+    if surnames and not any(re.search(rf"(?<!\w){re.escape(fold_map(e)[0])}(?!\w)", folded) for e in surnames):
+        return span
+    return (span[0], end)
 
 
 def name_pieces(src, span, joiner=JOINER):
@@ -310,6 +379,9 @@ def eulogy_mentions(text, notes, places, persons, *, lang, place_qid, person_qid
         if lang == "it":
             span = with_surname_after(src, span, p.get("ends", []), both)
             span = with_italian_bynames(src, span, both, p.get("other_names"), len(name.split()) > 1)
+            span = with_paren_tail(src, span, spans("person", where), p.get("surnames", []))
+        else:
+            span = with_paren_name(src, span, spans("person", where), spans("place", where))
         if p.get("also"):
             span = with_variant(src, span, both)  # "Kingae seu Cunegundis": one mention
             if under != name:
@@ -1176,9 +1248,12 @@ def italian_persons(persons, names, latin, person_twins, misprints=()):
             if p.get("also"):
                 q["other_names"] = True  # the Italian's "o": another name of the person, not "or"
             q["forms"], q["ends"] = names.forms(mrid, p["name"]), names.surname(p["name"])
+            # The last words of the person's names, the surname a "(Secular) Surname" after the mark must hold
+            q["surnames"] = list(dict.fromkeys(n.split()[-1] for n in [p["name"], *p.get("also", [])] if n.split()))
             for intended, printed in misprinted.get((mrid, where_key(p["where"])), []):
                 word = re.compile(rf"(?<!\w){re.escape(intended)}(?!\w)")
                 q["forms"] = list(dict.fromkeys([f2 for f in q["forms"] for f2 in (word.sub(printed, f), f)]))
+                q["surnames"] = list(dict.fromkeys([f2 for f in q["surnames"] for f2 in (f, word.sub(printed, f))]))
             if (p["name"], p.get("n")) in rank:
                 q["rank"] = rank[(p["name"], p.get("n"))]
             out[mrid].append(q)

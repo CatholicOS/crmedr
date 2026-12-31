@@ -4965,8 +4965,8 @@
           "kind": "person",
           "where": "text",
           "start": 41,
-          "end": 54,
-          "check": "294738c5",
+          "end": 82,
+          "check": "ed7db84e",
           "name": "Thomas de Cora",
           "qid": "Q2119087"
         }
@@ -18331,8 +18331,8 @@
           "kind": "person",
           "where": "text",
           "start": 63,
-          "end": 80,
-          "check": "11331be0",
+          "end": 106,
+          "check": "8ac1c9d8",
           "name": "Ioannes de Triora",
           "qid": "Q1868144"
         }
@@ -26680,8 +26680,8 @@
           "kind": "person",
           "where": "text",
           "start": 33,
-          "end": 63,
-          "check": "5d342abb",
+          "end": 84,
+          "check": "da3d598e",
           "name": "Gabriel a Virgine Perdolenti",
           "qid": "Q374467"
         }
@@ -38773,8 +38773,8 @@
           "kind": "person",
           "where": "text",
           "start": 25,
-          "end": 45,
-          "check": "b824f2d5",
+          "end": 70,
+          "check": "802e5eb9",
           "name": "Ludovicus de Casaurea",
           "qid": "Q2675665"
         },
@@ -49222,8 +49222,8 @@
           "kind": "person",
           "where": "text",
           "start": 45,
-          "end": 63,
-          "check": "4f581be1",
+          "end": 84,
+          "check": "a7964400",
           "name": "Conradus de Parzham",
           "qid": "Q16785"
         }
@@ -88370,8 +88370,8 @@
           "kind": "person",
           "where": "text",
           "start": 30,
-          "end": 61,
-          "check": "1adc47d3",
+          "end": 84,
+          "check": "f08d15d1",
           "name": "Paulina a Corde Iesu Agonizante",
           "qid": "Q289346"
         },
@@ -110291,8 +110291,8 @@
           "kind": "person",
           "where": "text",
           "start": 28,
-          "end": 43,
-          "check": "f9fa2a2f",
+          "end": 72,
+          "check": "9a6b52f7",
           "name": "Marcus de Aviano",
           "qid": "Q833908"
         }
@@ -137478,8 +137478,8 @@
           "kind": "person",
           "where": "text",
           "start": 15,
-          "end": 33,
-          "check": "5a71a205",
+          "end": 54,
+          "check": "9dd95c78",
           "name": "Pius de Pietrelcina",
           "qid": "Q193754"
         },
@@ -139795,8 +139795,8 @@
           "kind": "person",
           "where": "text",
           "start": 28,
-          "end": 49,
-          "check": "2eedc834",
+          "end": 68,
+          "check": "1a7d4bc6",
           "name": "Bernardinus de Feltria",
           "qid": "Q320878"
         },
@@ -157831,8 +157831,8 @@
           "kind": "person",
           "where": "text",
           "start": 33,
-          "end": 53,
-          "check": "352564a9",
+          "end": 74,
+          "check": "d50f31d7",
           "name": "Pius a Sancto Aloysio",
           "qid": "Q2635833"
         }
@@ -165836,9 +165836,9 @@
           "where": {
             "footnote": 1
           },
-          "start": 124,
+          "start": 118,
           "end": 156,
-          "check": "a30b777b",
+          "check": "5c59d263",
           "name": "Agnes Zudaire y Galdeano",
           "qid": "Q141945811"
         },
@@ -187337,8 +187337,8 @@
           "kind": "person",
           "where": "text",
           "start": 28,
-          "end": 48,
-          "check": "946b25e9",
+          "end": 73,
+          "check": "61074d88",
           "name": "Ioannes Andreas Houben",
           "qid": "Q1396004"
         }
@@ -209918,8 +209918,8 @@
           "kind": "person",
           "where": "text",
           "start": 17,
-          "end": 30,
-          "check": "d5aef9ff",
+          "end": 52,
+          "check": "ccfe1e83",
           "name": "Aemilia d'Oultremont",
           "qid": "Q1154440"
         },
@@ -211445,8 +211445,8 @@
           "kind": "person",
           "where": "text",
           "start": 49,
-          "end": 66,
-          "check": "7e34cc8a",
+          "end": 89,
+          "check": "bfb2d2db",
           "name": "Thomasina Ortiz Real",
           "qid": "Q2056038"
         }
@@ -211712,8 +211712,8 @@
           "kind": "person",
           "where": "text",
           "start": 39,
-          "end": 63,
-          "check": "69bac5f1",
+          "end": 84,
+          "check": "2196a3cf",
           "name": "Gabriel a Virgine Perdolenti",
           "qid": "Q374467"
         }
@@ -221436,8 +221436,8 @@
           "kind": "person",
           "where": "text",
           "start": 40,
-          "end": 54,
-          "check": "20e6cc27",
+          "end": 99,
+          "check": "9a2f8577",
           "name": "Franciscus Iosephus Lopez-Caamano",
           "qid": "Q2698619"
         },
@@ -232431,8 +232431,8 @@
           "kind": "person",
           "where": "text",
           "start": 43,
-          "end": 66,
-          "check": "ee04b6a3",
+          "end": 85,
+          "check": "2728f27d",
           "name": "Barbara Avrillot",
           "qid": "Q435776"
         },
@@ -235493,8 +235493,8 @@
           "kind": "person",
           "where": "text",
           "start": 28,
-          "end": 50,
-          "check": "bfb2ce89",
+          "end": 76,
+          "check": "6aaba459",
           "name": "Rosa Virginia Pelletier",
           "qid": "Q276608"
         }
@@ -242180,8 +242180,8 @@
           "kind": "person",
           "where": "text",
           "start": 28,
-          "end": 59,
-          "check": "fefbbb9c",
+          "end": 88,
+          "check": "8a42edcd",
           "name": "Catharina Symon de Longprey",
           "qid": "Q169541"
         }
@@ -258910,8 +258910,8 @@
           "kind": "person",
           "where": "text",
           "start": 27,
-          "end": 58,
-          "check": "9b89f74f",
+          "end": 84,
+          "check": "a048f005",
           "name": "Maria Rosa Molas Vallve",
           "qid": "Q445228"
         }
@@ -291584,8 +291584,8 @@
           "kind": "person",
           "where": "text",
           "start": 40,
-          "end": 50,
-          "check": "3b623543",
+          "end": 80,
+          "check": "8795e5a5",
           "name": "Franciscus Nourry",
           "qid": "Q3606373"
         },
@@ -291607,8 +291607,8 @@
           "kind": "person",
           "where": "text",
           "start": 83,
-          "end": 91,
-          "check": "ae936d04",
+          "end": 128,
+          "check": "2b9e98ed",
           "name": "Gundisalvus Vaz Lopez-Netto",
           "qid": "Q11736716"
         },
@@ -292517,8 +292517,8 @@
           "kind": "person",
           "where": "text",
           "start": 29,
-          "end": 46,
-          "check": "d63ca704",
+          "end": 70,
+          "check": "ad479f1c",
           "name": "Maria Helena MacKillop",
           "qid": "Q275976"
         }
@@ -295200,8 +295200,8 @@
           "kind": "person",
           "where": "text",
           "start": 27,
-          "end": 41,
-          "check": "c3590678",
+          "end": 69,
+          "check": "40d55648",
           "name": "Marcus de Aviano",
           "qid": "Q833908"
         }
@@ -310218,8 +310218,8 @@
           "kind": "person",
           "where": "text",
           "start": 51,
-          "end": 80,
-          "check": "4a1c0965",
+          "end": 96,
+          "check": "5263735d",
           "name": "Dina Belanger",
           "qid": "Q3028232"
         }
@@ -314876,8 +314876,8 @@
           "kind": "person",
           "where": "text",
           "start": 30,
-          "end": 49,
-          "check": "c46e99b7",
+          "end": 79,
+          "check": "addfc954",
           "name": "Laurentius Villanueva Larrayoz",
           "qid": "Q141944616"
         },
@@ -322348,8 +322348,8 @@
           "kind": "person",
           "where": "text",
           "start": 15,
-          "end": 33,
-          "check": "0bd6dafc",
+          "end": 54,
+          "check": "599cc23d",
           "name": "Pius de Pietrelcina",
           "qid": "Q193754"
         },
@@ -324097,8 +324097,8 @@
           "kind": "person",
           "where": "text",
           "start": 28,
-          "end": 45,
-          "check": "10be4157",
+          "end": 68,
+          "check": "be46688d",
           "name": "Teresia Rosat Balasch",
           "qid": "Q101402092"
         },
@@ -324673,8 +324673,8 @@
           "kind": "person",
           "where": "text",
           "start": 15,
-          "end": 35,
-          "check": "32c19d7c",
+          "end": 54,
+          "check": "d249433f",
           "name": "Bernardinus de Feltria",
           "qid": "Q320878"
         },
@@ -330020,8 +330020,8 @@
           "kind": "person",
           "where": "text",
           "start": 39,
-          "end": 49,
-          "check": "8ba88b47",
+          "end": 68,
+          "check": "81005200",
           "name": "Maria Rosa Durocher",
           "qid": "Q2318492"
         }
@@ -332707,8 +332707,8 @@
           "kind": "person",
           "where": "text",
           "start": 15,
-          "end": 39,
-          "check": "cab9ca1b",
+          "end": 58,
+          "check": "adf60657",
           "name": "Felix de Nicola",
           "qid": "Q729811"
         }
@@ -360992,8 +360992,8 @@
           "kind": "person",
           "where": "text",
           "start": 16,
-          "end": 30,
-          "check": "5192b96a",
+          "end": 51,
+          "check": "3d72a3d8",
           "name": "Benedicta Rossello",
           "qid": "Q1896008"
         }
