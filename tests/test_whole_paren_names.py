@@ -1,0 +1,93 @@
+"""A person mark covers the whole printed "Religious (Secular) Surname", whichever of the names the person is
+stored under (#325). Names here are invented; the corpus check reads the private martyrology-texts when it is
+checked out beside crmedr (or at MARTYROLOGY_TEXTS) and is skipped otherwise."""
+import json
+import os
+import re
+import sys
+import unittest
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / "scripts"))
+
+import extract_mentions as em  # noqa: E402
+from extract_typology import load_texts  # noqa: E402
+
+
+def person_marks(text, persons, lang="la"):
+    ms, _, _ = em.eulogy_mentions(text, [], [], persons, lang=lang, place_qid=lambda it: None,
+                                  person_qid=lambda n: None)
+    return [text[m["start"]:m["end"]] for m in ms if m["kind"] == "person"]
+
+
+class WholeParenNameTest(unittest.TestCase):
+    def test_found_under_the_religious_name(self):
+        text = "Romæ, beáti Nemónis de Fictía (Fictíni) Nemau, religiósi."
+        self.assertEqual(person_marks(text, [{"name": "Nemo de Fictia", "where": "text"}]),
+                         ["Nemónis de Fictía (Fictíni) Nemau"])
+
+    def test_found_under_the_secular_name(self):
+        text = "Romæ, beáti Nemónis de Fictía (Fictíni) Nemau, religiósi."
+        self.assertEqual(person_marks(text, [{"name": "Fictinus Nemau", "where": "text", "also": ["Nemo de Fictia"]}]),
+                         ["Nemónis de Fictía (Fictíni) Nemau"])
+
+    def test_a_title_opening_the_sentence_is_left_out(self):
+        text = "Sancti Nemónis (Fictíni) Nemau, presbýteri."
+        self.assertEqual(person_marks(text, [{"name": "Nemo", "where": "text"}]), ["Nemónis (Fictíni) Nemau"])
+
+    def test_no_surname_after_the_parenthesis_adds_nothing(self):
+        text = "Romæ, beátæ Nemónis (Fictínæ), vírginis."
+        self.assertEqual(person_marks(text, [{"name": "Nemo", "where": "text"}]), ["Nemónis"])
+
+    def test_the_comma_after_the_surname_is_left_out(self):
+        text = "Romæ, beátæ Nemónis a Iesu (Fictínæ) d’Nemau, vírginis."
+        self.assertEqual(person_marks(text, [{"name": "Nemo a Iesu", "where": "text"}]),
+                         ["Nemónis a Iesu (Fictínæ) d’Nemau"])
+
+    def test_italian_widened_over_secular_name_and_surname(self):
+        self.assertEqual(em.with_paren_tail("A Roma, beata Nema di Gesù (Fictina) Nemau, vergine.", (14, 27), []),
+                         (14, 42))
+
+    def test_italian_stops_at_another_mention(self):
+        text = "A Roma, beato Nemo (Fictino) Nemau da Fictia, sacerdote."
+        place = text.index("Fictia")
+        start, end = em.with_paren_tail(text, (14, 18), [(place, place + 6)])
+        self.assertEqual(text[start:end], "Nemo (Fictino) Nemau")
+
+    def test_italian_without_a_surname_is_unchanged(self):
+        self.assertEqual(em.with_paren_tail("A Roma, beata Nema (Fictina), vergine.", (14, 18), []), (14, 18))
+
+
+def _texts_repo():
+    path = Path(os.environ.get("MARTYROLOGY_TEXTS", ROOT.parent / "martyrology-texts"))
+    return path if (path / "data" / "editions").is_dir() else None
+
+
+# A "(Name) Surname" right after a mark: the mark stopped before the rest of the printed name.
+AFTER = re.compile(r"\s*\([^()]{1,80}\)\s*[A-ZÀ-ÝĐŁŚŠŽŻČĆ]")
+
+
+@unittest.skipUnless(_texts_repo(), "martyrology-texts is not checked out")
+class NoMarkStopsBeforeParenNameTest(unittest.TestCase):
+    def test_no_person_mark_stops_right_before_a_paren_name_and_surname(self):
+        repo = _texts_repo()
+        mentions = json.loads((ROOT / "data" / "mentions.json").read_text(encoding="utf-8"))["editions"]
+        for edition in ("martyrologium_romanum_2004", "martyrologium_romanum_2004_it_IT"):
+            texts = load_texts(repo, edition)
+            notes = json.loads((repo / "data" / "editions" / edition / "footnotes.json").read_text(encoding="utf-8"))
+            stopped = []
+            for mrid, marks in mentions[edition].items():
+                for m in marks:
+                    if m["kind"] != "person":
+                        continue
+                    src = texts.get(mrid, "") if m["where"] == "text" else em.nth_note(notes.get(mrid, []),
+                                                                                      m["where"]["footnote"])
+                    src = src.get("text", "") if isinstance(src, dict) else src or ""
+                    if AFTER.match(src, m["end"]):
+                        stopped.append((mrid, m["where"], m.get("name")))
+            self.assertEqual(stopped, [], edition)
+
+
+if __name__ == "__main__":
+    unittest.main()

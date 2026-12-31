@@ -45,7 +45,7 @@ from mentions_italian import ItalianNames, by_position, curated_forms, runs, sur
 from extract_places import ROLES
 from mentions_text import (back_ref_span, find_person, find_place, fold_map, free, from_utf16, nth_place,
                            partial_span, utf16)
-from persons_text import name_key, name_subjects, person_key
+from persons_text import CAP, PAREN_NAME, name_key, name_subjects, person_key
 
 
 # The other name printed right after a person: "Kingae seu Cunegundis", "Dativus, qui et Sanator".
@@ -92,6 +92,54 @@ def with_surname_after(src, span, ends, taken):
         # Back to the run's start only from inside its parenthesis: never over an honorific ("Santa").
         return run if before.count("(") > before.count(")") else (span[0], run[1])
     return span
+
+
+# A title before a name, capitalized where a sentence opens with it: "Sancti Sarbélii (Ioséphi) Makhlūf".
+HONORIFIC = re.compile(r"(?:(?:S|s)anct(?:us|i|o|um|a|ae|æ|am)|(?:B|b)e[aá]t(?:us|i|o|um|a|ae|æ|am))\s+")
+
+
+def with_paren_name(src, span, taken):
+    """A Latin person's span widened over the whole printed "Religious (Secular) Surname" it is part of,
+    whichever of the three it was found under: «Petri de Alcántara (Lauréntii) Villanueva Larráyoz»
+    whether found as "Petrus de Alcantara" or as "Laurentius Villanueva Larrayoz" (#325); unless the
+    words added are taken by another mention (`taken`: the persons' marks; a place inside the name, «de
+    Vindocíno», keeps its own mark inside the person's)."""
+    for m in PAREN_NAME.finditer(src):
+        surname = m.group(3).rstrip().rstrip(",;.:")
+        if not surname:
+            continue  # no surname after the parenthesis ("Maríæ a Iesu (Vincéntiæ), ..."): nothing to add
+        title = HONORIFIC.match(m.group(1))
+        start, end = m.start() + (title.end() if title else 0), m.start(3) + len(surname)
+        if end <= span[0] or start >= span[1]:
+            continue  # another person's name
+        wide = (min(start, span[0]), max(end, span[1]))
+        if free((wide[0], span[0]), taken) and free((span[1], wide[1]), taken):
+            return wide
+        return span
+    return span
+
+
+# The "(Secular) Surname" printed right after a religious name, the surname as PAREN_NAME reads it.
+PAREN_TAIL = re.compile(rf"\s*\(([^()]{{1,80}})\)\s*((?:(?:{CAP}|de|del|della|la|y|da|do|dos|van|von|d['’]\S+)"
+                        rf"(?:\s+|(?=[,;.:])|$))*)")
+LOWER_TAIL = re.compile(r"(?:\s+(?:de|del|della|la|y|da|do|dos|van|von))+\s*$")
+
+
+def with_paren_tail(src, span, taken, surnames=()):
+    """A person's span that stops right before "(Secular) Surname" widened over it, up to the first word
+    another mention in `taken` (the persons' marks; a place keeps its own mark inside) takes: «Maria Rosa (Eulalia) Durochet», «Agatangelo (Francesco) Nourry da Vendôme»
+    (#325). Unchanged when no capitalized surname follows the parenthesis, or when the person's `surnames`
+    (the last words of their names) are known and none of them is printed there: another person's name."""
+    m = PAREN_TAIL.match(src, span[1])
+    if not m:
+        return span
+    tail = fold_map(m.group(0))[0]
+    if surnames and not any(re.search(rf"(?<!\w){re.escape(fold_map(e)[0])}(?!\w)", tail) for e in surnames):
+        return span
+    end = m.start(2) + len(m.group(2).rstrip().rstrip(",;.:"))
+    end = min([end] + [a for a, b in taken if span[1] <= a < end])
+    end = span[1] + len(LOWER_TAIL.sub("", src[span[1]:end].rstrip()))
+    return (span[0], end) if end > m.end(1) + 1 and src[m.start(2):end][:1].isupper() else span
 
 
 def name_pieces(src, span, joiner=JOINER):
@@ -310,6 +358,9 @@ def eulogy_mentions(text, notes, places, persons, *, lang, place_qid, person_qid
         if lang == "it":
             span = with_surname_after(src, span, p.get("ends", []), both)
             span = with_italian_bynames(src, span, both, p.get("other_names"), len(name.split()) > 1)
+            span = with_paren_tail(src, span, spans("person", where), p.get("surnames", []))
+        else:
+            span = with_paren_name(src, span, spans("person", where))
         if p.get("also"):
             span = with_variant(src, span, both)  # "Kingae seu Cunegundis": one mention
             if under != name:
@@ -1176,9 +1227,12 @@ def italian_persons(persons, names, latin, person_twins, misprints=()):
             if p.get("also"):
                 q["other_names"] = True  # the Italian's "o": another name of the person, not "or"
             q["forms"], q["ends"] = names.forms(mrid, p["name"]), names.surname(p["name"])
+            # The last words of the person's names, the surname a "(Secular) Surname" after the mark must hold
+            q["surnames"] = list(dict.fromkeys(n.split()[-1] for n in [p["name"], *p.get("also", [])] if n.split()))
             for intended, printed in misprinted.get((mrid, where_key(p["where"])), []):
                 word = re.compile(rf"(?<!\w){re.escape(intended)}(?!\w)")
                 q["forms"] = list(dict.fromkeys([f2 for f in q["forms"] for f2 in (word.sub(printed, f), f)]))
+                q["surnames"] = list(dict.fromkeys([f2 for f in q["surnames"] for f2 in (f, word.sub(printed, f))]))
             if (p["name"], p.get("n")) in rank:
                 q["rank"] = rank[(p["name"], p.get("n"))]
             out[mrid].append(q)
