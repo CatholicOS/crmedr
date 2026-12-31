@@ -21258,14 +21258,17 @@
           "where": "text"
         }
       ],
-      "mr:0603-petrus-dong": [
+      "mr:0603-paulus-dong": [
         {
-          "id": "mr:0603-petrus-dong/petrus-dong",
-          "name": "Petrus Dong",
+          "id": "mr:0603-paulus-dong/paulus-dong",
+          "name": "Paulus Dong",
+          "also": [
+            "Petrus Dong"
+          ],
           "where": "text"
         },
         {
-          "id": "mr:0603-petrus-dong/tu-duc",
+          "id": "mr:0603-paulus-dong/tu-duc",
           "name": "Tu Duc",
           "where": "text",
           "role": "mentioned"
