@@ -15470,6 +15470,10 @@
         "basis": "death",
         "source": "estimate"
       },
+      "item": {
+        "wikidata": "Q143559612",
+        "kind": "group"
+      },
       "same_eulogy": [
         "mr:0128-plurimi-martyres-alexandriae-ab-arianis"
       ]
@@ -21341,6 +21345,10 @@
         "to": 300,
         "circa": true,
         "source": "estimate"
+      },
+      "item": {
+        "wikidata": "Q143559614",
+        "kind": "group"
       }
     },
     {
@@ -26832,6 +26840,10 @@
         "circa": true,
         "source": "estimate"
       },
+      "item": {
+        "wikidata": "Q143559616",
+        "kind": "group"
+      },
       "edition_notes": {
         "martyrologium_romanum_2004_en_unofficial": "Translation error: \"were most cruelly scourged\" where the Latin has \"sævíssime cæsi\" (most cruelly slain)."
       }
@@ -28180,6 +28192,10 @@
         "to": 400,
         "circa": true,
         "source": "estimate"
+      },
+      "item": {
+        "wikidata": "Q143559617",
+        "kind": "group"
       }
     },
     {
@@ -50284,6 +50300,10 @@
         "to": 400,
         "circa": true,
         "source": "estimate"
+      },
+      "item": {
+        "wikidata": "Q143559618",
+        "kind": "group"
       }
     },
     {
@@ -83120,6 +83140,10 @@
         "to": 300,
         "circa": true,
         "source": "estimate"
+      },
+      "item": {
+        "wikidata": "Q143559619",
+        "kind": "group"
       }
     },
     {
