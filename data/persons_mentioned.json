@@ -4920,7 +4920,7 @@
       }
     }
   ],
-  "mr:0220-serapion-alexandriae": [
+  "mr:0220-serapion-alexandriae-sub-decio": [
     {
       "name": "Decius",
       "where": "text",
@@ -7369,7 +7369,7 @@
       }
     }
   ],
-  "mr:0317-plurimi-martyres-alexandriae": [
+  "mr:0317-plurimi-martyres-alexandriae-sub-theodosio": [
     {
       "name": "Theodosius",
       "where": "text",
@@ -14532,7 +14532,7 @@
       }
     }
   ],
-  "mr:0521-martyres-alexandriae": [
+  "mr:0521-martyres-alexandriae-sub-constantio": [
     {
       "name": "Constantius",
       "where": "text",
@@ -20333,7 +20333,7 @@
       }
     }
   ],
-  "mr:0713-serapion-alexandriae": [
+  "mr:0713-serapion-alexandriae-sub-severo": [
     {
       "name": "Septimius Severus",
       "where": "text",
@@ -23931,7 +23931,7 @@
       }
     }
   ],
-  "mr:0810-martyres-alexandriae": [
+  "mr:0810-martyres-alexandriae-sub-valeriano": [
     {
       "name": "Valerianus",
       "where": "text",

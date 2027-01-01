@@ -122,7 +122,7 @@
 | 8 | 11 | `mr:0208-stephanus-mureti` |  | FR | dies_natalis |  |  |
 | 8 | 12 | `mr:0208-iosephina-gabriela-bonino` | * | IT | dies_natalis |  | 2004 English: Translation error: "Savona" where the Latin has "Saviliáni" (Savigliano). |
 | 9 | 1 | `mr:0209-apollonia-alexandriae` |  | EG | commemoratio |  |  |
-| 9 | 2 | `mr:0209-plurimi-martyres-alexandriae` |  | EG | dies_natalis |  |  |
+| 9 | 2 | `mr:0209-plurimi-martyres-alexandriae-ab-arianis` |  | EG | dies_natalis | same as `mr:0128-plurimi-martyres-alexandriae-ab-arianis` |  |
 | 9 | 3 | `mr:0209-primus-et-donatus` |  | DZ | commemoratio |  |  |
 | 9 | 4 | `mr:0209-maro-apameae` |  | SY | dies_natalis |  |  |
 | 9 | 5 | `mr:0209-teliavus-landaviensis` | * | GB | dies_natalis |  |  |
@@ -241,7 +241,7 @@
 | 19 | 10 | `mr:0219-elisabeth-picenardi` | * | IT | dies_natalis |  |  |
 | 19 | 11 | `mr:0219-lucia-yi-zhenmei` |  | CN | dies_natalis |  |  |
 | 19 | 12 | `mr:0219-iosephus-zaplata` | * | DE | dies_natalis |  |  |
-| 20 | 1 | `mr:0220-serapion-alexandriae` |  | EG | commemoratio | same as `mr:1114-serapion-alexandriae` |  |
+| 20 | 1 | `mr:0220-serapion-alexandriae-sub-decio` |  | EG | commemoratio | same as `mr:1114-serapion-alexandriae-sub-decio` |  |
 | 20 | 2 | `mr:0220-quinque-martyres-tyri` |  | LB | commemoratio |  |  |
 | 20 | 3 | `mr:0220-tyrannion-tyri` |  | TR | commemoratio |  |  |
 | 20 | 4 | `mr:0220-eleutherius-tornaci` |  | BE | dies_natalis |  |  |

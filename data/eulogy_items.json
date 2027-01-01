@@ -263,7 +263,7 @@
       "status": "unresolved",
       "note": "no Wikidata item for this group: searched by name, place and day (label and full-text search), 2026-10-31"
     },
-    "mr:0209-plurimi-martyres-alexandriae": {
+    "mr:0209-plurimi-martyres-alexandriae-ab-arianis": {
       "wikidata": null,
       "kind": null,
       "status": "unresolved",
@@ -431,7 +431,7 @@
       "kind": "group",
       "status": "reviewed"
     },
-    "mr:0317-plurimi-martyres-alexandriae": {
+    "mr:0317-plurimi-martyres-alexandriae-sub-theodosio": {
       "wikidata": null,
       "kind": null,
       "status": "unresolved",
@@ -701,7 +701,7 @@
       "kind": "group",
       "status": "reviewed"
     },
-    "mr:0521-martyres-alexandriae": {
+    "mr:0521-martyres-alexandriae-sub-constantio": {
       "wikidata": null,
       "kind": null,
       "status": "unresolved",
@@ -1459,7 +1459,7 @@
       "status": "reviewed",
       "note": "rejected Q3397770: a larger or different group than this eulogy commemorates (review 2026-10-31)"
     },
-    "mr:0810-martyres-alexandriae": {
+    "mr:0810-martyres-alexandriae-sub-valeriano": {
       "wikidata": null,
       "kind": null,
       "status": "unresolved",

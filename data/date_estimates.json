@@ -272,7 +272,7 @@
    "probability": 0.67,
    "confidence": 0.66
   },
-  "mr:0209-plurimi-martyres-alexandriae": {
+  "mr:0209-plurimi-martyres-alexandriae-ab-arianis": {
    "century": "c4",
    "probability": 0.93,
    "confidence": 0.93
@@ -497,7 +497,7 @@
    "probability": 0.39,
    "confidence": 0.36
   },
-  "mr:0317-plurimi-martyres-alexandriae": {
+  "mr:0317-plurimi-martyres-alexandriae-sub-theodosio": {
    "century": "c4",
    "probability": 0.87,
    "confidence": 0.86
@@ -1037,7 +1037,7 @@
    "probability": 0.63,
    "confidence": 0.61
   },
-  "mr:0521-martyres-alexandriae": {
+  "mr:0521-martyres-alexandriae-sub-constantio": {
    "century": "c4",
    "probability": 0.99,
    "confidence": 0.99
@@ -1722,7 +1722,7 @@
    "probability": 0.96,
    "confidence": 0.96
   },
-  "mr:0810-martyres-alexandriae": {
+  "mr:0810-martyres-alexandriae-sub-valeriano": {
    "century": "c3",
    "probability": 1.0,
    "confidence": 1.0

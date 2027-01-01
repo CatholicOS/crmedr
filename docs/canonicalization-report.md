@@ -1874,3 +1874,24 @@ Curator's decision, 2027-01-01.
 mr:0709-maria-a-iesu-crucifixo (CEI only) is named by her secular name, as the rule for a consecrated person gives: mr:0709-maria-petkovic.
 
 mr:1223-maria-margarita is renamed mr:1223-maria-margarita-d-youville: «Maria Margarita» alone names no one, and the print gives her surname after a particle with no parenthesis («Maríæ Margarítæ d’Youville»), kept in the slug as in mr:0222-aemilia-d-oultremont. Her person is curated with the whole name (`data/persons_curated.json`), so its ID is …/maria-margarita-d-youville. Curator's decision, 2027-01-01.
+
+**Martyrs of Alexandria, by their persecution.** Several martyrs and groups of Alexandria shared a slug though they are
+different subjects; as all died at Alexandria, the disambiguator names the persecution as the lead prints it
+(curator's decision, 2027-01-01):
+
+| Old ID | New ID | Why |
+|---|---|---|
+| mr:0220-serapion-alexandriae | mr:0220-serapion-alexandriae-sub-decio | under Decius, c. 249 (Dionysius of Alexandria in Eusebius, HE 6.41); Q3955785 |
+| mr:0713-serapion-alexandriae | mr:0713-serapion-alexandriae-sub-severo | burned under Septimius Severus and the prefect Aquila (206-211); it had been linked to Q3955785, and Q143558317 was created for him |
+| mr:1114-serapion-alexandriae | mr:1114-serapion-alexandriae-sub-decio | the 1630/1749 eulogy of mr:0220 («sub Decio Principe»), now linked as `same_eulogy` |
+| mr:0209-plurimi-martyres-alexandriae | mr:0209-plurimi-martyres-alexandriae-ab-arianis | killed by the Arians during the synaxis (356); the 2004 text names no emperor |
+| mr:0128-martyres-alexandriae | mr:0128-plurimi-martyres-alexandriae-ab-arianis | its 1749 eulogy («a factione Syriani, Ducis Ariani»), now linked as `same_eulogy` |
+| mr:0317-plurimi-martyres-alexandriae | mr:0317-plurimi-martyres-alexandriae-sub-theodosio | seized by the worshippers of Serapis under Theodosius |
+| mr:0521-martyres-alexandriae | mr:0521-martyres-alexandriae-sub-constantio | killed at Pentecost under Constantius by the Arian bishop George |
+| mr:0810-martyres-alexandriae | mr:0810-martyres-alexandriae-sub-valeriano | under Valerian and the prefect Aemilianus |
+| mr:1030-martyres-alexandriae | mr:1030-martyres-alexandriae-sub-decio | 1749 only: thirteen martyrs with Julian, Eunus and Macarius under Decius |
+
+mr:0321-martyres-alexandrini (Good Friday, under Constantius and Philagrius) and
+mr:0228-presbyteri-diaconi-plurimi-alexandriae (the plague under Gallienus) keep their slugs, which no other eulogy shares.
+The 1749 mr:0513-martyres-alexandriae (killed by the Arians in the church of Theonas) keeps its ID: whether it is the
+attack of 356 again (mr:0209) or another commemoration is open.

@@ -9268,8 +9268,7 @@
       "mr:1226-secundus-pollo"
     ],
     "Q3955785": [
-      "mr:0220-serapion-alexandriae",
-      "mr:0713-serapion-alexandriae"
+      "mr:0220-serapion-alexandriae-sub-decio"
     ],
     "Q3955787": [
       "mr:0321-serapion-aegypti"
@@ -20453,6 +20452,9 @@
     ],
     "Q143123647": [
       "mr:0126-xenophon-et-maria"
+    ],
+    "Q143558317": [
+      "mr:0713-serapion-alexandriae-sub-severo"
     ]
   }
 }

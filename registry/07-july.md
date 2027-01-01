@@ -169,7 +169,7 @@
 | 13 | (1) | `mr:0713-henricus-imperator` |  | DE | dies_natalis | same as `mr:0714-henricus-imperator`; same as `mr:0715-henricus-imperator` | 2004 Latin: Source error: "in Francónia" (in Franconia), but Grona near Göttingen lies in Saxony. |
 | 13 | 2 | `mr:0713-esdras-scriba` |  | IQ | commemoratio |  |  |
 | 13 | 3 | `mr:0713-silas-discipulus` |  |  | commemoratio |  |  |
-| 13 | 4 | `mr:0713-serapion-alexandriae` |  | EG | dies_natalis |  |  |
+| 13 | 4 | `mr:0713-serapion-alexandriae-sub-severo` |  | EG | dies_natalis |  |  |
 | 13 | 5 | `mr:0713-myrope-chii` |  | GR | dies_natalis |  |  |
 | 13 | 6 | `mr:0713-alexander-et-socii` |  | TR | dies_natalis |  |  |
 | 13 | 7 | `mr:0713-eugenius-carthaginensis` |  | FR | dies_natalis |  |  |

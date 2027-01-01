@@ -1157,13 +1157,16 @@
   "country": "IT"
  },
  {
-  "id": "mr:0128-martyres-alexandriae",
+  "id": "mr:0128-plurimi-martyres-alexandriae-ab-arianis",
   "month": 1,
   "day": 28,
   "entry": 5,
   "deprecated": true,
   "attested_in": "martyrologium_romanum_1749",
-  "country": "EG"
+  "country": "EG",
+  "same_eulogy": [
+   "mr:0209-plurimi-martyres-alexandriae-ab-arianis"
+  ]
  },
  {
   "id": "mr:0128-leonides-et-socii",
@@ -13090,7 +13093,7 @@
   "country": null
  },
  {
-  "id": "mr:1030-martyres-alexandriae",
+  "id": "mr:1030-martyres-alexandriae-sub-decio",
   "month": 10,
   "day": 30,
   "entry": 6,
@@ -13724,7 +13727,7 @@
   ]
  },
  {
-  "id": "mr:1114-serapion-alexandriae",
+  "id": "mr:1114-serapion-alexandriae-sub-decio",
   "month": 11,
   "day": 14,
   "entry": 4,
@@ -13732,7 +13735,7 @@
   "attested_in": "martyrologium_romanum_1749",
   "country": "EG",
   "same_eulogy": [
-   "mr:0220-serapion-alexandriae"
+   "mr:0220-serapion-alexandriae-sub-decio"
   ]
  },
  {
