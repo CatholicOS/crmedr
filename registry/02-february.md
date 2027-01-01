@@ -199,7 +199,7 @@
 | 15 | 10 | `mr:0215-angelus-scarpetti` | * | IT | dies_natalis |  |  |
 | 15 | 11 | `mr:0215-claudius-la-colombiere` |  | FR | dies_natalis |  |  |
 | 16 | 1 | `mr:0216-iuliana-campaniae` |  | IT | dies_natalis |  |  |
-| 16 | 2 | `mr:0216-elias-et-socii` |  | IL | dies_natalis |  |  |
+| 16 | 2 | `mr:0216-elias-caesareae-et-socii` |  | IL | dies_natalis |  |  |
 | 16 | 3 | `mr:0216-maruthas-persicus` |  | IR | dies_natalis | same as `mr:1204-maruthas-persicus` |  |
 | 16 | 4 | `mr:0216-philippa-mareri` | * | IT | dies_natalis |  |  |
 | 16 | 5 | `mr:0216-nicolaus-paglia` | * | IT | commemoratio |  |  |
@@ -315,7 +315,7 @@
 | 27 | 9 | `mr:0227-gulielmus-richardson` | * | GB | dies_natalis |  |  |
 | 27 | 10 | `mr:0227-francisca-anna-a-virgine-perdolenti` | * | ES | dies_natalis |  |  |
 | 27 | 11 | `mr:0227-gabriel-a-virgine-perdolenti` | * | IT | dies_natalis |  | 2004 English: Translation error: "On the island of the Abruzzi" where the Latin has "Insulæ in Aprútio" (at Isola del Gran Sasso, in the Abruzzi). |
-| 27 | 12 | `mr:0227-maria-a-iesu` | * | FR | dies_natalis |  |  |
+| 27 | 12 | `mr:0227-maria-a-iesu-deluil-martiny` | * | FR | dies_natalis |  |  |
 | 27 | 13 | `mr:0227-carolina-brader` | * | CO | dies_natalis |  |  |
 | 28 | 1 | `mr:0228-presbyteri-diaconi-plurimi-alexandriae` |  | EG | commemoratio |  |  |
 | 28 | 2 | `mr:0228-romanus-lugdunensis` |  | FR | depositio |  |  |

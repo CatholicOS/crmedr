@@ -2102,7 +2102,7 @@ EDITION_NOTES = {
             "founders; the 2004 edition commemorates the seven founders together."
         ),
     },
-    "mr:0709-maria-a-iesu-crucifixo": {
+    "mr:0709-maria-petkovic": {
         EDITION_IT: (
             "Absent from the Latin editio altera 2004 print, whose July 9 ends at entry 10*. Bl. "
             "Marija Petković was beatified on 6 June 2003."
@@ -2114,7 +2114,7 @@ EDITION_NOTES = {
             "with the gap left unrenumbered."
         ),
     },
-    "mr:0825-eusebius-et-socii": {
+    "mr:0825-eusebius-romae-et-socii": {
         EDITION_IT: (
             "Absent from the Latin editio altera 2004 print, where the day's numbered entries "
             "begin at 3 (Genesius) after the two unnumbered memorias."
@@ -4292,7 +4292,7 @@ REVIEW_EDITION_NOTES = {
             "in Christ)."
         ),
     },
-    "mr:0815-straton-et-socii": {
+    "mr:0815-straton-nicomediae-et-socii": {
         EDITION_EN: (
             "Translation error: \"Eutychius\" where the Latin has \"Euthychiáni\" (Eutychian)."
         ),
@@ -4535,7 +4535,7 @@ REVIEW_EDITION_NOTES = {
             "Translation error: \"Xagada\" where the Latin has \"Xagacía\"."
         ),
     },
-    "mr:0915-straton-et-socii": {
+    "mr:0915-straton-tomorum-et-socii": {
         EDITION_EN: (
             "Translation error: \"Stratonis\" where the Latin has \"Stratónis\" (of Straton)."
         ),
@@ -4580,7 +4580,7 @@ REVIEW_EDITION_NOTES = {
             "Translation error: \"Asias\" where the Latin has \"Asiáni\" (Asianus)."
         ),
     },
-    "mr:0921-eusebius-et-socii": {
+    "mr:0921-eusebius-gazae-et-socii": {
         EDITION_EN: (
             "Translation error: \"seized and killed\" where the Latin has \"discérpti atque "
             "necáti\" (torn to pieces and killed)."
@@ -4798,7 +4798,7 @@ REVIEW_EDITION_NOTES = {
             "Translation error: \"Campoli\" where the Latin has \"Campuliáni\" (Campugliano)."
         ),
     },
-    "mr:1023-ioannes-bonus-mantuanus": {
+    "mr:1023-ioannes-bonus-mantuae": {
         EDITION_EN: (
             "Translation error: \"having lost his mother\" where the Latin has \"matre relícta\" "
             "(having left his mother)."

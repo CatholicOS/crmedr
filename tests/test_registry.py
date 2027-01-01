@@ -549,8 +549,8 @@ class PerEditionPlacementsDataTest(unittest.TestCase):
     def test_cei_only_and_latin_only(self):
         absent = {r.EDITION_LA: {"absent": True}, r.EDITION_EN: {"absent": True}}
         cei_only = sorted(i for i, x in self.e.items() if x.get("editions", {}).get(r.EDITION_LA) == {"absent": True})
-        self.assertEqual(cei_only, ["mr:0709-maria-a-iesu-crucifixo", "mr:0712-proclus-et-hilarion",
-                                    "mr:0825-eusebius-et-socii", "mr:1210-marcus-antonius-durando"])
+        self.assertEqual(cei_only, ["mr:0709-maria-petkovic", "mr:0712-proclus-et-hilarion",
+                                    "mr:0825-eusebius-romae-et-socii", "mr:1210-marcus-antonius-durando"])
         for mr_id in cei_only:
             self.assertEqual(self.e[mr_id]["editions"], absent, mr_id)
         latin_only = sorted(i for i, x in self.e.items() if x.get("editions", {}).get(r.EDITION_IT) == {"absent": True})
@@ -559,7 +559,7 @@ class PerEditionPlacementsDataTest(unittest.TestCase):
 
     def test_august_25(self):
         self.assertEqual(self.e["mr:0825-genesius-arelatis"]["entry"], 3)
-        self.assertEqual(self.e["mr:0825-eusebius-et-socii"]["editions"],
+        self.assertEqual(self.e["mr:0825-eusebius-romae-et-socii"]["editions"],
                          {r.EDITION_LA: {"absent": True}, r.EDITION_EN: {"absent": True}})
 
     def test_asterisk_discrepancies_are_cei_overrides(self):

@@ -423,10 +423,10 @@ page scans of both editions):
   `mr:1210-…` (CEI), linked as `same_eulogy`. See "Per-edition placements".
 - **mr:0712-proclus-et-hilarion**: entry 1 at July 12 in the CEI edition; absent from the
   Latin print, whose July 12 numbering begins at 2 with the gap left unrenumbered.
-- **mr:0825-eusebius-et-socii**: entry 3 at August 25 in the CEI edition; absent from the
+- **mr:0825-eusebius-romae-et-socii**: entry 3 at August 25 in the CEI edition; absent from the
   Latin print, where the numbered entries begin at 3 (Genesius) after the two unnumbered
   memorias (Louis IX, Joseph Calasanz).
-- **mr:0709-maria-a-iesu-crucifixo**: entry 11\* at July 9 in the CEI edition;
+- **mr:0709-maria-petkovic**: entry 11\* at July 9 in the CEI edition;
   absent from the Latin print, whose July 9 ends at entry 10\*. (Bl. Marija Petković was
   beatified on 6 June 2003.)
 
@@ -696,14 +696,14 @@ subjects follow the slugs.
 | mr:0304-christophorus-bales | mr:0304-christophorus-bales-et-socii |
 | mr:0307-simeon-berneux | mr:0307-simeon-berneux-et-socii |
 | mr:0312-mygdo | mr:0312-mygdo-et-socii |
-| mr:0313-macedonius | mr:0313-macedonius-et-socii |
+| mr:0313-macedonius | mr:0313-macedonius-et-socii (since 2027-01-01 mr:0313-macedonius-nicomediae-et-socii) |
 | mr:0323-victorianus | mr:0323-victorianus-et-socii |
 | mr:0330-antonius-daveluy | mr:0330-antonius-daveluy-et-socii |
 | mr:0401-venantius | mr:0401-venantius-et-socii |
 | mr:0407-theodorus | mr:0407-theodorus-et-socii |
 | mr:0416-optatus | mr:0416-optatus-et-socii |
 | mr:0417-donnanus | mr:0417-donnanus-et-socii |
-| mr:0417-elias | mr:0417-elias-et-socii |
+| mr:0417-elias | mr:0417-elias-et-socii (since 2027-01-01 mr:0417-elias-cordubae-et-socii) |
 | mr:0428-paulus-pham-khac-khoan | mr:0428-paulus-pham-khac-khoan-et-socii |
 | mr:0430-amator | mr:0430-amator-et-socii |
 | mr:0501-torquatus | mr:0501-torquatus-et-socii |
@@ -713,7 +713,7 @@ subjects follow the slugs.
 | mr:0601-alphonsus-navarrete | mr:0601-alphonsus-navarrete-et-socii |
 | mr:0601-ischyrion | mr:0601-ischyrion-et-socii |
 | mr:0602-pothinus | mr:0602-pothinus-et-socii |
-| mr:0607-petrus | mr:0607-petrus-et-socii |
+| mr:0607-petrus | mr:0607-petrus-et-socii (since 2027-01-01 mr:0607-petrus-cordubae-et-socii) |
 | mr:0614-anastasius | mr:0614-anastasius-et-socii |
 | mr:0616-aureus | mr:0616-aureus-et-socii |
 | mr:0616-dominicus-nguyen | mr:0616-dominicus-nguyen-et-socii |
@@ -1817,3 +1817,54 @@ rerun still overwrites curated values, so its output is diffed, not committed as
   1-in-corpus Latin epithet may remain unconverted while surnames are protected.
 - The namespace prefix `mr:` and the anchor-edition choice are placeholders for
   committee decision; changing either is a mechanical rewrite.
+
+## Shared slugs across days (January 2027)
+
+A slug two different saints shared on different days gains a disambiguator, as rule 9
+does within a day: the place of death (or the see) in the locative/genitive, as the lead
+prints it, or an epithet where both died in the same place. A group of three or more keeps
+`-et-socii`, the place coming before it. The deprecated twins follow. The same saint on
+several days keeps one slug (the lint's same-subject rule): mr:0908-faustus-et-socii and
+mr:1003-faustus-et-socii are one Faustus, whom the 1003 eulogy has martyred under
+Diocletian, so they are unchanged, and only the Faustus of Córdoba gains his city.
+Curator's decision, 2027-01-01.
+
+| Old ID | New ID |
+|---|---|
+| mr:0102-ioannes-bonus | mr:0102-ioannes-bonus-mediolani |
+| mr:0107-iosephus-tuan | mr:0107-iosephus-tuan-agricola |
+| mr:0110-ioannes-bonus | mr:0110-ioannes-bonus-mediolani |
+| mr:0114-felix-nolae | mr:0114-felix-nolae-presbyter |
+| mr:0118-beatrix-estensis | mr:0118-beatrix-estensis-ferrariae |
+| mr:0216-elias-et-socii | mr:0216-elias-caesareae-et-socii |
+| mr:0227-maria-a-iesu | mr:0227-maria-a-iesu-deluil-martiny |
+| mr:0313-macedonius-et-socii | mr:0313-macedonius-nicomediae-et-socii |
+| mr:0325-quirinus-romae | mr:0325-quirinus-romae-pontiani |
+| mr:0417-elias-et-socii | mr:0417-elias-cordubae-et-socii |
+| mr:0428-eusebius-et-socii | mr:0428-eusebius-nicomediae-et-socii |
+| mr:0430-iosephus-tuan | mr:0430-iosephus-tuan-presbyter |
+| mr:0430-quirinus-romae | mr:0430-quirinus-romae-tribunus |
+| mr:0510-beatrix-estensis | mr:0510-beatrix-estensis-patavii |
+| mr:0515-petrus-et-socii | mr:0515-petrus-lampsaci-et-socii |
+| mr:0607-petrus-et-socii | mr:0607-petrus-cordubae-et-socii |
+| mr:0613-gerardus-claravallensis | mr:0613-gerardus-claravallensis-monachus |
+| mr:0709-maria-a-iesu-crucifixo | mr:0709-maria-petkovic |
+| mr:0719-macedonius-et-socii | mr:0719-macedonius-meri-et-socii |
+| mr:0815-straton-et-socii | mr:0815-straton-nicomediae-et-socii |
+| mr:0817-straton-et-socii | mr:0817-straton-nicomediae-et-socii |
+| mr:0819-andreas-et-socii | mr:0819-andreas-ciliciae-et-socii |
+| mr:0823-claudius-et-socii | mr:0823-claudius-aegearum-et-socii |
+| mr:0825-eusebius-et-socii | mr:0825-eusebius-romae-et-socii |
+| mr:0912-macedonius-et-socii | mr:0912-macedonius-meri-et-socii |
+| mr:0913-maria-a-iesu | mr:0913-maria-a-iesu-lopez-de-rivas |
+| mr:0915-straton-et-socii | mr:0915-straton-tomorum-et-socii |
+| mr:0921-eusebius-et-socii | mr:0921-eusebius-gazae-et-socii |
+| mr:0923-andreas-et-socii | mr:0923-andreas-africae-et-socii |
+| mr:1013-faustus-et-socii | mr:1013-faustus-cordubae-et-socii |
+| mr:1016-gerardus-claravallensis | mr:1016-gerardus-claravallensis-abbas |
+| mr:1023-ioannes-bonus | mr:1023-ioannes-bonus-mantuae |
+| mr:1030-claudius-et-socii | mr:1030-claudius-legionis-et-socii |
+| mr:1115-felix-nolae | mr:1115-felix-nolae-episcopus |
+| mr:1123-ioannes-bonus | mr:1123-ioannes-bonus-mantuae |
+
+mr:0709-maria-a-iesu-crucifixo (CEI only) is named by her secular name, as the rule for a consecrated person gives: mr:0709-maria-petkovic.

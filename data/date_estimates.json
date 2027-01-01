@@ -572,7 +572,7 @@
    "probability": 0.23,
    "confidence": 0.2
   },
-  "mr:0325-quirinus-romae": {
+  "mr:0325-quirinus-romae-pontiani": {
    "century": "c3",
    "probability": 0.47,
    "confidence": 0.45
@@ -817,7 +817,7 @@
    "probability": 0.38,
    "confidence": 0.35
   },
-  "mr:0428-eusebius-et-socii": {
+  "mr:0428-eusebius-nicomediae-et-socii": {
    "century": "c4",
    "probability": 0.59,
    "confidence": 0.57
@@ -1532,7 +1532,7 @@
    "probability": 0.43,
    "confidence": 0.4
   },
-  "mr:0719-macedonius-et-socii": {
+  "mr:0719-macedonius-meri-et-socii": {
    "century": "c4",
    "probability": 0.99,
    "confidence": 0.99
@@ -1777,7 +1777,7 @@
    "probability": 0.81,
    "confidence": 0.8
   },
-  "mr:0815-straton-et-socii": {
+  "mr:0815-straton-nicomediae-et-socii": {
    "century": "c3",
    "probability": 0.46,
    "confidence": 0.44
@@ -2037,7 +2037,7 @@
    "probability": 0.58,
    "confidence": 0.56
   },
-  "mr:0915-straton-et-socii": {
+  "mr:0915-straton-tomorum-et-socii": {
    "century": "c4",
    "probability": 0.89,
    "confidence": 0.89
@@ -2117,7 +2117,7 @@
    "probability": 0.44,
    "confidence": 0.41
   },
-  "mr:0921-eusebius-et-socii": {
+  "mr:0921-eusebius-gazae-et-socii": {
    "century": "c4",
    "probability": 0.97,
    "confidence": 0.97
@@ -2137,7 +2137,7 @@
    "probability": 0.27,
    "confidence": 0.24
   },
-  "mr:0923-andreas-et-socii": {
+  "mr:0923-andreas-africae-et-socii": {
    "century": "c3",
    "probability": 0.28,
    "confidence": 0.25
@@ -2312,7 +2312,7 @@
    "probability": 0.27,
    "confidence": 0.24
   },
-  "mr:1013-faustus-et-socii": {
+  "mr:1013-faustus-cordubae-et-socii": {
    "century": "c3",
    "probability": 0.71,
    "confidence": 0.7

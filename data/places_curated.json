@@ -109,7 +109,7 @@
       "person": "Gregorius Nazianzenus"
     }
   ],
-  "mr:0102-ioannes-bonus-mediolanensis": [
+  "mr:0102-ioannes-bonus-mediolani": [
     {
       "role": "mention",
       "la": "Génuæ",
@@ -1864,7 +1864,7 @@
       "la": "Anglia"
     }
   ],
-  "mr:0216-elias-et-socii": [
+  "mr:0216-elias-caesareae-et-socii": [
     {
       "role": "birth",
       "la": "Iámnia",
@@ -4787,7 +4787,7 @@
       "it": "Tyburn"
     }
   ],
-  "mr:0510-beatrix-estensis": [
+  "mr:0510-beatrix-estensis-patavii": [
     {
       "role": "foundation",
       "la": "cœnóbium Gémmulæ in cóllibus Eugáneis",
@@ -9047,7 +9047,7 @@
       "it": "monastero di Pelecete"
     }
   ],
-  "mr:0819-andreas-et-socii": [
+  "mr:0819-andreas-ciliciae-et-socii": [
     {
       "role": "death",
       "la": "angústiis Tauri montis",
@@ -10522,7 +10522,7 @@
       "occurrence_it": 2
     }
   ],
-  "mr:0923-andreas-et-socii": [
+  "mr:0923-andreas-africae-et-socii": [
     {
       "role": "captivity",
       "la": "Syracúsis",
@@ -11870,7 +11870,7 @@
       "it": "Langres"
     }
   ],
-  "mr:1023-ioannes-bonus-mantuanus": [
+  "mr:1023-ioannes-bonus-mantuae": [
     {
       "role": "journey",
       "la": "Itáliæ",

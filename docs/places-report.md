@@ -73,7 +73,7 @@ Entries whose text holds a role cue outside the opening place. Add the places th
 | `mr:0101-vincentius-maria-strambi` | ministry (episcopi maceratensis) | yes |
 | `mr:0101-marianus-konopinski` | death (occubuit) |  |
 | `mr:0102-basilius-magnus-et-gregorius-nazianzenus` | death (obiit); ministry (episcopus cæsariensis, episcopus sasimensis) | yes |
-| `mr:0102-ioannes-bonus-mediolanensis` | ministry (sedem) | yes |
+| `mr:0102-ioannes-bonus-mediolani` | ministry (sedem) | yes |
 | `mr:0103-genovefa-parisiorum` | birth (nata) | yes |
 | `mr:0104-abrunculus-lingonensis` | ministry (sedem) | yes |
 | `mr:0104-gregorius-lingonensis` | ministry (episcopus lingonensis) | yes |
@@ -139,7 +139,7 @@ Entries whose text holds a role cue outside the opening place. Add the places th
 | `mr:0213-iordanus-de-saxonia` | death (obiit) |  |
 | `mr:0214-cyrillus-et-methodius` | death (obdormivit); ministry (episcopus sirmiensis) | yes |
 | `mr:0215-sigfridus-vexsiae` | birth (oriundus) | yes |
-| `mr:0216-elias-et-socii` | birth (oriundus) | yes |
+| `mr:0216-elias-caesareae-et-socii` | birth (oriundus) | yes |
 | `mr:0217-petrus-yu-chong-nyul` | death (occubuit) |  |
 | `mr:0218-gulielmus-harrington` | birth (oriundus) | yes |
 | `mr:0218-ioannes-petrus-neel` | death (occubuit) |  |
@@ -512,7 +512,7 @@ Entries whose text holds a role cue outside the opening place. Add the places th
 | `mr:1020-iacobus-strepa` | ministry (episcopi haliciensis) | yes |
 | `mr:1021-petrus-yu-tae-chol` | birth (natus) |  |
 | `mr:1022-philippus-et-hermes` | ministry (episcopi heracleensis) | yes |
-| `mr:1023-ioannes-bonus-mantuanus` | birth (natus) | yes |
+| `mr:1023-ioannes-bonus-mantuae` | birth (natus) | yes |
 | `mr:1023-paulus-tong-viet-buong` | death (occubuit) |  |
 | `mr:1024-antonius-maria-claret` | death (obiit) | yes |
 | `mr:1024-martinus-vertavensis` | ministry (episcopus nannetensis) | yes |
@@ -876,7 +876,7 @@ Places the gazetteer knows, printed in a eulogy where no place item covers them:
 - `mr:1011-anastasius-schemaris`: Máximi, Románæ Ecclésiæ
 - `mr:1012-romanus-sitko`: Románi
 - `mr:1014-romanus-lysko`: Románi
-- `mr:1016-gerardus-claravallensis`: Claravallénsis
+- `mr:1016-gerardus-claravallensis-abbas`: Claravallénsis
 - `mr:1017-gilbertus-cisterci`: anglus
 - `mr:1017-isidorus-gagelin`: Parisiénsi
 - `mr:1017-osee-propheta`: Israel

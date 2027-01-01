@@ -458,7 +458,7 @@
   "country": "CY"
  },
  {
-  "id": "mr:0110-ioannes-bonus-mediolanensis",
+  "id": "mr:0110-ioannes-bonus-mediolani",
   "month": 1,
   "day": 10,
   "entry": 5,
@@ -466,7 +466,7 @@
   "attested_in": "martyrologium_romanum_1749",
   "country": "IT",
   "same_eulogy": [
-   "mr:0102-ioannes-bonus-mediolanensis"
+   "mr:0102-ioannes-bonus-mediolani"
   ]
  },
  {
@@ -9496,7 +9496,7 @@
   "country": "IT"
  },
  {
-  "id": "mr:0817-straton-et-socii",
+  "id": "mr:0817-straton-nicomediae-et-socii",
   "month": 8,
   "day": 17,
   "entry": 6,
@@ -9504,7 +9504,7 @@
   "attested_in": "martyrologium_romanum_1749",
   "country": "TR",
   "same_eulogy": [
-   "mr:0815-straton-et-socii"
+   "mr:0815-straton-nicomediae-et-socii"
   ]
  },
  {
@@ -10929,7 +10929,7 @@
   "country": "IT"
  },
  {
-  "id": "mr:0912-macedonius-et-socii",
+  "id": "mr:0912-macedonius-meri-et-socii",
   "month": 9,
   "day": 12,
   "entry": 5,
@@ -10937,7 +10937,7 @@
   "attested_in": "martyrologium_romanum_1749",
   "country": "TR",
   "same_eulogy": [
-   "mr:0719-macedonius-et-socii"
+   "mr:0719-macedonius-meri-et-socii"
   ]
  },
  {
@@ -14138,7 +14138,7 @@
   "country": "TR"
  },
  {
-  "id": "mr:1123-ioannes-bonus-mantuanus",
+  "id": "mr:1123-ioannes-bonus-mantuae",
   "month": 11,
   "day": 23,
   "entry": 8,
@@ -14146,7 +14146,7 @@
   "attested_in": "martyrologium_romanum_1914_en_unofficial",
   "country": "IT",
   "same_eulogy": [
-   "mr:1023-ioannes-bonus-mantuanus"
+   "mr:1023-ioannes-bonus-mantuae"
   ]
  },
  {

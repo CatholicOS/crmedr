@@ -167,7 +167,7 @@
 | 12 | 11 | `mr:1012-petrus-salcedo-puchades` | * | ES | dies_natalis |  |  |
 | 12 | 12 | `mr:1012-romanus-sitko` | * | PL | dies_natalis |  |  |
 | 13 | 1 | `mr:1013-theophilus-antiochenus` |  | TR | commemoratio |  |  |
-| 13 | 2 | `mr:1013-faustus-et-socii` |  | ES | dies_natalis |  |  |
+| 13 | 2 | `mr:1013-faustus-cordubae-et-socii` |  | ES | dies_natalis |  |  |
 | 13 | 3 | `mr:1013-florentius-thessalonicensis` |  | GR | dies_natalis |  |  |
 | 13 | 4 | `mr:1013-lubentius-cubrini` | * | DE | dies_natalis |  |  |
 | 13 | 5 | `mr:1013-romulus-ianuensis` | * | IT | depositio |  |  |
@@ -214,7 +214,7 @@
 | 16 | 12 | `mr:1016-bonita-brivatis` | * | FR | dies_natalis |  |  |
 | 16 | 13 | `mr:1016-anastasius-cluniacensis` | * | FR | dies_natalis |  |  |
 | 16 | 14 | `mr:1016-bertrandus-convenarum` |  | FR | dies_natalis |  |  |
-| 16 | 15 | `mr:1016-gerardus-claravallensis` | * | FR | dies_natalis |  |  |
+| 16 | 15 | `mr:1016-gerardus-claravallensis-abbas` | * | FR | dies_natalis |  |  |
 | 16 | 16 | `mr:1016-gerardus-maiella` |  | IT | dies_natalis |  | Muro Lucano (Muri in Lucánia) is his birthplace; he died at Materdomini near Caposele in Campania, where he is buried. The heading with Muro is already in the earlier editions. |
 | 16 | 17 | `mr:1016-anicetus-koplinski-et-iosephus-jankowski` | * | PL | dies_natalis |  |  |
 | 17 | (1) | `mr:1017-ignatius-antiochiae` |  | TR | dies_natalis | same as `mr:1217-ignatius-antiochiae`; same as `mr:1220-ignatius-antiochiae` |  |
@@ -305,7 +305,7 @@
 | 23 | 10 | `mr:1023-ignatius-constantinopoli` |  | TR | dies_natalis |  | 2004 Italian: Translation error: "imperatore Barda" (the emperor Bardas) where the Latin has "Bardam Cǽsarem" (Bardas the Caesar). |
 | 23 | 11 | `mr:1023-ethelfleda-rumeseiae` | * | GB | dies_natalis |  | 2004 Italian: Translation error: "A Ramsey" where the Latin has "Rumeséiæ" (Romsey). |
 | 23 | 12 | `mr:1023-allucius-campuliani` | * | IT | dies_natalis |  | 2004 English: Translation error: "Campoli" where the Latin has "Campuliáni" (Campugliano). |
-| 23 | 13 | `mr:1023-ioannes-bonus-mantuanus` | * | IT | dies_natalis | same as `mr:1123-ioannes-bonus-mantuanus` | 2004 English: Translation error: "having lost his mother" where the Latin has "matre relícta" (having left his mother). |
+| 23 | 13 | `mr:1023-ioannes-bonus-mantuae` | * | IT | dies_natalis | same as `mr:1123-ioannes-bonus-mantuae` | 2004 English: Translation error: "having lost his mother" where the Latin has "matre relícta" (having left his mother). |
 | 23 | 14 | `mr:1023-ioannes-angelus-porro` | * | IT | dies_natalis |  |  |
 | 23 | 15 | `mr:1023-thomas-thwing` | * | GB | dies_natalis |  |  |
 | 23 | 16 | `mr:1023-clotildis-iosepha-paillot-et-socii` | * | FR | dies_natalis |  |  |
@@ -385,7 +385,7 @@
 | 30 | 2 | `mr:1030-serapion-antiochenus` |  | TR | commemoratio |  |  |
 | 30 | 3 | `mr:1030-eutropia-alexandriae` |  | EG | dies_natalis |  |  |
 | 30 | 4 | `mr:1030-marcellus-tingi` |  | MA | dies_natalis |  | 2004 Italian: Translation error: "la vita stessa" (his very life) where the Latin has "ipsam vitem" (his vine staff, the centurion's badge). |
-| 30 | 5 | `mr:1030-claudius-et-socii` |  | ES | dies_natalis |  |  |
+| 30 | 5 | `mr:1030-claudius-legionis-et-socii` |  | ES | dies_natalis |  |  |
 | 30 | 6 | `mr:1030-maximus-cumarum` |  | IT | dies_natalis | same as `mr:1030-maximus-apameae` |  |
 | 30 | 7 | `mr:1030-germanus-capuae` |  | IT | dies_natalis |  |  |
 | 30 | 8 | `mr:1030-gerardus-potentiae` |  | IT | dies_natalis |  |  |

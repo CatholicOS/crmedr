@@ -876,7 +876,7 @@
           "qid": "Q6534"
         }
       ],
-      "mr:0102-ioannes-bonus-mediolanensis": [
+      "mr:0102-ioannes-bonus-mediolani": [
         {
           "kind": "place",
           "where": "text",
@@ -2890,7 +2890,7 @@
           "qid": "Q458315"
         }
       ],
-      "mr:0107-iosephus-tuan": [
+      "mr:0107-iosephus-tuan-agricola": [
         {
           "kind": "place",
           "where": "text",
@@ -5952,7 +5952,7 @@
           ]
         }
       ],
-      "mr:0114-felix-nolae": [
+      "mr:0114-felix-nolae-presbyter": [
         {
           "kind": "place",
           "where": "text",
@@ -7760,7 +7760,7 @@
           "qid": "Q2916132"
         }
       ],
-      "mr:0118-beatrix-estensis": [
+      "mr:0118-beatrix-estensis-ferrariae": [
         {
           "kind": "place",
           "where": "text",
@@ -22633,7 +22633,7 @@
           "qid": "Q4019823"
         }
       ],
-      "mr:0216-elias-et-socii": [
+      "mr:0216-elias-caesareae-et-socii": [
         {
           "kind": "place",
           "where": "text",
@@ -26894,7 +26894,7 @@
           ]
         }
       ],
-      "mr:0227-maria-a-iesu": [
+      "mr:0227-maria-a-iesu-deluil-martiny": [
         {
           "kind": "place",
           "where": "text",
@@ -26912,8 +26912,8 @@
           "kind": "person",
           "where": "text",
           "start": 26,
-          "end": 38,
-          "check": "5aac586b",
+          "end": 53,
+          "check": "76261052",
           "name": "Maria a Iesu",
           "qid": "Q456274"
         }
@@ -32638,7 +32638,7 @@
           "commemorated_in": []
         }
       ],
-      "mr:0313-macedonius-et-socii": [
+      "mr:0313-macedonius-nicomediae-et-socii": [
         {
           "kind": "place",
           "where": "text",
@@ -37176,7 +37176,7 @@
           "qid": "Q670456"
         }
       ],
-      "mr:0325-quirinus-romae": [
+      "mr:0325-quirinus-romae-pontiani": [
         {
           "kind": "place",
           "where": "text",
@@ -46833,7 +46833,7 @@
           "qid": "Q3036184"
         }
       ],
-      "mr:0417-elias-et-socii": [
+      "mr:0417-elias-cordubae-et-socii": [
         {
           "kind": "place",
           "where": "text",
@@ -51864,7 +51864,7 @@
           "qid": "Q436288"
         }
       ],
-      "mr:0428-eusebius-et-socii": [
+      "mr:0428-eusebius-nicomediae-et-socii": [
         {
           "kind": "place",
           "where": "text",
@@ -52959,7 +52959,7 @@
           "qid": "Q723364"
         }
       ],
-      "mr:0430-iosephus-tuan": [
+      "mr:0430-iosephus-tuan-presbyter": [
         {
           "kind": "place",
           "where": "text",
@@ -53210,7 +53210,7 @@
           "qid": "Q949650"
         }
       ],
-      "mr:0430-quirinus-romae": [
+      "mr:0430-quirinus-romae-tribunus": [
         {
           "kind": "place",
           "where": "text",
@@ -57990,7 +57990,7 @@
           "qid": "Q141938590"
         }
       ],
-      "mr:0510-beatrix-estensis": [
+      "mr:0510-beatrix-estensis-patavii": [
         {
           "kind": "place",
           "where": "text",
@@ -60146,7 +60146,7 @@
           ]
         }
       ],
-      "mr:0515-petrus-et-socii": [
+      "mr:0515-petrus-lampsaci-et-socii": [
         {
           "kind": "place",
           "where": "text",
@@ -72379,7 +72379,7 @@
           "qid": "Q445195"
         }
       ],
-      "mr:0607-petrus-et-socii": [
+      "mr:0607-petrus-cordubae-et-socii": [
         {
           "kind": "place",
           "where": "text",
@@ -74905,7 +74905,7 @@
           "qid": "Q299832"
         }
       ],
-      "mr:0613-gerardus-claravallensis": [
+      "mr:0613-gerardus-claravallensis-monachus": [
         {
           "kind": "place",
           "where": "text",
@@ -78891,7 +78891,7 @@
           "qid": "Q3742239",
           "role": "mentioned",
           "commemorated_in": [
-            "mr:0114-felix-nolae"
+            "mr:0114-felix-nolae-presbyter"
           ]
         }
       ],
@@ -95366,7 +95366,7 @@
           "commemorated_in": []
         }
       ],
-      "mr:0719-macedonius-et-socii": [
+      "mr:0719-macedonius-meri-et-socii": [
         {
           "kind": "place",
           "where": "text",
@@ -112061,7 +112061,7 @@
           ]
         }
       ],
-      "mr:0815-straton-et-socii": [
+      "mr:0815-straton-nicomediae-et-socii": [
         {
           "kind": "place",
           "where": "text",
@@ -113715,7 +113715,7 @@
           "qid": "Q9375063"
         }
       ],
-      "mr:0819-andreas-et-socii": [
+      "mr:0819-andreas-ciliciae-et-socii": [
         {
           "kind": "place",
           "where": "text",
@@ -116239,7 +116239,7 @@
           "qid": "Q26263212"
         }
       ],
-      "mr:0823-claudius-et-socii": [
+      "mr:0823-claudius-aegearum-et-socii": [
         {
           "kind": "place",
           "where": "text",
@@ -130926,7 +130926,7 @@
           ]
         }
       ],
-      "mr:0913-maria-a-iesu": [
+      "mr:0913-maria-a-iesu-lopez-de-rivas": [
         {
           "kind": "place",
           "where": "text",
@@ -130944,8 +130944,8 @@
           "kind": "person",
           "where": "text",
           "start": 26,
-          "end": 38,
-          "check": "5aac586b",
+          "end": 53,
+          "check": "976461b6",
           "name": "Maria a Iesu",
           "qid": "Q3292903"
         }
@@ -131936,7 +131936,7 @@
           ]
         }
       ],
-      "mr:0915-straton-et-socii": [
+      "mr:0915-straton-tomorum-et-socii": [
         {
           "kind": "place",
           "where": "text",
@@ -136004,7 +136004,7 @@
           ]
         }
       ],
-      "mr:0921-eusebius-et-socii": [
+      "mr:0921-eusebius-gazae-et-socii": [
         {
           "kind": "place",
           "where": "text",
@@ -137036,7 +137036,7 @@
           ]
         }
       ],
-      "mr:0923-andreas-et-socii": [
+      "mr:0923-andreas-africae-et-socii": [
         {
           "kind": "place",
           "where": "text",
@@ -148213,7 +148213,7 @@
           "commemorated_in": []
         }
       ],
-      "mr:1013-faustus-et-socii": [
+      "mr:1013-faustus-cordubae-et-socii": [
         {
           "kind": "place",
           "where": "text",
@@ -149624,7 +149624,7 @@
           "qid": "Q528833"
         }
       ],
-      "mr:1016-gerardus-claravallensis": [
+      "mr:1016-gerardus-claravallensis-abbas": [
         {
           "kind": "place",
           "where": "text",
@@ -153069,7 +153069,7 @@
           "qid": "Q3766321"
         }
       ],
-      "mr:1023-ioannes-bonus-mantuanus": [
+      "mr:1023-ioannes-bonus-mantuae": [
         {
           "kind": "place",
           "where": "text",
@@ -156092,7 +156092,7 @@
           "qid": "Q2901965"
         }
       ],
-      "mr:1030-claudius-et-socii": [
+      "mr:1030-claudius-legionis-et-socii": [
         {
           "kind": "place",
           "where": "text",
@@ -163700,7 +163700,7 @@
           "qid": "Q999529"
         }
       ],
-      "mr:1115-felix-nolae": [
+      "mr:1115-felix-nolae-episcopus": [
         {
           "kind": "place",
           "where": "text",
@@ -183266,7 +183266,7 @@
           "qid": "Q141944654",
           "role": "mentioned",
           "commemorated_in": [
-            "mr:0921-eusebius-et-socii"
+            "mr:0921-eusebius-gazae-et-socii"
           ]
         },
         {
@@ -183279,7 +183279,7 @@
           "qid": "Q3338430",
           "role": "mentioned",
           "commemorated_in": [
-            "mr:0921-eusebius-et-socii"
+            "mr:0921-eusebius-gazae-et-socii"
           ]
         },
         {
@@ -183293,7 +183293,7 @@
           "qid": "Q141944657",
           "role": "mentioned",
           "commemorated_in": [
-            "mr:0921-eusebius-et-socii"
+            "mr:0921-eusebius-gazae-et-socii"
           ]
         }
       ],
@@ -186017,7 +186017,7 @@
           "qid": "Q6534"
         }
       ],
-      "mr:0102-ioannes-bonus-mediolanensis": [
+      "mr:0102-ioannes-bonus-mediolani": [
         {
           "kind": "place",
           "where": "text",
@@ -187981,7 +187981,7 @@
           "qid": "Q458315"
         }
       ],
-      "mr:0107-iosephus-tuan": [
+      "mr:0107-iosephus-tuan-agricola": [
         {
           "kind": "place",
           "where": "text",
@@ -191032,7 +191032,7 @@
           ]
         }
       ],
-      "mr:0114-felix-nolae": [
+      "mr:0114-felix-nolae-presbyter": [
         {
           "kind": "place",
           "where": "text",
@@ -192840,7 +192840,7 @@
           "qid": "Q2916132"
         }
       ],
-      "mr:0118-beatrix-estensis": [
+      "mr:0118-beatrix-estensis-ferrariae": [
         {
           "kind": "place",
           "where": "text",
@@ -207624,7 +207624,7 @@
           "qid": "Q4019823"
         }
       ],
-      "mr:0216-elias-et-socii": [
+      "mr:0216-elias-caesareae-et-socii": [
         {
           "kind": "place",
           "where": "text",
@@ -211872,7 +211872,7 @@
           ]
         }
       ],
-      "mr:0227-maria-a-iesu": [
+      "mr:0227-maria-a-iesu-deluil-martiny": [
         {
           "kind": "place",
           "where": "text",
@@ -217559,7 +217559,7 @@
           "commemorated_in": []
         }
       ],
-      "mr:0313-macedonius-et-socii": [
+      "mr:0313-macedonius-nicomediae-et-socii": [
         {
           "kind": "place",
           "where": "text",
@@ -222094,7 +222094,7 @@
           "qid": "Q670456"
         }
       ],
-      "mr:0325-quirinus-romae": [
+      "mr:0325-quirinus-romae-pontiani": [
         {
           "kind": "place",
           "where": "text",
@@ -231777,7 +231777,7 @@
           "qid": "Q3036184"
         }
       ],
-      "mr:0417-elias-et-socii": [
+      "mr:0417-elias-cordubae-et-socii": [
         {
           "kind": "place",
           "where": "text",
@@ -236788,7 +236788,7 @@
           "qid": "Q436288"
         }
       ],
-      "mr:0428-eusebius-et-socii": [
+      "mr:0428-eusebius-nicomediae-et-socii": [
         {
           "kind": "place",
           "where": "text",
@@ -237883,7 +237883,7 @@
           "qid": "Q723364"
         }
       ],
-      "mr:0430-iosephus-tuan": [
+      "mr:0430-iosephus-tuan-presbyter": [
         {
           "kind": "place",
           "where": "text",
@@ -238134,7 +238134,7 @@
           "qid": "Q949650"
         }
       ],
-      "mr:0430-quirinus-romae": [
+      "mr:0430-quirinus-romae-tribunus": [
         {
           "kind": "place",
           "where": "text",
@@ -242908,7 +242908,7 @@
           "qid": "Q141938590"
         }
       ],
-      "mr:0510-beatrix-estensis": [
+      "mr:0510-beatrix-estensis-patavii": [
         {
           "kind": "place",
           "where": "text",
@@ -245051,7 +245051,7 @@
           ]
         }
       ],
-      "mr:0515-petrus-et-socii": [
+      "mr:0515-petrus-lampsaci-et-socii": [
         {
           "kind": "place",
           "where": "text",
@@ -257292,7 +257292,7 @@
           "qid": "Q445195"
         }
       ],
-      "mr:0607-petrus-et-socii": [
+      "mr:0607-petrus-cordubae-et-socii": [
         {
           "kind": "place",
           "where": "text",
@@ -259794,7 +259794,7 @@
           "qid": "Q299832"
         }
       ],
-      "mr:0613-gerardus-claravallensis": [
+      "mr:0613-gerardus-claravallensis-monachus": [
         {
           "kind": "place",
           "where": "text",
@@ -263780,7 +263780,7 @@
           "qid": "Q3742239",
           "role": "mentioned",
           "commemorated_in": [
-            "mr:0114-felix-nolae"
+            "mr:0114-felix-nolae-presbyter"
           ]
         }
       ],
@@ -272984,7 +272984,7 @@
           "qid": "Q4422142"
         }
       ],
-      "mr:0709-maria-a-iesu-crucifixo": [
+      "mr:0709-maria-petkovic": [
         {
           "kind": "person",
           "where": "text",
@@ -280318,7 +280318,7 @@
           "commemorated_in": []
         }
       ],
-      "mr:0719-macedonius-et-socii": [
+      "mr:0719-macedonius-meri-et-socii": [
         {
           "kind": "place",
           "where": "text",
@@ -296970,7 +296970,7 @@
           ]
         }
       ],
-      "mr:0815-straton-et-socii": [
+      "mr:0815-straton-nicomediae-et-socii": [
         {
           "kind": "place",
           "where": "text",
@@ -298604,7 +298604,7 @@
           "qid": "Q9375063"
         }
       ],
-      "mr:0819-andreas-et-socii": [
+      "mr:0819-andreas-ciliciae-et-socii": [
         {
           "kind": "place",
           "where": "text",
@@ -301128,7 +301128,7 @@
           "qid": "Q26263212"
         }
       ],
-      "mr:0823-claudius-et-socii": [
+      "mr:0823-claudius-aegearum-et-socii": [
         {
           "kind": "place",
           "where": "text",
@@ -302133,7 +302133,7 @@
           "qid": "Q640837"
         }
       ],
-      "mr:0825-eusebius-et-socii": [
+      "mr:0825-eusebius-romae-et-socii": [
         {
           "kind": "person",
           "where": "text",
@@ -315790,7 +315790,7 @@
           ]
         }
       ],
-      "mr:0913-maria-a-iesu": [
+      "mr:0913-maria-a-iesu-lopez-de-rivas": [
         {
           "kind": "place",
           "where": "text",
@@ -315808,8 +315808,8 @@
           "kind": "person",
           "where": "text",
           "start": 26,
-          "end": 45,
-          "check": "81350c01",
+          "end": 54,
+          "check": "f55189f2",
           "name": "Maria a Iesu",
           "qid": "Q3292903"
         }
@@ -316800,7 +316800,7 @@
           ]
         }
       ],
-      "mr:0915-straton-et-socii": [
+      "mr:0915-straton-tomorum-et-socii": [
         {
           "kind": "place",
           "where": "text",
@@ -320884,7 +320884,7 @@
           ]
         }
       ],
-      "mr:0921-eusebius-et-socii": [
+      "mr:0921-eusebius-gazae-et-socii": [
         {
           "kind": "place",
           "where": "text",
@@ -321906,7 +321906,7 @@
           ]
         }
       ],
-      "mr:0923-andreas-et-socii": [
+      "mr:0923-andreas-africae-et-socii": [
         {
           "kind": "place",
           "where": "text",
@@ -333102,7 +333102,7 @@
           "commemorated_in": []
         }
       ],
-      "mr:1013-faustus-et-socii": [
+      "mr:1013-faustus-cordubae-et-socii": [
         {
           "kind": "place",
           "where": "text",
@@ -334502,7 +334502,7 @@
           "qid": "Q528833"
         }
       ],
-      "mr:1016-gerardus-claravallensis": [
+      "mr:1016-gerardus-claravallensis-abbas": [
         {
           "kind": "place",
           "where": "text",
@@ -337955,7 +337955,7 @@
           "qid": "Q3766321"
         }
       ],
-      "mr:1023-ioannes-bonus-mantuanus": [
+      "mr:1023-ioannes-bonus-mantuae": [
         {
           "kind": "place",
           "where": "text",
@@ -340994,7 +340994,7 @@
           "qid": "Q2901965"
         }
       ],
-      "mr:1030-claudius-et-socii": [
+      "mr:1030-claudius-legionis-et-socii": [
         {
           "kind": "place",
           "where": "text",
@@ -348645,7 +348645,7 @@
           "qid": "Q999529"
         }
       ],
-      "mr:1115-felix-nolae": [
+      "mr:1115-felix-nolae-episcopus": [
         {
           "kind": "place",
           "where": "text",
@@ -368110,7 +368110,7 @@
           "qid": "Q141944654",
           "role": "mentioned",
           "commemorated_in": [
-            "mr:0921-eusebius-et-socii"
+            "mr:0921-eusebius-gazae-et-socii"
           ]
         },
         {
@@ -368123,7 +368123,7 @@
           "qid": "Q3338430",
           "role": "mentioned",
           "commemorated_in": [
-            "mr:0921-eusebius-et-socii"
+            "mr:0921-eusebius-gazae-et-socii"
           ]
         },
         {
@@ -368137,7 +368137,7 @@
           "qid": "Q141944657",
           "role": "mentioned",
           "commemorated_in": [
-            "mr:0921-eusebius-et-socii"
+            "mr:0921-eusebius-gazae-et-socii"
           ]
         }
       ],

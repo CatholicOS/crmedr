@@ -205,7 +205,7 @@
 | 17 | 5 | `mr:0417-acacius-melitenae` |  | TR | dies_natalis |  |  |
 | 17 | 6 | `mr:0417-pantagathus-viennae` |  | FR | dies_natalis |  |  |
 | 17 | 7 | `mr:0417-donnanus-et-socii` | * | GB | dies_natalis |  |  |
-| 17 | 8 | `mr:0417-elias-et-socii` |  | ES | dies_natalis |  |  |
+| 17 | 8 | `mr:0417-elias-cordubae-et-socii` |  | ES | dies_natalis |  |  |
 | 17 | 9 | `mr:0417-robertus-casae` |  | FR | dies_natalis |  |  |
 | 17 | 10 | `mr:0417-robertus-molismensis` |  | FR | dies_natalis | same as `mr:0429-robertus-molismensis` | 2004 Italian: Translation error: "fondò un monastero cistercense" (founded a Cistercian monastery) where the Latin has "Cisterciénse monastérium fundávit" (founded the monastery of Cîteaux). |
 | 17 | 11 | `mr:0417-iacobus-de-cerqueto` | * | IT | dies_natalis |  |  |
@@ -340,7 +340,7 @@
 | 28 | (1) | `mr:0428-petrus-chanel` |  | WF | dies_natalis |  |  |
 | 28 | (2) | `mr:0428-ludovicus-maria-grignion-de-montfort` |  | FR | dies_natalis |  |  |
 | 28 | 3 | `mr:0428-aphrodisius-biterrarum` |  | FR | dies_natalis |  |  |
-| 28 | 4 | `mr:0428-eusebius-et-socii` |  | TR | dies_natalis |  |  |
+| 28 | 4 | `mr:0428-eusebius-nicomediae-et-socii` |  | TR | dies_natalis |  |  |
 | 28 | 5 | `mr:0428-vitalis-ravennae` |  | IT | commemoratio |  |  |
 | 28 | 6 | `mr:0428-maximus-et-socii` |  | BG | dies_natalis |  |  |
 | 28 | 7 | `mr:0428-prudentius-turiasonis` |  | ES | dies_natalis |  | 1914 English: Translation error: the Latin has 'Episcopi et Confessoris', not a martyr. |
@@ -359,7 +359,7 @@
 | 29 | 7 | `mr:0429-antonius-kim-song-u` |  | KR | dies_natalis |  |  |
 | 30 | (1) | `mr:0430-pius-v` |  | IT | celebratio | same as `mr:0505-pius-v` |  |
 | 30 | 2 | `mr:0430-sophia-firmi` |  | IT | dies_natalis |  |  |
-| 30 | 3 | `mr:0430-quirinus-romae` |  | IT | dies_natalis |  |  |
+| 30 | 3 | `mr:0430-quirinus-romae-tribunus` |  | IT | dies_natalis |  |  |
 | 30 | 4 | `mr:0430-eutropius-santonum` |  | FR | dies_natalis |  |  |
 | 30 | 5 | `mr:0430-diodorus-et-rhodopianus` |  | TR | dies_natalis |  |  |
 | 30 | 6 | `mr:0430-donatus-eureae` |  | GR | dies_natalis |  | 2004 English: Translation error: "Eucea" where the Latin has "Eurœæ" (Euroea). |
@@ -376,5 +376,5 @@
 | 30 | 17 | `mr:0430-benedictus-de-urbino` | * | IT | dies_natalis |  |  |
 | 30 | 18 | `mr:0430-maria-ab-incarnatione` | * | CA | dies_natalis |  | Marie of the Incarnation Guyart, blessed in the 2004 editions, was canonized on 3 April 2014. |
 | 30 | 19 | `mr:0430-iosephus-benedictus-cottolengo` |  | IT | dies_natalis |  |  |
-| 30 | 20 | `mr:0430-iosephus-tuan` |  | VN | dies_natalis |  |  |
+| 30 | 20 | `mr:0430-iosephus-tuan-presbyter` |  | VN | dies_natalis |  |  |
 | 30 | 21 | `mr:0430-paulina-von-mallinckrodt` | * | DE | dies_natalis |  |  |

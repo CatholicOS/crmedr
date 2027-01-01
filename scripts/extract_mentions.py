@@ -73,6 +73,29 @@ def with_variant(src, span, taken):
     return wide if wide == span or free((span[1], wide[1]), taken) else span
 
 
+def with_name_tail(src, span, name, also, taken):
+    """A Latin span widened over the words a variant adds after the person's whole name, printed right
+    after the span: "Maria a Iesu" with the variant "Maria a Iesu López de Rivas" marks "Maríæ a Iesu
+    López de Rivas". The added words are undeclined surnames, compared folded; the name's own words are
+    declined in print, so they are not compared."""
+    size = len(name.split())
+    for f in also:
+        words = f.split()
+        if len(words) <= size or fold(" ".join(words[:size])) != fold(name):
+            continue
+        pos, end = span[1], None
+        for want in words[size:]:
+            gap = SPACES.match(src, pos)
+            w = gap and NAME_WORD.match(src, gap.end())
+            if not w or fold(w.group(0)) != fold(want):
+                end = None
+                break
+            end = pos = w.end()
+        if end and free((span[1], end), taken):
+            return (span[0], end)
+    return span
+
+
 # What joins two names of one person in print, left out of their marks: "Martíni, cognoménto
 # Sacerdótis", "Kingæ seu Cunegúndis", "Dativus, qui et Sanator".
 JOINER = re.compile(r"\s*,?\s+(?:cogn[oó]m[eé]nto|seu|vel|sive|qu(?:i|ae|æ)\s+et)\s+", re.I)
@@ -377,11 +400,12 @@ def eulogy_mentions(text, notes, places, persons, *, lang, place_qid, person_qid
         both = spans("place", where) + spans("person", where)
         span, how, _ = found
         if lang == "it":
-            span = with_surname_after(src, span, p.get("ends", []), both)
+            span = with_surname_after(src, span, p.get("ends", []) + p.get("tail_ends", []), both)
             span = with_italian_bynames(src, span, both, p.get("other_names"), len(name.split()) > 1)
             span = with_paren_tail(src, span, spans("person", where), p.get("surnames", []))
         else:
             span = with_paren_name(src, span, spans("person", where), spans("place", where))
+            span = with_name_tail(src, span, name, p.get("also", []), both)
         if p.get("also"):
             span = with_variant(src, span, both)  # "Kingae seu Cunegundis": one mention
             if under != name:
@@ -1248,6 +1272,11 @@ def italian_persons(persons, names, latin, person_twins, misprints=()):
             if p.get("also"):
                 q["other_names"] = True  # the Italian's "o": another name of the person, not "or"
             q["forms"], q["ends"] = names.forms(mrid, p["name"]), names.surname(p["name"])
+            # A variant that is the whole name and a surname ("Maria a Iesu López de Rivas"): its surname
+            # ends widen an Italian match printed without it ("Maria di Gesù López") to the whole run.
+            q["tail_ends"] = list(dict.fromkeys(e for f in p.get("also", []) if len(f.split()) > len(p["name"].split())
+                                                and fold(" ".join(f.split()[:len(p["name"].split())])) == fold(p["name"])
+                                                for e in names.surname(f)))
             # The last words of the person's names, the surname a "(Secular) Surname" after the mark must hold
             q["surnames"] = list(dict.fromkeys(n.split()[-1] for n in [p["name"], *p.get("also", [])] if n.split()))
             for intended, printed in misprinted.get((mrid, where_key(p["where"])), []):
