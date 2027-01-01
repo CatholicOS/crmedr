@@ -58,6 +58,8 @@ class ItalianNamesTest(unittest.TestCase):
     def test_the_untranslated_ends_a_surname_search_anchors_on(self):
         self.assertEqual(self.names.surname("Iosephus Maria Gomez"), ["Maria Gomez", "Gomez"])
         self.assertEqual(self.names.surname("Ioannes"), [])
+        # An end may open with an elided particle: "Giovanna" alone is never the whole name.
+        self.assertEqual(self.names.surname("Ioanna d’Arco"), ["d’Arco"])
 
 
 class RunsTest(unittest.TestCase):

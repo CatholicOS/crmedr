@@ -20221,6 +20221,10 @@
         {
           "id": "mr:0530-ioanna-de-arc/ioanna",
           "name": "Ioanna",
+          "also": [
+            "Ioanna d’Arc",
+            "Ioanna d’Arco"
+          ],
           "where": "text"
         }
       ],
@@ -21760,6 +21764,9 @@
         {
           "id": "mr:0606-laurentius-de-villamagna/laurentius-de-villamagna",
           "name": "Laurentius de Villamagna",
+          "also": [
+            "Laurentius de Villamagna de Masculis"
+          ],
           "where": "text"
         }
       ],
@@ -26820,6 +26827,9 @@
         {
           "id": "mr:0709-melania-et-maria-anna-margarita-ab-angelis/maria-anna-margarita-ab-angelis",
           "name": "Maria Anna Margarita ab Angelis",
+          "also": [
+            "Maria Anna Margarita ab Angelis de Rocher"
+          ],
           "where": "text"
         }
       ],
@@ -27236,6 +27246,9 @@
         {
           "id": "mr:0710-maria-gertrudis-a-sancta-sophia-et-sylvia-de-romillon/maria-gertrudis-a-sancta-sophia",
           "name": "Maria Gertrudis a Sancta Sophia",
+          "also": [
+            "Maria Gertrudis a Sancta Sophia de Ripert d’Alauzin"
+          ],
           "where": "text"
         },
         {
@@ -39880,6 +39893,9 @@
         {
           "id": "mr:0907-claudius-barnabas-laurent-de-mascloux-et-franciscus/franciscus",
           "name": "Franciscus",
+          "also": [
+            "Franciscus d’Oudinot de la Boissière"
+          ],
           "where": "text"
         }
       ],
@@ -45971,6 +45987,9 @@
         {
           "id": "mr:1006-isidorus-a-sancto-ioseph/isidorus-a-sancto-ioseph",
           "name": "Isidorus a Sancto Ioseph",
+          "also": [
+            "Isidorus a Sancto Ioseph de Loor"
+          ],
           "where": "text"
         }
       ],
@@ -57808,8 +57827,8 @@
       ],
       "mr:1223-maria-margarita": [
         {
-          "id": "mr:1223-maria-margarita/maria-margarita",
-          "name": "Maria Margarita",
+          "id": "mr:1223-maria-margarita/maria-margarita-d-youville",
+          "name": "Maria Margarita d’Youville",
           "where": "text"
         }
       ],
