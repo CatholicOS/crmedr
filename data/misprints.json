@@ -503,6 +503,20 @@
       "printed": "monastériii",
       "intended": "monastérii",
       "verified": "page image and OCR layer (print 8*)"
+    },
+    {
+      "id": "mr:1219-maria-eva-de-providentia-et-maria-martha-de-iesu",
+      "edition": "martyrologium_romanum_2004",
+      "printed": "Wołowsk",
+      "intended": "Wołowska",
+      "verified": "print (the Latin print, 19 December no. 6*, and its index); her surname is Wołowska (Marta Wołowska, beatified 1999); curator, 2027-01-01"
+    },
+    {
+      "id": "mr:1219-maria-eva-de-providentia-et-maria-martha-de-iesu",
+      "edition": "martyrologium_romanum_2004_it_IT",
+      "printed": "Wołowsk",
+      "intended": "Wołowska",
+      "verified": "print (the CEI print, 19 December no. 6*); her surname is Wołowska (Marta Wołowska, beatified 1999); curator, 2027-01-01"
     }
   ],
   "duplicated_entries": [

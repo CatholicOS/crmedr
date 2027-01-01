@@ -73,11 +73,12 @@ def with_variant(src, span, taken):
     return wide if wide == span or free((span[1], wide[1]), taken) else span
 
 
-def with_name_tail(src, span, name, also, taken):
+def with_name_tail(src, span, name, also, taken, printed_as=None):
     """A Latin span widened over the words a variant adds after the person's whole name, printed right
     after the span: "Maria a Iesu" with the variant "Maria a Iesu López de Rivas" marks "Maríæ a Iesu
     López de Rivas". The added words are undeclined surnames, compared folded; the name's own words are
-    declined in print, so they are not compared."""
+    declined in print, so they are not compared. A word the edition misprints (`printed_as`, intended to
+    printed, from data/misprints.json) matches as printed."""
     size = len(name.split())
     for f in also:
         words = f.split()
@@ -87,7 +88,7 @@ def with_name_tail(src, span, name, also, taken):
         for want in words[size:]:
             gap = SPACES.match(src, pos)
             w = gap and NAME_WORD.match(src, gap.end())
-            if not w or fold(w.group(0)) != fold(want):
+            if not w or fold(w.group(0)) not in {fold(want), fold((printed_as or {}).get(want, want))}:
                 end = None
                 break
             end = pos = w.end()
@@ -405,7 +406,7 @@ def eulogy_mentions(text, notes, places, persons, *, lang, place_qid, person_qid
             span = with_paren_tail(src, span, spans("person", where), p.get("surnames", []))
         else:
             span = with_paren_name(src, span, spans("person", where), spans("place", where))
-            span = with_name_tail(src, span, name, p.get("also", []), both)
+            span = with_name_tail(src, span, name, p.get("also", []), both, p.get("printed_as"))
         if p.get("also"):
             span = with_variant(src, span, both)  # "Kingae seu Cunegundis": one mention
             if under != name:
@@ -1249,6 +1250,19 @@ def file_under_twins(entries, texts, places, persons):
     return places, persons, twins, person_twins
 
 
+def latin_persons(persons, misprints=()):
+    """The Latin persons, each with the words its edition misprints where the person is printed
+    (`printed_as`, intended to printed: "Wołowska" printed "Wołowsk"), for the variants' surnames."""
+    misprinted = {}
+    for mp in misprints:
+        if mp["edition"] == PERSONS_EDITION and " " not in mp["printed"]:
+            where = {"footnote": mp["footnote"]} if "footnote" in mp else "text"
+            misprinted.setdefault((mp["id"], where_key(where)), {})[mp["intended"]] = mp["printed"]
+    return {mrid: [{**p, "printed_as": misprinted[(mrid, where_key(p["where"]))]}
+                   if (mrid, where_key(p["where"])) in misprinted else p for p in ps]
+            for mrid, ps in persons.items()}
+
+
 def italian_persons(persons, names, latin, person_twins, misprints=()):
     """The persons of data/persons.json as the Italian edition looks for them: each with the Italian
     forms of its name (`forms`), the untranslated ends of it a surname search anchors on (`ends`) and,
@@ -1283,6 +1297,7 @@ def italian_persons(persons, names, latin, person_twins, misprints=()):
                 word = re.compile(rf"(?<!\w){re.escape(intended)}(?!\w)")
                 q["forms"] = list(dict.fromkeys([f2 for f in q["forms"] for f2 in (word.sub(printed, f), f)]))
                 q["surnames"] = list(dict.fromkeys([f2 for f in q["surnames"] for f2 in (f, word.sub(printed, f))]))
+                q["tail_ends"] = list(dict.fromkeys([f2 for f in q["tail_ends"] for f2 in (f, word.sub(printed, f))]))
             if (p["name"], p.get("n")) in rank:
                 q["rank"] = rank[(p["name"], p.get("n"))]
             out[mrid].append(q)
@@ -1313,9 +1328,9 @@ def extract(texts_repo, repo_root, review_path):
     latin_twins = {}
     for edition, lang in EDITIONS.items():  # the Latin first: its marks order the Italian footnote lists
         sources[edition] = load_edition(texts_repo, edition)
-        ed_persons = (persons if edition == PERSONS_EDITION
-                      else italian_persons(persons, names, by_edition[PERSONS_EDITION], latin_twins,
-                                           _read(data / "misprints.json", {"misprints": []})["misprints"]))
+        misprints = _read(data / "misprints.json", {"misprints": []})["misprints"]
+        ed_persons = (latin_persons(persons, misprints) if edition == PERSONS_EDITION
+                      else italian_persons(persons, names, by_edition[PERSONS_EDITION], latin_twins, misprints))
         ed_places, ed_persons, twins, person_twins = file_under_twins(entries, sources[edition][0], places, ed_persons)
         if edition == PERSONS_EDITION:
             latin_twins = person_twins
