@@ -1344,6 +1344,11 @@ intended:
   - September 1 (mr:0901-petrus-rivera-et-socii, p. 689): "Múñoz" for *Muñoz*;
   - September 2, footnote 43 (mr:0902-ioannes-maria-du-lau-et-socii, p. 691): "Lejardiniere" for
     *Lejardinier* and "Lemeunierre" for *Lemeunier*.
+  - October 23 (mr:1023-paulus-tong-viet-buong, p. 828): "Buờng" for *Bường*;
+  - November 28 (mr:1128-andreas-tran-van-trong, p. 913): "Trǒng" for *Trông* (ǒ, with a caron, is
+    not a Vietnamese letter).
+- Italian (CEI) edition, October 23 (mr:1023-paulus-tong-viet-buong), verified on the page image
+  (p. 828): "santi" for *san*; the Latin has *sancti Pauli … mártyris*, one martyr, the only one named.
 - Italian (CEI) edition, also inside quoted place designations (`places[].it` keeps
   the printed form):
   - March 5 (mr:0305-phoca-sinopes): "nell’odiena" for *nell’odierna*;
