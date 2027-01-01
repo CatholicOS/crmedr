@@ -99,12 +99,13 @@ class ItalianNames:
         return list(dict.fromkeys(f for f in out if f.strip()))
 
     def surname(self, name):
-        """The untranslated end of a name, longest first: the words a surname search anchors on."""
+        """The untranslated end of a name, longest first: the words a surname search anchors on. An end may
+        open with an elided particle ("d’Arco")."""
         words = name.split()
         out = []
         for i in range(1, len(words)):
             end = " ".join(words[i:])
-            if len(end) >= 3 and end[0].isupper() and fold(self.translate(words[i])) == fold(words[i]):
+            if len(end) >= 3 and _capital(end) and fold(self.translate(words[i])) == fold(words[i]):
                 out.append(end)
         return out
 

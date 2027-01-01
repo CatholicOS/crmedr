@@ -227,7 +227,7 @@
 | 23 | 6 | `mr:1223-thorlacus-skalholtensis` | * | IS | dies_natalis |  |  |
 | 23 | 7 | `mr:1223-ioannes-stone` |  | GB | commemoratio |  |  |
 | 23 | 8 | `mr:1223-nicolaus-factor` | * | ES | dies_natalis |  |  |
-| 23 | 9 | `mr:1223-maria-margarita` |  | CA | dies_natalis |  |  |
+| 23 | 9 | `mr:1223-maria-margarita-d-youville` |  | CA | dies_natalis |  |  |
 | 23 | 10 | `mr:1223-antonius-galvao-de-franca` | * | BR | dies_natalis |  | Anthony of St Anne Galvão, blessed in the 2004 editions, was canonized on 11 May 2007. |
 | 23 | 11 | `mr:1223-iosephus-cho-yun-ho` |  | KR | dies_natalis |  |  |
 | 23 | 12 | `mr:1223-paulus-melendez-gonzalo` | * | ES | dies_natalis |  | 2004 Italian: Translation error: the title "beato" is omitted before "Paolo Meléndez Gonzalo"; the Latin has "beáti Pauli". |
