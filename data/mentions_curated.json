@@ -1823,6 +1823,15 @@
           ]
         },
         {
+          "kind": "person",
+          "where": "text",
+          "start": 45,
+          "end": 104,
+          "check": "99b0bb85",
+          "name": "Franciscus Iosephus Lopez-Caamano",
+          "qid": null
+        },
+        {
           "kind": "place",
           "where": "text",
           "start": 63,
@@ -1834,15 +1843,6 @@
               "role": "birth"
             }
           ]
-        },
-        {
-          "kind": "person",
-          "where": "text",
-          "start": 72,
-          "end": 104,
-          "check": "bf20edae",
-          "name": "Franciscus Iosephus Lopez-Caamano",
-          "qid": null
         }
       ],
       "mr:0324-timolaus-et-socii": [
@@ -2756,8 +2756,8 @@
           "kind": "person",
           "where": "text",
           "start": 39,
-          "end": 46,
-          "check": "7a15b4e0",
+          "end": 88,
+          "check": "1240d5a8",
           "name": "Dominicus Di Nicolantonio",
           "qid": null
         },
@@ -2773,24 +2773,6 @@
               "role": "birth"
             }
           ]
-        },
-        {
-          "kind": "person",
-          "where": "text",
-          "start": 63,
-          "end": 71,
-          "check": "6ea61582",
-          "name": "Dominicus Di Nicolantonio",
-          "qid": null
-        },
-        {
-          "kind": "person",
-          "where": "text",
-          "start": 73,
-          "end": 88,
-          "check": "3a69187d",
-          "name": "Dominicus Di Nicolantonio",
-          "qid": null
         }
       ],
       "mr:0601-chariton-et-socii": [
@@ -4826,8 +4808,8 @@
           "kind": "person",
           "where": "text",
           "start": 37,
-          "end": 48,
-          "check": "c4337513",
+          "end": 80,
+          "check": "d413403c",
           "name": "Franciscus Nourry",
           "qid": null
         },
@@ -4848,27 +4830,9 @@
         {
           "kind": "person",
           "where": "text",
-          "start": 63,
-          "end": 72,
-          "check": "17895ccb",
-          "name": "Franciscus Nourry",
-          "qid": null
-        },
-        {
-          "kind": "person",
-          "where": "text",
-          "start": 74,
-          "end": 80,
-          "check": "e95ab6fb",
-          "name": "Franciscus Nourry",
-          "qid": null
-        },
-        {
-          "kind": "person",
-          "where": "text",
           "start": 84,
-          "end": 92,
-          "check": "8e16a09a",
+          "end": 135,
+          "check": "3eae7ec6",
           "name": "Gundisalvus Vaz Lopez-Netto",
           "qid": null
         },
@@ -4885,24 +4849,6 @@
               "name": "Gundisalvus Vaz Lopez-Netto"
             }
           ]
-        },
-        {
-          "kind": "person",
-          "where": "text",
-          "start": 108,
-          "end": 118,
-          "check": "884f03cf",
-          "name": "Gundisalvus Vaz Lopez-Netto",
-          "qid": null
-        },
-        {
-          "kind": "person",
-          "where": "text",
-          "start": 120,
-          "end": 135,
-          "check": "65b7f845",
-          "name": "Gundisalvus Vaz Lopez-Netto",
-          "qid": null
         },
         {
           "kind": "place",
@@ -17510,11 +17456,7 @@
           "end": 68,
           "check": "65e351f8",
           "name": "Elias",
-          "qid": "Q133507",
-          "role": "mentioned",
-          "commemorated_in": [
-            "mr:0720-elias-thesbita-propheta"
-          ]
+          "qid": "Q133507"
         }
       ],
       "mr:0716-maria-rosa-de-gordon-et-socii": [
@@ -23592,6 +23534,30 @@
           "check": "394b7a54",
           "name": "Faustus",
           "qid": null
+        }
+      ],
+      "mr:1006-anna-maria-gallo": [
+        {
+          "kind": "place",
+          "where": "text",
+          "start": 0,
+          "end": 8,
+          "check": "baeb1109",
+          "qid": "Q2634",
+          "roles": [
+            {
+              "role": "death"
+            }
+          ]
+        },
+        {
+          "kind": "person",
+          "where": "text",
+          "start": 16,
+          "end": 94,
+          "check": "98564c56",
+          "name": "Anna Maria Gallo",
+          "qid": "Q455019"
         }
       ],
       "mr:1009-dionysius-et-socii": [

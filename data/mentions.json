@@ -36461,6 +36461,15 @@
           ]
         },
         {
+          "kind": "person",
+          "where": "text",
+          "start": 45,
+          "end": 104,
+          "check": "99b0bb85",
+          "name": "Franciscus Iosephus Lopez-Caamano",
+          "qid": "Q2698619"
+        },
+        {
           "kind": "place",
           "where": "text",
           "start": 63,
@@ -36472,15 +36481,6 @@
               "role": "birth"
             }
           ]
-        },
-        {
-          "kind": "person",
-          "where": "text",
-          "start": 72,
-          "end": 104,
-          "check": "bf20edae",
-          "name": "Franciscus Iosephus Lopez-Caamano",
-          "qid": "Q2698619"
         }
       ],
       "mr:0324-ioannes-a-baculo": [
@@ -67886,8 +67886,8 @@
           "kind": "person",
           "where": "text",
           "start": 39,
-          "end": 46,
-          "check": "7a15b4e0",
+          "end": 88,
+          "check": "1240d5a8",
           "name": "Dominicus Di Nicolantonio",
           "qid": "Q601185"
         },
@@ -67903,24 +67903,6 @@
               "role": "birth"
             }
           ]
-        },
-        {
-          "kind": "person",
-          "where": "text",
-          "start": 63,
-          "end": 71,
-          "check": "6ea61582",
-          "name": "Dominicus Di Nicolantonio",
-          "qid": "Q601185"
-        },
-        {
-          "kind": "person",
-          "where": "text",
-          "start": 73,
-          "end": 88,
-          "check": "3a69187d",
-          "name": "Dominicus Di Nicolantonio",
-          "qid": "Q601185"
         }
       ],
       "mr:0531-hermias-comanae": [
@@ -106630,8 +106612,8 @@
           "kind": "person",
           "where": "text",
           "start": 37,
-          "end": 48,
-          "check": "c4337513",
+          "end": 80,
+          "check": "d413403c",
           "name": "Franciscus Nourry",
           "qid": "Q3606373"
         },
@@ -106652,27 +106634,9 @@
         {
           "kind": "person",
           "where": "text",
-          "start": 63,
-          "end": 72,
-          "check": "17895ccb",
-          "name": "Franciscus Nourry",
-          "qid": "Q3606373"
-        },
-        {
-          "kind": "person",
-          "where": "text",
-          "start": 74,
-          "end": 80,
-          "check": "e95ab6fb",
-          "name": "Franciscus Nourry",
-          "qid": "Q3606373"
-        },
-        {
-          "kind": "person",
-          "where": "text",
           "start": 84,
-          "end": 92,
-          "check": "8e16a09a",
+          "end": 135,
+          "check": "3eae7ec6",
           "name": "Gundisalvus Vaz Lopez-Netto",
           "qid": "Q11736716"
         },
@@ -106689,24 +106653,6 @@
               "name": "Gundisalvus Vaz Lopez-Netto"
             }
           ]
-        },
-        {
-          "kind": "person",
-          "where": "text",
-          "start": 108,
-          "end": 118,
-          "check": "884f03cf",
-          "name": "Gundisalvus Vaz Lopez-Netto",
-          "qid": "Q11736716"
-        },
-        {
-          "kind": "person",
-          "where": "text",
-          "start": 120,
-          "end": 135,
-          "check": "65b7f845",
-          "name": "Gundisalvus Vaz Lopez-Netto",
-          "qid": "Q11736716"
         },
         {
           "kind": "place",
@@ -329651,8 +329597,8 @@
           "kind": "person",
           "where": "text",
           "start": 16,
-          "end": 44,
-          "check": "41af77ed",
+          "end": 94,
+          "check": "98564c56",
           "name": "Anna Maria Gallo",
           "qid": "Q455019"
         }
