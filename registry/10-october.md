@@ -305,7 +305,7 @@
 | 23 | 10 | `mr:1023-ignatius-constantinopoli` |  | TR | dies_natalis |  | 2004 Italian: Translation error: "imperatore Barda" (the emperor Bardas) where the Latin has "Bardam Cǽsarem" (Bardas the Caesar). |
 | 23 | 11 | `mr:1023-ethelfleda-rumeseiae` | * | GB | dies_natalis |  | 2004 Italian: Translation error: "A Ramsey" where the Latin has "Rumeséiæ" (Romsey). |
 | 23 | 12 | `mr:1023-allucius-campuliani` | * | IT | dies_natalis |  | 2004 English: Translation error: "Campoli" where the Latin has "Campuliáni" (Campugliano). |
-| 23 | 13 | `mr:1023-ioannes-bonus-mantuanus` | * | IT | dies_natalis | same as `mr:1123-ioannes-bonus` | 2004 English: Translation error: "having lost his mother" where the Latin has "matre relícta" (having left his mother). |
+| 23 | 13 | `mr:1023-ioannes-bonus-mantuanus` | * | IT | dies_natalis | same as `mr:1123-ioannes-bonus-mantuanus` | 2004 English: Translation error: "having lost his mother" where the Latin has "matre relícta" (having left his mother). |
 | 23 | 14 | `mr:1023-ioannes-angelus-porro` | * | IT | dies_natalis |  |  |
 | 23 | 15 | `mr:1023-thomas-thwing` | * | GB | dies_natalis |  |  |
 | 23 | 16 | `mr:1023-clotildis-iosepha-paillot-et-socii` | * | FR | dies_natalis |  |  |
