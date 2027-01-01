@@ -1329,6 +1329,10 @@ intended:
   quoted designation of her body place (`places[].la` keeps the printed form):
   "monastériii" for *monastérii*, verified on the page image (p. 657) and in its OCR
   layer.
+- Latin editio altera and Italian (CEI) edition, December 19, entry 6\*
+  (mr:1219-maria-eva-de-providentia-et-maria-martha-de-iesu): "Wołowsk" for *Wołowska*
+  (Bl. Marta Wołowska, beatified in 1999), in the text and in the index of both prints.
+  The variant «Maria Martha de Iesu Wołowska» matches the printed form.
 - Italian (CEI) edition, October 13 (mr:1013-comganus-hiensis): "desposizione" for
   *deposizione*.
 - Italian (CEI) edition, October 14 (mr:1014-venantius-lunae): "comemorazione" for
