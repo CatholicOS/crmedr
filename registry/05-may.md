@@ -135,7 +135,7 @@
 | 10 | 7 | `mr:0510-cataldus-tarenti` |  | IT | dies_natalis |  |  |
 | 10 | 8 | `mr:0510-solongia-biturigum` | * | FR | dies_natalis |  |  |
 | 10 | 9 | `mr:0510-gulielmus-pontisarae` | * | FR | dies_natalis |  | 2004 English: Translation error: "Pont-Sainte-Maxence" where the Latin has "Pontísaræ" (Pontoise). |
-| 10 | 10 | `mr:0510-beatrix-estensis` | * | IT | dies_natalis |  |  |
+| 10 | 10 | `mr:0510-beatrix-estensis-patavii` | * | IT | dies_natalis |  |  |
 | 10 | 11 | `mr:0510-nicolaus-albergati` | * | IT | dies_natalis | same as `mr:0509-nicolaus-albergati` |  |
 | 10 | 12 | `mr:0510-ioannes-de-abula` |  | ES | dies_natalis |  |  |
 | 10 | 13 | `mr:0510-ivanus-merz` | * | HR | dies_natalis |  | 2004 English: Translation error: "a master of Christ ... the advancement of the lay faithful in society" where the Latin has "magístri Christi fídei inníxi ... in provéctum societátis" (a teacher grounded in faith in Christ ... for the advancement of society). |
@@ -184,7 +184,7 @@
 | 14 | 13 | `mr:0514-theodora-guerin` | * | US | dies_natalis |  | Théodore Guérin, blessed in the 2004 editions, was canonized on 15 October 2006. |
 | 14 | 14 | `mr:0514-michael-garicoits` |  | FR | dies_natalis |  | 2004 English: Translation error: "Society of Priests of the Sacred Heart" where the Latin has "Presbyterórum Missionariórum" (Missionary Priests). |
 | 14 | 15 | `mr:0514-maria-dominica-mazzarello` |  | IT | dies_natalis |  |  |
-| 15 | 1 | `mr:0515-petrus-et-socii` |  | TR | dies_natalis |  |  |
+| 15 | 1 | `mr:0515-petrus-lampsaci-et-socii` |  | TR | dies_natalis |  |  |
 | 15 | 2 | `mr:0515-cassius-et-victorinus` |  | FR | dies_natalis |  |  |
 | 15 | 3 | `mr:0515-simplicius-sardiniae` |  | IT | dies_natalis |  |  |
 | 15 | 4 | `mr:0515-achilleus-thaumaturgus` | * | GR | dies_natalis |  |  |

@@ -735,7 +735,7 @@
       }
     },
     {
-      "id": "mr:0102-ioannes-bonus",
+      "id": "mr:0102-ioannes-bonus-mediolani",
       "month": 1,
       "day": 2,
       "entry": 6,
@@ -768,7 +768,7 @@
         "source": "wikidata"
       },
       "same_eulogy": [
-        "mr:0110-ioannes-bonus"
+        "mr:0110-ioannes-bonus-mediolani"
       ]
     },
     {
@@ -2810,7 +2810,7 @@
       }
     },
     {
-      "id": "mr:0107-iosephus-tuan",
+      "id": "mr:0107-iosephus-tuan-agricola",
       "month": 1,
       "day": 7,
       "entry": 13,
@@ -5228,7 +5228,7 @@
       ]
     },
     {
-      "id": "mr:0114-felix-nolae",
+      "id": "mr:0114-felix-nolae-presbyter",
       "month": 1,
       "day": 14,
       "entry": 3,
@@ -6865,7 +6865,7 @@
       }
     },
     {
-      "id": "mr:0118-beatrix-estensis",
+      "id": "mr:0118-beatrix-estensis-ferrariae",
       "month": 1,
       "day": 18,
       "entry": 6,
@@ -17777,7 +17777,7 @@
       }
     },
     {
-      "id": "mr:0216-elias-et-socii",
+      "id": "mr:0216-elias-caesareae-et-socii",
       "month": 2,
       "day": 16,
       "entry": 2,
@@ -21262,7 +21262,7 @@
       }
     },
     {
-      "id": "mr:0227-maria-a-iesu",
+      "id": "mr:0227-maria-a-iesu-deluil-martiny",
       "month": 2,
       "day": 27,
       "entry": 12,
@@ -25735,7 +25735,7 @@
       }
     },
     {
-      "id": "mr:0313-macedonius-et-socii",
+      "id": "mr:0313-macedonius-nicomediae-et-socii",
       "month": 3,
       "day": 13,
       "entry": 1,
@@ -29383,7 +29383,7 @@
       }
     },
     {
-      "id": "mr:0325-quirinus-romae",
+      "id": "mr:0325-quirinus-romae-pontiani",
       "month": 3,
       "day": 25,
       "entry": 4,
@@ -37395,7 +37395,7 @@
       }
     },
     {
-      "id": "mr:0417-elias-et-socii",
+      "id": "mr:0417-elias-cordubae-et-socii",
       "month": 4,
       "day": 17,
       "entry": 8,
@@ -41356,7 +41356,7 @@
       }
     },
     {
-      "id": "mr:0428-eusebius-et-socii",
+      "id": "mr:0428-eusebius-nicomediae-et-socii",
       "month": 4,
       "day": 28,
       "entry": 4,
@@ -41886,7 +41886,7 @@
       }
     },
     {
-      "id": "mr:0430-quirinus-romae",
+      "id": "mr:0430-quirinus-romae-tribunus",
       "month": 4,
       "day": 30,
       "entry": 3,
@@ -42386,7 +42386,7 @@
       }
     },
     {
-      "id": "mr:0430-iosephus-tuan",
+      "id": "mr:0430-iosephus-tuan-presbyter",
       "month": 4,
       "day": 30,
       "entry": 20,
@@ -46438,7 +46438,7 @@
       }
     },
     {
-      "id": "mr:0510-beatrix-estensis",
+      "id": "mr:0510-beatrix-estensis-patavii",
       "month": 5,
       "day": 10,
       "entry": 10,
@@ -47900,7 +47900,7 @@
       }
     },
     {
-      "id": "mr:0515-petrus-et-socii",
+      "id": "mr:0515-petrus-lampsaci-et-socii",
       "month": 5,
       "day": 15,
       "entry": 1,
@@ -57145,7 +57145,7 @@
       }
     },
     {
-      "id": "mr:0607-petrus-et-socii",
+      "id": "mr:0607-petrus-cordubae-et-socii",
       "month": 6,
       "day": 7,
       "entry": 2,
@@ -59503,7 +59503,7 @@
       }
     },
     {
-      "id": "mr:0613-gerardus-claravallensis",
+      "id": "mr:0613-gerardus-claravallensis-monachus",
       "month": 6,
       "day": 13,
       "entry": 11,
@@ -68692,7 +68692,7 @@
       }
     },
     {
-      "id": "mr:0709-maria-a-iesu-crucifixo",
+      "id": "mr:0709-maria-petkovic",
       "month": 7,
       "day": 9,
       "entry": 11,
@@ -73222,7 +73222,7 @@
       }
     },
     {
-      "id": "mr:0719-macedonius-et-socii",
+      "id": "mr:0719-macedonius-meri-et-socii",
       "month": 7,
       "day": 19,
       "entry": 2,
@@ -73252,7 +73252,7 @@
         "kind": "group"
       },
       "same_eulogy": [
-        "mr:0912-macedonius-et-socii"
+        "mr:0912-macedonius-meri-et-socii"
       ]
     },
     {
@@ -85185,7 +85185,7 @@
       }
     },
     {
-      "id": "mr:0815-straton-et-socii",
+      "id": "mr:0815-straton-nicomediae-et-socii",
       "month": 8,
       "day": 15,
       "entry": 3,
@@ -85212,7 +85212,7 @@
         "martyrologium_romanum_2004_en_unofficial": "Translation error: \"Eutychius\" where the Latin has \"Euthychiáni\" (Eutychian)."
       },
       "same_eulogy": [
-        "mr:0817-straton-et-socii"
+        "mr:0817-straton-nicomediae-et-socii"
       ]
     },
     {
@@ -87129,7 +87129,7 @@
       }
     },
     {
-      "id": "mr:0819-andreas-et-socii",
+      "id": "mr:0819-andreas-ciliciae-et-socii",
       "month": 8,
       "day": 19,
       "entry": 5,
@@ -89038,7 +89038,7 @@
       }
     },
     {
-      "id": "mr:0823-claudius-et-socii",
+      "id": "mr:0823-claudius-aegearum-et-socii",
       "month": 8,
       "day": 23,
       "entry": 6,
@@ -89759,7 +89759,7 @@
       ]
     },
     {
-      "id": "mr:0825-eusebius-et-socii",
+      "id": "mr:0825-eusebius-romae-et-socii",
       "month": 8,
       "day": 25,
       "entry": 3,
@@ -98227,7 +98227,7 @@
       }
     },
     {
-      "id": "mr:0913-maria-a-iesu",
+      "id": "mr:0913-maria-a-iesu-lopez-de-rivas",
       "month": 9,
       "day": 13,
       "entry": 11,
@@ -98731,7 +98731,7 @@
       }
     },
     {
-      "id": "mr:0915-straton-et-socii",
+      "id": "mr:0915-straton-tomorum-et-socii",
       "month": 9,
       "day": 15,
       "entry": 4,
@@ -101421,7 +101421,7 @@
       }
     },
     {
-      "id": "mr:0921-eusebius-et-socii",
+      "id": "mr:0921-eusebius-gazae-et-socii",
       "month": 9,
       "day": 21,
       "entry": 6,
@@ -102352,7 +102352,7 @@
       }
     },
     {
-      "id": "mr:0923-andreas-et-socii",
+      "id": "mr:0923-andreas-africae-et-socii",
       "month": 9,
       "day": 23,
       "entry": 7,
@@ -110689,7 +110689,7 @@
       }
     },
     {
-      "id": "mr:1013-faustus-et-socii",
+      "id": "mr:1013-faustus-cordubae-et-socii",
       "month": 10,
       "day": 13,
       "entry": 2,
@@ -112068,7 +112068,7 @@
       }
     },
     {
-      "id": "mr:1016-gerardus-claravallensis",
+      "id": "mr:1016-gerardus-claravallensis-abbas",
       "month": 10,
       "day": 16,
       "entry": 15,
@@ -114719,7 +114719,7 @@
       }
     },
     {
-      "id": "mr:1023-ioannes-bonus",
+      "id": "mr:1023-ioannes-bonus-mantuae",
       "month": 10,
       "day": 23,
       "entry": 13,
@@ -114755,7 +114755,7 @@
         "martyrologium_romanum_2004_en_unofficial": "Translation error: \"having lost his mother\" where the Latin has \"matre relícta\" (having left his mother)."
       },
       "same_eulogy": [
-        "mr:1123-ioannes-bonus"
+        "mr:1123-ioannes-bonus-mantuae"
       ]
     },
     {
@@ -117035,7 +117035,7 @@
       }
     },
     {
-      "id": "mr:1030-claudius-et-socii",
+      "id": "mr:1030-claudius-legionis-et-socii",
       "month": 10,
       "day": 30,
       "entry": 5,
@@ -123268,7 +123268,7 @@
       }
     },
     {
-      "id": "mr:1115-felix-nolae",
+      "id": "mr:1115-felix-nolae-episcopus",
       "month": 11,
       "day": 15,
       "entry": 4,
@@ -138796,7 +138796,7 @@
       "country": "CY"
     },
     {
-      "id": "mr:0110-ioannes-bonus",
+      "id": "mr:0110-ioannes-bonus-mediolani",
       "month": 1,
       "day": 10,
       "entry": 5,
@@ -138804,7 +138804,7 @@
       "attested_in": "martyrologium_romanum_1749",
       "country": "IT",
       "same_eulogy": [
-        "mr:0102-ioannes-bonus"
+        "mr:0102-ioannes-bonus-mediolani"
       ]
     },
     {
@@ -147839,7 +147839,7 @@
       "country": "IT"
     },
     {
-      "id": "mr:0817-straton-et-socii",
+      "id": "mr:0817-straton-nicomediae-et-socii",
       "month": 8,
       "day": 17,
       "entry": 6,
@@ -147847,7 +147847,7 @@
       "attested_in": "martyrologium_romanum_1749",
       "country": "TR",
       "same_eulogy": [
-        "mr:0815-straton-et-socii"
+        "mr:0815-straton-nicomediae-et-socii"
       ]
     },
     {
@@ -149276,7 +149276,7 @@
       "country": "IT"
     },
     {
-      "id": "mr:0912-macedonius-et-socii",
+      "id": "mr:0912-macedonius-meri-et-socii",
       "month": 9,
       "day": 12,
       "entry": 5,
@@ -149284,7 +149284,7 @@
       "attested_in": "martyrologium_romanum_1749",
       "country": "TR",
       "same_eulogy": [
-        "mr:0719-macedonius-et-socii"
+        "mr:0719-macedonius-meri-et-socii"
       ]
     },
     {
@@ -152485,7 +152485,7 @@
       "country": "TR"
     },
     {
-      "id": "mr:1123-ioannes-bonus",
+      "id": "mr:1123-ioannes-bonus-mantuae",
       "month": 11,
       "day": 23,
       "entry": 8,
@@ -152493,7 +152493,7 @@
       "attested_in": "martyrologium_romanum_1914_en_unofficial",
       "country": "IT",
       "same_eulogy": [
-        "mr:1023-ioannes-bonus"
+        "mr:1023-ioannes-bonus-mantuae"
       ]
     },
     {

@@ -65,6 +65,13 @@
       "verified": "print (the PDF of the translation prints it so)"
     },
     {
+      "id": "mr:0321-martyres-alexandrini",
+      "edition": "martyrologium_romanum_2004_it_IT",
+      "printed": "nelle chiesa",
+      "intended": "nelle chiese",
+      "verified": "print (CEI edition, p. 273, 21 March no. 2; the Latin has «in ecclésias»); curator, 2027-01-01"
+    },
+    {
       "id": "mr:0525-petrus-doan-van-van",
       "edition": "martyrologium_romanum_2004_en_unofficial",
       "printed": "Bdu N9",

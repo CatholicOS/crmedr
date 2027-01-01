@@ -93,7 +93,7 @@
 | 6 | 18 | `mr:0606-raphael-guizar-valencia` | * | MX | dies_natalis |  | Rafael Guízar Valencia, blessed in the 2004 editions, was canonized on 15 October 2006. |
 | 6 | 19 | `mr:0606-innocentius-guz` | * | DE | dies_natalis |  | 2004 English: Translation error: "followers of contrary opinions and religions ... was detained by the guards" where the Latin has "opiniónum hóminum et religiónis adversárum" (ideologies hostile to man and religion) and "a vigílibus ... trucidátus est" (murdered by the guards). |
 | 7 | 1 | `mr:0607-colmanus-dromorensis` | * | IE | dies_natalis |  |  |
-| 7 | 2 | `mr:0607-petrus-et-socii` |  | ES | dies_natalis |  |  |
+| 7 | 2 | `mr:0607-petrus-cordubae-et-socii` |  | ES | dies_natalis |  |  |
 | 7 | 3 | `mr:0607-robertus-novi-monasterii` |  | GB | dies_natalis |  |  |
 | 7 | 4 | `mr:0607-anna-a-sancto-bartholomaeo` | * | BE | dies_natalis |  |  |
 | 7 | 5 | `mr:0607-antonius-maria-gianelli` |  | IT | dies_natalis |  |  |
@@ -165,7 +165,7 @@
 | 13 | 8 | `mr:0613-ragnebertus-lugdunensis` | * | FR | dies_natalis |  | 2004 Italian: Translation error: "imprigionato" (imprisoned) where the Latin has "relegatióne" (banishment). |
 | 13 | 9 | `mr:0613-aventinus-arbusti` | * | FR | dies_natalis |  | 2004 English: Translation error: "valley of Arbas" where the Latin "valle Arbústo" is the Larboust valley. |
 | 13 | 10 | `mr:0613-fandila-cordubae` |  | ES | dies_natalis |  | 2004 English: Translation addition: "[and martyr]" is not in the Latin, which has "presbýteri et mónachi". |
-| 13 | 11 | `mr:0613-gerardus-claravallensis` | * | FR | dies_natalis |  |  |
+| 13 | 11 | `mr:0613-gerardus-claravallensis-monachus` | * | FR | dies_natalis |  |  |
 | 13 | 12 | `mr:0613-augustinus-phan-viet-huy-et-nicolaus-bui-viet-the` |  | VN | dies_natalis |  | 2004 English: Translation error: "Huu" where the Latin "Huéum" is Huế. |
 | 13 | 13 | `mr:0613-maria-anna-biernacka` | * | BY | dies_natalis |  |  |
 | 14 | 1 | `mr:0614-elisaeus-propheta` |  | PS | commemoratio |  |  |

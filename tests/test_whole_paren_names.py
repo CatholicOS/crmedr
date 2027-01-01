@@ -134,5 +134,40 @@ class NoMarkStopsBeforeParenNameTest(unittest.TestCase):
             self.assertEqual(stopped, [], edition)
 
 
+
+class NameTailTest(unittest.TestCase):
+    """A religious name printed with the surname and no parenthesis ("Maríæ a Iesu López de Rivas"):
+    a variant that is the whole name and the surname widens the mark over the surname."""
+
+    def test_the_variant_s_surname_is_marked(self):
+        text = "Romæ, beátæ Nemónis a Fictía Nemau de Fictor, vírginis."
+        self.assertEqual(person_marks(text, [{"name": "Nemo a Fictia", "where": "text",
+                                              "also": ["Nemo a Fictia Nemau de Fictor"]}]),
+                         ["Nemónis a Fictía Nemau de Fictor"])
+
+    def test_without_the_variant_the_mark_is_unchanged(self):
+        text = "Romæ, beátæ Nemónis a Fictía Nemau de Fictor, vírginis."
+        self.assertEqual(person_marks(text, [{"name": "Nemo a Fictia", "where": "text"}]), ["Nemónis a Fictía"])
+
+    def test_other_words_after_the_name_are_not_taken(self):
+        text = "Romæ, beátæ Nemónis a Fictía Fictor, vírginis."
+        span = (text.index("Nemónis"), text.index(" Fictor"))
+        self.assertEqual(em.with_name_tail(text, span, "Nemo a Fictia", ["Nemo a Fictia Nemau"], []), span)
+        self.assertEqual(em.with_name_tail(text, span, "Nemo a Fictia", ["Nemo a Fictia Fictor"], []),
+                         (span[0], text.index(",", span[1])))
+
+    def test_a_taken_surname_is_not_marked(self):
+        text = "Romæ, beátæ Nemónis a Fictía Nemau, vírginis."
+        span, nemau = (text.index("Nemónis"), text.index(" Nemau")), text.index("Nemau")
+        self.assertEqual(em.with_name_tail(text, span, "Nemo a Fictia", ["Nemo a Fictia Nemau"], [(nemau, nemau + 5)]),
+                         span)
+
+    def test_the_italian_run_is_widened_by_the_variant_s_surname(self):
+        text = "A Roma, beata Nemina di Gesù Fictor de Nemau, vergine."
+        span = (text.index("Nemina"), text.index(" de Nemau"))
+        self.assertEqual(text[slice(*span)], "Nemina di Gesù Fictor")
+        self.assertEqual(text[slice(*em.with_surname_after(text, span, ["Nemau"], []))], "Nemina di Gesù Fictor de Nemau")
+
+
 if __name__ == "__main__":
     unittest.main()

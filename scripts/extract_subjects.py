@@ -44,8 +44,8 @@ from pathlib import Path
 # honorific from; subjects as generated from the former Latin texts.
 LA_SUBJECT_OVERRIDES = {
     "mr:0712-proclus-et-hilarion": "Sancti Proclus et Hilarion",
-    "mr:0825-eusebius-et-socii": "Sancti Eusebius et socii",
-    "mr:0709-maria-a-iesu-crucifixo": "Beata Maria a Iesu Crucifixo Petkovic",
+    "mr:0825-eusebius-romae-et-socii": "Sancti Eusebius et socii",
+    "mr:0709-maria-petkovic": "Beata Maria a Iesu Crucifixo Petkovic",
 }
 
 # The celebrations of the Blessed Virgin Mary, titled as printed ("Beátæ Maríæ Vírginis de Lourdes",

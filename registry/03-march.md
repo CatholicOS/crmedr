@@ -141,7 +141,7 @@
 | 12 | 12 | `mr:0312-iosephus-zhang-dapeng` |  | CN | dies_natalis |  | 2004 English: Translation error: "the outcasts" where the Latin has "ægrótis" (the sick). |
 | 12 | 13 | `mr:0312-angela-salawa` | * | PL | dies_natalis |  |  |
 | 12 | 14 | `mr:0312-aloysius-orione` |  | IT | dies_natalis |  | 2004 English: Translation error: "Tortona" where the Latin has "Matútæ" (Sanremo). |
-| 13 | 1 | `mr:0313-macedonius-et-socii` |  | TR | dies_natalis |  |  |
+| 13 | 1 | `mr:0313-macedonius-nicomediae-et-socii` |  | TR | dies_natalis |  |  |
 | 13 | 2 | `mr:0313-sabinus-hermopoli` |  | EG | dies_natalis |  |  |
 | 13 | 3 | `mr:0313-christina-persidis` |  | IR | dies_natalis |  |  |
 | 13 | 4 | `mr:0313-pientius-pictavorum` | * | FR | dies_natalis |  |  |
@@ -264,7 +264,7 @@
 | 25 | (1) | `mr:0325-annuntiatio-domini` |  |  | celebratio | same as `mr:0325-annuntiatio-beatissimae-virginis-genitricis` |  |
 | 25 | 2 | `mr:0325-bonus-latro` |  | PS | commemoratio |  |  |
 | 25 | 3 | `mr:0325-dulas-nicomediae` |  | TR | dies_natalis |  |  |
-| 25 | 4 | `mr:0325-quirinus-romae` |  | IT | dies_natalis |  |  |
+| 25 | 4 | `mr:0325-quirinus-romae-pontiani` |  | IT | dies_natalis |  |  |
 | 25 | 5 | `mr:0325-matrona-thessalonicensis` |  | GR | dies_natalis |  |  |
 | 25 | 6 | `mr:0325-monas-mediolani` |  | IT | dies_natalis |  |  |
 | 25 | 7 | `mr:0325-hermelandus-fontanellensis` |  | FR | dies_natalis |  |  |

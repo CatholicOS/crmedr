@@ -27,7 +27,7 @@
 | 2 | 3 | `mr:0102-argeus-et-socii` |  | IT | dies_natalis |  |  |
 | 2 | 4 | `mr:0102-theodorus-massiliae` | * | FR | dies_natalis |  | 2004 English: Translation error: "the province of France" where the Latin "in Província Gálliæ" names Provence. |
 | 2 | 5 | `mr:0102-bladulphus-bobiensis` | * | IT | dies_natalis |  |  |
-| 2 | 6 | `mr:0102-ioannes-bonus` |  | IT | dies_natalis | same as `mr:0110-ioannes-bonus` |  |
+| 2 | 6 | `mr:0102-ioannes-bonus-mediolani` |  | IT | dies_natalis | same as `mr:0110-ioannes-bonus-mediolani` |  |
 | 2 | 7 | `mr:0102-vincentianus-tutelensis` | * | FR | dies_natalis |  |  |
 | 2 | 8 | `mr:0102-mainchinus-limerici` | * | IE | dies_natalis |  |  |
 | 2 | 9 | `mr:0102-adalhardus-corbeiensis` |  | FR | dies_natalis |  |  |
@@ -96,7 +96,7 @@
 | 7 | 10 | `mr:0107-canutus-lavard` |  | DK | dies_natalis |  | 2004 English: Translation error: "martyr" is added; the Latin does not call him a martyr. |
 | 7 | 11 | `mr:0107-matthaeus-guimera` | * | IT | dies_natalis |  |  |
 | 7 | 12 | `mr:0107-ambrosius-fernandez` | * | JP | dies_natalis |  |  |
-| 7 | 13 | `mr:0107-iosephus-tuan` |  | VN | dies_natalis |  |  |
+| 7 | 13 | `mr:0107-iosephus-tuan-agricola` |  | VN | dies_natalis |  |  |
 | 7 | 14 | `mr:0107-ioanna-haze` | * | BE | dies_natalis |  |  |
 | 8 | 1 | `mr:0108-apollinaris-hierapolis` |  | TR | dies_natalis |  |  |
 | 8 | 2 | `mr:0108-theophilus-et-helladius` |  | LY | dies_natalis |  |  |
@@ -179,7 +179,7 @@
 | 13 | 12 | `mr:0113-aemilius-szramek` | * | DE | dies_natalis |  |  |
 | 14 | 1 | `mr:0114-potitus-sardicae` |  | BG | commemoratio | same as `mr:0113-potitus-sardicae` |  |
 | 14 | 2 | `mr:0114-glycerius-antiochiae` |  | TR | dies_natalis | same as `mr:0107-clerus-antiochiae` |  |
-| 14 | 3 | `mr:0114-felix-nolae` |  | IT | dies_natalis |  |  |
+| 14 | 3 | `mr:0114-felix-nolae-presbyter` |  | IT | dies_natalis |  |  |
 | 14 | 4 | `mr:0114-monachi-raithi` |  | EG | commemoratio |  |  |
 | 14 | 5 | `mr:0114-nino-hiberorum` |  | GE | dies_natalis |  |  |
 | 14 | 6 | `mr:0114-firminus-gabalorum` | * | FR | dies_natalis |  | 2004 English: Translation error: "At Gabala" where the Latin "Apud Gábalos" means among the Gabali (the Gévaudan). |
@@ -233,7 +233,7 @@
 | 18 | 3 | `mr:0118-volusianus-turonensis` |  | FR | dies_natalis |  |  |
 | 18 | 4 | `mr:0118-prisca-romae` |  | IT | commemoratio |  | The 1749 and 1914 editions commemorate the passion of Prisca, virgin and martyr under Claudius; the 2004 edition commemorates only the saint whose name the basilica on the Aventine bears. Tradition holds the titulus Priscae to be the house church of Aquila and Prisca, Paul's collaborators (Romans 16:3-5), whom the 2004 edition commemorates on 8 July (mr:0708-aquila-et-prisca); the Martyrology itself does not identify the two. |
 | 18 | 5 | `mr:0118-deicolus-lutrensis` |  | FR | dies_natalis |  | 1914 English: Translation error: the Latin 'In monasterio Lutrensi, in Burgundia' is Lure, in Burgundy, not Brittany. |
-| 18 | 6 | `mr:0118-beatrix-estensis` | * | IT | dies_natalis |  |  |
+| 18 | 6 | `mr:0118-beatrix-estensis-ferrariae` | * | IT | dies_natalis |  |  |
 | 18 | 7 | `mr:0118-margarita-budae` |  | HU | dies_natalis |  |  |
 | 18 | 8 | `mr:0118-facius-cremonae` | * | IT | dies_natalis |  |  |
 | 18 | 9 | `mr:0118-andreas-de-piscaria` | * | IT | dies_natalis |  |  |

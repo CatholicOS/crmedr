@@ -206,7 +206,7 @@
 | 14 | 12 | `mr:0814-felix-yuste-cava` | * | ES | dies_natalis |  |  |
 | 15 | (1) | `mr:0815-assumptio-beatae-mariae-virginis` |  |  | celebratio |  |  |
 | 15 | 2 | `mr:0815-tarsicius-romae` |  | IT | commemoratio |  |  |
-| 15 | 3 | `mr:0815-straton-et-socii` |  | TR | dies_natalis | same as `mr:0817-straton-et-socii` | 2004 English: Translation error: "Eutychius" where the Latin has "Euthychiáni" (Eutychian). |
+| 15 | 3 | `mr:0815-straton-nicomediae-et-socii` |  | TR | dies_natalis | same as `mr:0817-straton-nicomediae-et-socii` | 2004 English: Translation error: "Eutychius" where the Latin has "Euthychiáni" (Eutychian). |
 | 15 | 4 | `mr:0815-simplicianus-mediolani` |  | IT | dies_natalis | same as `mr:0816-simplicianus-mediolani` |  |
 | 15 | 5 | `mr:0815-alypius-thagastensis` |  | DZ | commemoratio |  |  |
 | 15 | 6 | `mr:0815-altfridus-hildesiae` | * | DE | dies_natalis |  |  |
@@ -275,7 +275,7 @@
 | 19 | 2 | `mr:0819-magnus-fabrateriae` |  | IT | dies_natalis |  |  |
 | 19 | 3 | `mr:0819-maginus-tarraconensis` |  | ES | dies_natalis | same as `mr:0825-maginus-tarraconensis` |  |
 | 19 | 4 | `mr:0819-timotheus-gazae` |  | PS | dies_natalis |  |  |
-| 19 | 5 | `mr:0819-andreas-et-socii` |  | TR | dies_natalis |  |  |
+| 19 | 5 | `mr:0819-andreas-ciliciae-et-socii` |  | TR | dies_natalis |  |  |
 | 19 | 6 | `mr:0819-xystus-iii` |  | IT | depositio | same as `mr:0328-xystus-iii` |  |
 | 19 | 7 | `mr:0819-donatus-sistariensis` |  | FR | dies_natalis |  |  |
 | 19 | 8 | `mr:0819-bertulfus-bobiensis` | * | IT | dies_natalis |  |  |
@@ -337,7 +337,7 @@
 | 23 | 3 | `mr:0823-abundius-et-irenaeus` |  | IT | dies_natalis |  |  |
 | 23 | 4 | `mr:0823-cyriacus-et-archelaus` |  | IT | dies_natalis |  |  |
 | 23 | 5 | `mr:0823-luppus-novarum` |  | BG | dies_natalis |  |  |
-| 23 | 6 | `mr:0823-claudius-et-socii` |  | TR | dies_natalis |  |  |
+| 23 | 6 | `mr:0823-claudius-aegearum-et-socii` |  | TR | dies_natalis |  |  |
 | 23 | 7 | `mr:0823-flavianus-augustoduni` |  | FR | dies_natalis |  |  |
 | 23 | 8 | `mr:0823-eugenius-ardstratensis` | * | GB | dies_natalis |  |  |
 | 23 | 9 | `mr:0823-antonius-de-hieracio` | * | IT | dies_natalis |  |  |
@@ -361,7 +361,7 @@
 | 24 | 12 | `mr:0824-ceslaus-jozwiak-et-socii` | * | DE | dies_natalis |  |  |
 | 25 | (1) | `mr:0825-ludovicus-nonus` |  | FR | dies_natalis |  |  |
 | 25 | (2) | `mr:0825-iosephus-de-calasanz` |  | IT | dies_natalis | same as `mr:0827-iosephus-calasanctius` |  |
-| 25 | 3 | `mr:0825-eusebius-et-socii` |  | IT | depositio | Latin: absent; English: absent | 2004 Italian: Absent from the Latin editio altera 2004 print, where the day's numbered entries begin at 3 (Genesius) after the two unnumbered memorias. |
+| 25 | 3 | `mr:0825-eusebius-romae-et-socii` |  | IT | depositio | Latin: absent; English: absent | 2004 Italian: Absent from the Latin editio altera 2004 print, where the day's numbered entries begin at 3 (Genesius) after the two unnumbered memorias. |
 | 25 | 3 | `mr:0825-genesius-arelatis` |  | FR | dies_natalis | CEI: entry 4 |  |
 | 25 | 4 | `mr:0825-geruntius-italicae` |  | ES | dies_natalis | CEI: entry 5 |  |
 | 25 | 5 | `mr:0825-severus-agathae` | * | FR | dies_natalis | CEI: entry 6 |  |

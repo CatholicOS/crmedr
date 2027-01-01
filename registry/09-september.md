@@ -183,7 +183,7 @@
 | 13 | 8 | `mr:0913-amatus-vosegos` |  | FR | dies_natalis |  |  |
 | 13 | 9 | `mr:0913-venerius-tyri-maioris` |  | IT | dies_natalis |  |  |
 | 13 | 10 | `mr:0913-amatus-broili` |  | FR | dies_natalis |  |  |
-| 13 | 11 | `mr:0913-maria-a-iesu` | * | ES | dies_natalis |  |  |
+| 13 | 11 | `mr:0913-maria-a-iesu-lopez-de-rivas` | * | ES | dies_natalis |  |  |
 | 13 | 12 | `mr:0913-claudius-dumonet` | * | FR | dies_natalis |  | 2004 Italian: Translation error: "artigiano" (craftsman) where the Latin has "magíster ártium" (Master of Arts). |
 | 13 | 13 | `mr:0913-benvenutus-villalon-acebron` | * | ES | dies_natalis |  |  |
 | 14 | (1) | `mr:0914-exaltatio-sanctae-crucis` |  |  | celebratio |  |  |
@@ -199,7 +199,7 @@
 | 15 | (1) | `mr:0915-maria-perdolens` |  |  | celebratio |  |  |
 | 15 | 2 | `mr:0915-nicomedes-romae` |  | IT | dies_natalis |  |  |
 | 15 | 3 | `mr:0915-valerianus-trenorchiensis` |  | FR | dies_natalis |  |  |
-| 15 | 4 | `mr:0915-straton-et-socii` |  | RO | dies_natalis |  | 2004 English: Translation error: "Stratonis" where the Latin has "Stratónis" (of Straton). |
+| 15 | 4 | `mr:0915-straton-tomorum-et-socii` |  | RO | dies_natalis |  | 2004 English: Translation error: "Stratonis" where the Latin has "Stratónis" (of Straton). |
 | 15 | 5 | `mr:0915-nicetas-gothus` |  | RO | dies_natalis |  |  |
 | 15 | 6 | `mr:0915-alpinus-lugduni` |  | FR | dies_natalis |  | 2004 Italian: Translation error: "sant’Albino" where the Latin has "sancti Alpíni" (Alpinus). |
 | 15 | 7 | `mr:0915-aprus-tulli` |  | FR | dies_natalis |  |  |
@@ -295,7 +295,7 @@
 | 21 | 3 | `mr:0921-quadratus-athenarum` |  | GR | commemoratio |  |  |
 | 21 | 4 | `mr:0921-pamphilus-romae` |  | IT | dies_natalis |  |  |
 | 21 | 5 | `mr:0921-alexander-baccanarum` |  | IT | dies_natalis |  |  |
-| 21 | 6 | `mr:0921-eusebius-et-socii` |  | PS | dies_natalis |  | 2004 English: Translation error: "seized and killed" where the Latin has "discérpti atque necáti" (torn to pieces and killed). |
+| 21 | 6 | `mr:0921-eusebius-gazae-et-socii` |  | PS | dies_natalis |  | 2004 English: Translation error: "seized and killed" where the Latin has "discérpti atque necáti" (torn to pieces and killed). |
 | 21 | 7 | `mr:0921-castor-aptae-iuliae` | * | FR | dies_natalis |  |  |
 | 21 | 8 | `mr:0921-cadocus-lancarvanensis` | * | GB | dies_natalis |  | 2004 English: Translation error: "Llantwit Major" where the Latin has "Lancarvanénsi" (Llancarfan). |
 | 21 | 9 | `mr:0921-landelinus-ettenheimensis` | * | DE | dies_natalis |  |  |
@@ -328,7 +328,7 @@
 | 23 | 4 | `mr:0923-sossius-miseni` |  | IT | dies_natalis |  |  |
 | 23 | 5 | `mr:0923-constantius-anconae` |  | IT | commemoratio |  |  |
 | 23 | 6 | `mr:0923-adamnanus-hiensis` | * | GB | dies_natalis |  |  |
-| 23 | 7 | `mr:0923-andreas-et-socii` |  | TN | dies_natalis |  |  |
+| 23 | 7 | `mr:0923-andreas-africae-et-socii` |  | TN | dies_natalis |  |  |
 | 23 | 8 | `mr:0923-petrus-acotanto` | * | IT | dies_natalis |  |  |
 | 23 | 9 | `mr:0923-helena-duglioli-dall-olio` | * | IT | dies_natalis |  |  |
 | 23 | 10 | `mr:0923-christophorus-et-socii` | * | MX | dies_natalis |  | Cristóbal, Antonio and Juan, the child martyrs of Tlaxcala, blessed in the 2004 editions, were canonized on 15 October 2017. |

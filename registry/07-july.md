@@ -122,7 +122,7 @@
 | 9 | 8 | `mr:0709-gregorius-grassus-et-socii` |  | CN | dies_natalis |  |  |
 | 9 | 9 | `mr:0709-paulina-a-corde-iesu-agonizante` |  | BR | dies_natalis |  |  |
 | 9 | 10 | `mr:0709-fidel-chijnacki` | * | DE | dies_natalis |  |  |
-| 9 | 11 | `mr:0709-maria-a-iesu-crucifixo` | * | IT | dies_natalis | Latin: absent; English: absent | 2004 Italian: Absent from the Latin editio altera 2004 print, whose July 9 ends at entry 10*. Bl. Marija Petković was beatified on 6 June 2003. |
+| 9 | 11 | `mr:0709-maria-petkovic` | * | IT | dies_natalis | Latin: absent; English: absent | 2004 Italian: Absent from the Latin editio altera 2004 print, whose July 9 ends at entry 10*. Bl. Marija Petković was beatified on 6 June 2003. |
 | 10 | 1 | `mr:0710-felix-et-philippus` |  | IT | dies_natalis |  |  |
 | 10 | 2 | `mr:0710-rufina-et-secunda` |  | IT | dies_natalis |  |  |
 | 10 | 3 | `mr:0710-anatolia-et-victoria` |  | IT | dies_natalis | same as `mr:1223-victoria-romae` |  |
@@ -267,7 +267,7 @@
 | 18 | 12 | `mr:0718-dominicus-nicolaus-dinh-dat` |  | VN | dies_natalis |  | 2004 Italian: Translation error: "per espiare la colpa dell’apostasia" where the Latin has "pretio apostasiae reddito" (having returned the reward given for his apostasy). 2004 English: Translation error: "paid the price of his apostasy" where the Latin "prétio apostásiæ réddito" means he returned the reward given him for apostatizing. |
 | 18 | 13 | `mr:0718-olga-mackiv` | * | UA | dies_natalis | CEI: asterisk False | 2004 Latin: Asterisked here (entry 13*); the Italian (CEI) edition prints the entry without an asterisk. 2004 Italian: Printed here without an asterisk; the Latin editio altera prints the entry with one (13*). |
 | 19 | 1 | `mr:0719-epaphras-colossarum` |  | TR | commemoratio |  |  |
-| 19 | 2 | `mr:0719-macedonius-et-socii` |  | TR | dies_natalis | same as `mr:0912-macedonius-et-socii` |  |
+| 19 | 2 | `mr:0719-macedonius-meri-et-socii` |  | TR | dies_natalis | same as `mr:0912-macedonius-meri-et-socii` |  |
 | 19 | 3 | `mr:0719-macrina-annisae` |  | TR | dies_natalis |  | 1914 English: Misprint: 'Marcina' for Macrina. |
 | 19 | 4 | `mr:0719-dius-thaumaturgus` | * | TR | dies_natalis |  | 2004 English: Translation error: "Dii" (a Latin genitive) where the name is Dius. |
 | 19 | 5 | `mr:0719-symmachus-papa` |  | IT | dies_natalis |  |  |
