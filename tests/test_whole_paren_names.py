@@ -168,6 +168,19 @@ class NameTailTest(unittest.TestCase):
         self.assertEqual(text[slice(*span)], "Nemina di Gesù Fictor")
         self.assertEqual(text[slice(*em.with_surname_after(text, span, ["Nemau"], []))], "Nemina di Gesù Fictor de Nemau")
 
+    def test_a_misprinted_surname_matches_as_printed(self):
+        text = "Romæ, beátæ Nemónis a Fictía Nema, vírginis."
+        span = (text.index("Nemónis"), text.index(" Nema"))
+        self.assertEqual(em.with_name_tail(text, span, "Nemo a Fictia", ["Nemo a Fictia Nemau"], []), span)
+        self.assertEqual(text[slice(*em.with_name_tail(text, span, "Nemo a Fictia", ["Nemo a Fictia Nemau"], [],
+                                                       {"Nemau": "Nema"}))], "Nemónis a Fictía Nema")
+
+    def test_latin_persons_carry_their_edition_s_misprints(self):
+        persons = {"mr:0101-nemo": [{"name": "Nemo a Fictia", "where": "text"}]}
+        misprints = [{"id": "mr:0101-nemo", "edition": em.PERSONS_EDITION, "printed": "Nema", "intended": "Nemau"},
+                     {"id": "mr:0101-nemo", "edition": "martyrologium_romanum_2004_it_IT", "printed": "Nemu", "intended": "Nemau"}]
+        self.assertEqual(em.latin_persons(persons, misprints)["mr:0101-nemo"][0]["printed_as"], {"Nemau": "Nema"})
+
 
 if __name__ == "__main__":
     unittest.main()
