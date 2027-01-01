@@ -4798,7 +4798,7 @@ REVIEW_EDITION_NOTES = {
             "Translation error: \"Campoli\" where the Latin has \"Campuliáni\" (Campugliano)."
         ),
     },
-    "mr:1023-ioannes-bonus": {
+    "mr:1023-ioannes-bonus-mantuanus": {
         EDITION_EN: (
             "Translation error: \"having lost his mother\" where the Latin has \"matre relícta\" "
             "(having left his mother)."

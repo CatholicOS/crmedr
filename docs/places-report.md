@@ -73,7 +73,7 @@ Entries whose text holds a role cue outside the opening place. Add the places th
 | `mr:0101-vincentius-maria-strambi` | ministry (episcopi maceratensis) | yes |
 | `mr:0101-marianus-konopinski` | death (occubuit) |  |
 | `mr:0102-basilius-magnus-et-gregorius-nazianzenus` | death (obiit); ministry (episcopus cæsariensis, episcopus sasimensis) | yes |
-| `mr:0102-ioannes-bonus` | ministry (sedem) | yes |
+| `mr:0102-ioannes-bonus-mediolanensis` | ministry (sedem) | yes |
 | `mr:0103-genovefa-parisiorum` | birth (nata) | yes |
 | `mr:0104-abrunculus-lingonensis` | ministry (sedem) | yes |
 | `mr:0104-gregorius-lingonensis` | ministry (episcopus lingonensis) | yes |
@@ -512,7 +512,7 @@ Entries whose text holds a role cue outside the opening place. Add the places th
 | `mr:1020-iacobus-strepa` | ministry (episcopi haliciensis) | yes |
 | `mr:1021-petrus-yu-tae-chol` | birth (natus) |  |
 | `mr:1022-philippus-et-hermes` | ministry (episcopi heracleensis) | yes |
-| `mr:1023-ioannes-bonus` | birth (natus) | yes |
+| `mr:1023-ioannes-bonus-mantuanus` | birth (natus) | yes |
 | `mr:1023-paulus-tong-viet-buong` | death (occubuit) |  |
 | `mr:1024-antonius-maria-claret` | death (obiit) | yes |
 | `mr:1024-martinus-vertavensis` | ministry (episcopus nannetensis) | yes |

@@ -735,7 +735,7 @@
       }
     },
     {
-      "id": "mr:0102-ioannes-bonus",
+      "id": "mr:0102-ioannes-bonus-mediolanensis",
       "month": 1,
       "day": 2,
       "entry": 6,
@@ -114719,7 +114719,7 @@
       }
     },
     {
-      "id": "mr:1023-ioannes-bonus",
+      "id": "mr:1023-ioannes-bonus-mantuanus",
       "month": 10,
       "day": 23,
       "entry": 13,
@@ -138804,7 +138804,7 @@
       "attested_in": "martyrologium_romanum_1749",
       "country": "IT",
       "same_eulogy": [
-        "mr:0102-ioannes-bonus"
+        "mr:0102-ioannes-bonus-mediolanensis"
       ]
     },
     {
@@ -152493,7 +152493,7 @@
       "attested_in": "martyrologium_romanum_1914_en_unofficial",
       "country": "IT",
       "same_eulogy": [
-        "mr:1023-ioannes-bonus"
+        "mr:1023-ioannes-bonus-mantuanus"
       ]
     },
     {

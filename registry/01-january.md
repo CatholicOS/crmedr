@@ -27,7 +27,7 @@
 | 2 | 3 | `mr:0102-argeus-et-socii` |  | IT | dies_natalis |  |  |
 | 2 | 4 | `mr:0102-theodorus-massiliae` | * | FR | dies_natalis |  | 2004 English: Translation error: "the province of France" where the Latin "in Província Gálliæ" names Provence. |
 | 2 | 5 | `mr:0102-bladulphus-bobiensis` | * | IT | dies_natalis |  |  |
-| 2 | 6 | `mr:0102-ioannes-bonus` |  | IT | dies_natalis | same as `mr:0110-ioannes-bonus` |  |
+| 2 | 6 | `mr:0102-ioannes-bonus-mediolanensis` |  | IT | dies_natalis | same as `mr:0110-ioannes-bonus` |  |
 | 2 | 7 | `mr:0102-vincentianus-tutelensis` | * | FR | dies_natalis |  |  |
 | 2 | 8 | `mr:0102-mainchinus-limerici` | * | IE | dies_natalis |  |  |
 | 2 | 9 | `mr:0102-adalhardus-corbeiensis` |  | FR | dies_natalis |  |  |

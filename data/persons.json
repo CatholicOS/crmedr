@@ -219,9 +219,9 @@
           "role": "mentioned"
         }
       ],
-      "mr:0102-ioannes-bonus": [
+      "mr:0102-ioannes-bonus-mediolanensis": [
         {
-          "id": "mr:0102-ioannes-bonus/ioannes-bonus",
+          "id": "mr:0102-ioannes-bonus-mediolanensis/ioannes-bonus",
           "name": "Ioannes Bonus",
           "where": "text"
         }
@@ -48236,9 +48236,9 @@
           "where": "text"
         }
       ],
-      "mr:1023-ioannes-bonus": [
+      "mr:1023-ioannes-bonus-mantuanus": [
         {
-          "id": "mr:1023-ioannes-bonus/ioannes-bonus",
+          "id": "mr:1023-ioannes-bonus-mantuanus/ioannes-bonus",
           "name": "Ioannes Bonus",
           "where": "text"
         }
