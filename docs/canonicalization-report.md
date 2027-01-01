@@ -1872,3 +1872,5 @@ Curator's decision, 2027-01-01.
 | mr:1123-ioannes-bonus | mr:1123-ioannes-bonus-mantuae |
 
 mr:0709-maria-a-iesu-crucifixo (CEI only) is named by her secular name, as the rule for a consecrated person gives: mr:0709-maria-petkovic.
+
+mr:1223-maria-margarita is renamed mr:1223-maria-margarita-d-youville: «Maria Margarita» alone names no one, and the print gives her surname after a particle with no parenthesis («Maríæ Margarítæ d’Youville»), kept in the slug as in mr:0222-aemilia-d-oultremont. Her person is curated with the whole name (`data/persons_curated.json`), so its ID is …/maria-margarita-d-youville. Curator's decision, 2027-01-01.
