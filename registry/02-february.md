@@ -241,7 +241,7 @@
 | 19 | 10 | `mr:0219-elisabeth-picenardi` | * | IT | dies_natalis |  |  |
 | 19 | 11 | `mr:0219-lucia-yi-zhenmei` |  | CN | dies_natalis |  |  |
 | 19 | 12 | `mr:0219-iosephus-zaplata` | * | DE | dies_natalis |  |  |
-| 20 | 1 | `mr:0220-serapion-alexandriae` |  | EG | commemoratio |  |  |
+| 20 | 1 | `mr:0220-serapion-alexandriae` |  | EG | commemoratio | same as `mr:1114-serapion-alexandriae` |  |
 | 20 | 2 | `mr:0220-quinque-martyres-tyri` |  | LB | commemoratio |  |  |
 | 20 | 3 | `mr:0220-tyrannion-tyri` |  | TR | commemoratio |  |  |
 | 20 | 4 | `mr:0220-eleutherius-tornaci` |  | BE | dies_natalis |  |  |

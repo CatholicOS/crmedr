@@ -22708,8 +22708,10 @@
     },
     "mr:0713-serapion-alexandriae": {
       "Serapion": {
-        "wikidata": "Q3955785",
-        "status": "reviewed"
+        "wikidata": "Q143558317",
+        "status": "reviewed",
+        "decided": "created",
+        "note": "Not the Serapion of mr:0220 (Q3955785, died under Decius, c. 249): this one was burned under Septimius Severus and the prefect Aquila (206-211); Q143558317 created for him (curator, 2027-01-01)."
       },
       "Septimius Severus": {
         "wikidata": "Q1442",

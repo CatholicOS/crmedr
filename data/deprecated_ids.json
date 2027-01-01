@@ -13730,7 +13730,10 @@
   "entry": 4,
   "deprecated": true,
   "attested_in": "martyrologium_romanum_1749",
-  "country": "EG"
+  "country": "EG",
+  "same_eulogy": [
+   "mr:0220-serapion-alexandriae"
+  ]
  },
  {
   "id": "mr:1114-venerandus",
