@@ -134,9 +134,6 @@ class NoMarkStopsBeforeParenNameTest(unittest.TestCase):
             self.assertEqual(stopped, [], edition)
 
 
-if __name__ == "__main__":
-    unittest.main()
-
 
 class NameTailTest(unittest.TestCase):
     """A religious name printed with the surname and no parenthesis ("Maríæ a Iesu López de Rivas"):
@@ -170,3 +167,7 @@ class NameTailTest(unittest.TestCase):
         span = (text.index("Nemina"), text.index(" de Nemau"))
         self.assertEqual(text[slice(*span)], "Nemina di Gesù Fictor")
         self.assertEqual(text[slice(*em.with_surname_after(text, span, ["Nemau"], []))], "Nemina di Gesù Fictor de Nemau")
+
+
+if __name__ == "__main__":
+    unittest.main()
