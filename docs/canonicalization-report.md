@@ -1884,8 +1884,14 @@ mr:1223-maria-margarita is renamed mr:1223-maria-margarita-d-youville: «Maria M
 **Paulina Visintainer.** mr:0709-paulina-a-corde-iesu-agonizante became mr:0709-paulina-visintainer: she is
 known as Paulina (Madre Paulina) Visintainer, not by the whole religious name nor by her secular name Amabile,
 so the slug takes the religious name with the surname, a form of its own beside the rule for consecrated
-persons. Her person keeps the religious name (…/paulina-a-corde-iesu-agonizante, Q289346), with «Paulina
-Visintainer» among its variants (curator, 2027-01-02).
+persons. Her person is curated with the whole name as printed, the surname after her secular name in
+parentheses («Paulínæ a Corde Iesu Agonizánte (Amábilis) Visintainer»), as d’Youville's is
+(`data/persons_curated.json`), so her marks and Latin label carry the surname and her person ID is
+…/paulina-a-corde-iesu-agonizante-visintainer (Q289346); «Amabilis Visintainer», «Paulina Visintainer» and
+«Paulina a Corde Iesu Agonizante» are its variants. The nine others printed the same way (religious name,
+secular name in parentheses, surname: «Pii de Pietrelcína (Francísci) Forgione») keep the religious name, the
+surname going with the secular name («Franciscus Forgione»), since none is known by the two together
+(curator, 2027-01-02).
 
 **1749 eulogies that shared a current slug (January 2027).** A 1630/1749 eulogy whose slug a current eulogy
 also carries, with nothing linking the two, was read against it (curator's decision, 2027-01-02). Different
