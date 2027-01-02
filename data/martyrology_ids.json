@@ -13332,6 +13332,11 @@
           "country": "TR"
         }
       ],
+      "date": {
+        "to": 1630,
+        "basis": "death",
+        "source": "edition"
+      },
       "edition_notes": {
         "martyrologium_romanum_2004_en_unofficial": "Translation error: \"In Pamphylia\" omits \"Perge\", the city named in the Latin. Translation error: \"Papirius\" where the Latin has \"Pápiæ\" (Papias)."
       },
@@ -21405,6 +21410,10 @@
           "country": "SY"
         }
       ],
+      "date": {
+        "to": 1630,
+        "source": "edition"
+      },
       "item": {
         "wikidata": "Q11767292",
         "kind": "group"
@@ -41461,6 +41470,11 @@
           "country": "BG"
         }
       ],
+      "date": {
+        "to": 1630,
+        "basis": "death",
+        "source": "edition"
+      },
       "same_eulogy": [
         "mr:0413-maximus-et-socii"
       ]
@@ -42005,6 +42019,11 @@
           "country": "TR"
         }
       ],
+      "date": {
+        "to": 1630,
+        "basis": "death",
+        "source": "edition"
+      },
       "same_eulogy": [
         "mr:0503-diodorus-et-rhodopianus"
       ]
@@ -134894,6 +134913,10 @@
           "country": "IQ"
         }
       ],
+      "date": {
+        "to": 1630,
+        "source": "edition"
+      },
       "same_eulogy": [
         "mr:0114-malachias-propheta"
       ]

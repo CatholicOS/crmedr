@@ -2207,6 +2207,11 @@
    "basis": "death",
    "source": "wikidata"
   },
+  "mr:0204-papias-et-socii": {
+   "to": 1630,
+   "basis": "death",
+   "source": "edition"
+  },
   "mr:0204-phileas-et-philoromus": {
    "from": 306,
    "to": 307,
@@ -3457,6 +3462,10 @@
    "year": 1936,
    "basis": "death",
    "source": "wikidata"
+  },
+  "mr:0228-marana-et-cyra": {
+   "to": 1630,
+   "source": "edition"
   },
   "mr:0228-presbyteri-diaconi-plurimi-alexandriae": {
    "from": 201,
@@ -6781,6 +6790,11 @@
    "basis": "death",
    "source": "wikidata"
   },
+  "mr:0428-maximus-et-socii": {
+   "to": 1630,
+   "basis": "death",
+   "source": "edition"
+  },
   "mr:0428-pamphilus-corfiniensis": {
    "year": 700,
    "basis": "deposition",
@@ -6857,6 +6871,11 @@
    "year": 1625,
    "basis": "death",
    "source": "wikidata"
+  },
+  "mr:0430-diodorus-et-rhodopianus": {
+   "to": 1630,
+   "basis": "death",
+   "source": "edition"
   },
   "mr:0430-donatus-eureae": {
    "year": 387,
@@ -22091,6 +22110,10 @@
    "year": 1916,
    "basis": "death",
    "source": "wikidata"
+  },
+  "mr:1218-malachias-propheta": {
+   "to": 1630,
+   "source": "edition"
   },
   "mr:1218-paulus-nguyen-van-my-et-petrus-truong-van": {
    "year": 1838,

@@ -24,7 +24,10 @@ Rules applied, in order:
 4. Cognomento epithets appended (petrus-chrysologus, albertus-magnus).
 5. Two named subjects: both joined (cosmas-et-damianus), the second by its full name
    (ioannes-fisher-et-thomas-more). Three or more, or explicit 'et sociorum' or other
-   companions (*et decem martyrum*): first-named + et-socii (paulus-miki-et-socii).
+   companions (*et decem martyrum*): first-named + et-socii (paulus-miki-et-socii). Exception (curator,
+   2027-01-02): the companions' names instead of -et-socii when -et-socii, even with its place, is
+   already another group's on another day: the second (and third) names as printed
+   (cyriacus-et-paulillus, faustus-dius-et-ammonius); see "Shared slugs across days".
 6. Marian titles: maria + invocation (maria-de-lourdes, maria-de-guadalupe).
 7. Christological/liturgical feasts: manual override slugs (see below).
 8. Anonymous groups: [number-]class-<place in the genitive>, "the martyrs *of* X"
@@ -1827,7 +1830,8 @@ rerun still overwrites curated values, so its output is diffed, not committed as
 A slug two different saints shared on different days gains a disambiguator, as rule 9
 does within a day: the place of death (or the see) in the locative/genitive, as the lead
 prints it, or an epithet where both died in the same place. A group of three or more keeps
-`-et-socii`, the place coming before it. The deprecated twins follow. The same saint on
+`-et-socii`, the place coming before it, unless another group of the same name and place has it: then
+the companions' names (rule 5's exception, 2027-01-02). The deprecated twins follow. The same saint on
 several days keeps one slug (the lint's same-subject rule); only the Faustus of Córdoba gains his city.
 Curator's decision, 2027-01-01. The two Faustus eulogies of Alexandria, first left alike as one Faustus,
 are two groups: mr:0908-faustus-et-socii became mr:0908-faustus-dius-et-ammonius (and its 1749 twin
