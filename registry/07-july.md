@@ -120,7 +120,7 @@
 | 9 | 6 | `mr:0709-melania-et-maria-anna-margarita-ab-angelis` | * | FR | dies_natalis |  | 2004 Latin: Error: "Melániæ et Maríæ Annæ Magdalénæ de Guilhermier" makes two martyrs of one: Melania is the religious name of Maria Anna Magdalena de Guilhermier. The eulogy commemorates two Ursulines, she and Maria Anna Margarita ab Angelis de Rocher. 2004 Italian: Translation error: "Melania Marianna, Maddalena de Guilhermier" divides one name in two: Melania is the religious name of Marianna Maddalena de Guilhermier. 2004 English: Translation error: "Mélanie and Mary Anne Magdalen de Guilhermier" makes two martyrs of one: Mélanie is the religious name of Mary Anne Magdalen de Guilhermier. |
 | 9 | 7 | `mr:0709-ioachim-he-kaizhi` |  | CN | dies_natalis |  | 2004 English: Translation error: "Qingyan" where the Latin has "Cœiiaménsi" (Guiyang). |
 | 9 | 8 | `mr:0709-gregorius-grassus-et-socii` |  | CN | dies_natalis |  |  |
-| 9 | 9 | `mr:0709-paulina-a-corde-iesu-agonizante` |  | BR | dies_natalis |  |  |
+| 9 | 9 | `mr:0709-paulina-visintainer` |  | BR | dies_natalis |  |  |
 | 9 | 10 | `mr:0709-fidel-chijnacki` | * | DE | dies_natalis |  |  |
 | 9 | 11 | `mr:0709-maria-petkovic` | * | IT | dies_natalis | Latin: absent; English: absent | 2004 Italian: Absent from the Latin editio altera 2004 print, whose July 9 ends at entry 10*. Bl. Marija Petković was beatified on 6 June 2003. |
 | 10 | 1 | `mr:0710-felix-et-philippus` |  | IT | dies_natalis |  |  |

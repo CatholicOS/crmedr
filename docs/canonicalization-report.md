@@ -1881,6 +1881,12 @@ mr:0709-maria-a-iesu-crucifixo (CEI only) is named by her secular name, as the r
 
 mr:1223-maria-margarita is renamed mr:1223-maria-margarita-d-youville: «Maria Margarita» alone names no one, and the print gives her surname after a particle with no parenthesis («Maríæ Margarítæ d’Youville»), kept in the slug as in mr:0222-aemilia-d-oultremont. Her person is curated with the whole name (`data/persons_curated.json`), so its ID is …/maria-margarita-d-youville. Curator's decision, 2027-01-01.
 
+**Paulina Visintainer.** mr:0709-paulina-a-corde-iesu-agonizante became mr:0709-paulina-visintainer: she is
+known as Paulina (Madre Paulina) Visintainer, not by the whole religious name nor by her secular name Amabile,
+so the slug takes the religious name with the surname, a form of its own beside the rule for consecrated
+persons. Her person keeps the religious name (…/paulina-a-corde-iesu-agonizante, Q289346), with «Paulina
+Visintainer» among its variants (curator, 2027-01-02).
+
 **1749 eulogies that shared a current slug (January 2027).** A 1630/1749 eulogy whose slug a current eulogy
 also carries, with nothing linking the two, was read against it (curator's decision, 2027-01-02). Different
 martyrs gain a slug of their own (the place, as `macedonius-nicomediae-et-socii`, or the companions' names where
