@@ -181,7 +181,9 @@ class RenamesAppliedTest(unittest.TestCase):
         "mr:1126-bonaventura": "mr:1126-leonardus-a-portu-mauritio",        # #25
         "mr:0220-eleutherius": "mr:0220-eleutherius-tornaci",               # #47
         "mr:0709-melania-et-maria-anna-magdalena-de-guilhermier":
-            "mr:0709-melania-et-maria-anna-margarita-ab-angelis",           # #77
+            "mr:0709-magdalena-de-guilhermier-et-margarita-de-rocher",      # #77, 2027-01-02
+        "mr:0709-melania-et-maria-anna-margarita-ab-angelis":
+            "mr:0709-magdalena-de-guilhermier-et-margarita-de-rocher",      # 2027-01-02
         "mr:0317-alexandria": "mr:0317-plurimi-martyres-alexandriae-sub-theodosio",  # #109
         "mr:0623-nicomedia": "mr:0623-plurimi-martyres-nicomediae",
     }
@@ -416,12 +418,12 @@ class OrangeUrsulinesJuly9Test(unittest.TestCase):
     def test_registry(self):
         root = Path(__file__).resolve().parent.parent
         old, new = ("mr:0709-melania-et-maria-anna-magdalena-de-guilhermier",
-                    "mr:0709-melania-et-maria-anna-margarita-ab-angelis")
+                    "mr:0709-magdalena-de-guilhermier-et-margarita-de-rocher")
         entries = {e["id"]: e for e in json.load(open(root / "data" / "martyrology_ids.json"))["entries"]}
         self.assertNotIn(old, entries)
         self.assertEqual(set(entries[new]["edition_notes"]), {r.EDITION_LA, r.EDITION_IT, r.EDITION_EN})
         la = json.load(open(root / "i18n" / "la.json"))
-        self.assertEqual(la[new], "Beatae Melania et Maria Anna Margarita ab Angelis")
+        self.assertEqual(la[new], "Beatae Melania de Guilhermier et Maria Anna Margarita ab Angelis de Rocher")
 
 
 class DeprecatedSameEulogy49Test(unittest.TestCase):
