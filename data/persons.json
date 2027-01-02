@@ -39955,29 +39955,29 @@
           "role": "mentioned"
         }
       ],
-      "mr:0908-faustus-et-socii": [
+      "mr:0908-faustus-dius-et-ammonius": [
         {
-          "id": "mr:0908-faustus-et-socii/faustus",
+          "id": "mr:0908-faustus-dius-et-ammonius/faustus",
           "name": "Faustus",
           "where": "text"
         },
         {
-          "id": "mr:0908-faustus-et-socii/dius",
+          "id": "mr:0908-faustus-dius-et-ammonius/dius",
           "name": "Dius",
           "where": "text"
         },
         {
-          "id": "mr:0908-faustus-et-socii/ammonius",
+          "id": "mr:0908-faustus-dius-et-ammonius/ammonius",
           "name": "Ammonius",
           "where": "text"
         },
         {
-          "id": "mr:0908-faustus-et-socii/petrus",
+          "id": "mr:0908-faustus-dius-et-ammonius/petrus",
           "name": "Petrus",
           "where": "text"
         },
         {
-          "id": "mr:0908-faustus-et-socii/diocletianus",
+          "id": "mr:0908-faustus-dius-et-ammonius/diocletianus",
           "name": "Diocletianus",
           "where": "text",
           "role": "mentioned"

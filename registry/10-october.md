@@ -295,7 +295,7 @@
 | 22 | 11 | `mr:1022-donatus-scotus` |  | IT | dies_natalis |  |  |
 | 23 | (1) | `mr:1023-ioannes-de-capestrano` |  | HU | dies_natalis | same as `mr:0328-ioannes-de-capistrano` |  |
 | 23 | 2 | `mr:1023-servandus-et-germanus` |  | ES | dies_natalis |  |  |
-| 23 | 3 | `mr:1023-ioannes-et-iacobus` |  | IR | dies_natalis |  |  |
+| 23 | 3 | `mr:1023-ioannes-et-iacobus` |  | IR | dies_natalis | same as `mr:1101-ioannes-et-iacobus` |  |
 | 23 | 4 | `mr:1023-theodoretus-antiochiae` |  | TR | dies_natalis |  | 2004 Italian: Translation error: "imperatore d’Oriente" (emperor of the East) where the Latin has "cómite Oriéntis" (Count of the East). |
 | 23 | 5 | `mr:1023-severinus-coloniae-agrippinae` |  | DE | commemoratio |  | 2004 Italian: Translation error: "san Severo" where the Latin has "sancti Severíni" (Saint Severinus). |
 | 23 | 6 | `mr:1023-severinus-boetius` | * | IT | commemoratio |  |  |

@@ -175,7 +175,7 @@
 | 14 | 5 | `mr:0614-aetherius-viennae` |  | FR | dies_natalis |  |  |
 | 14 | 6 | `mr:0614-methodius-constantinopoli` |  | TR | dies_natalis |  |  |
 | 14 | 7 | `mr:0614-anastasius-et-socii` |  | ES | dies_natalis |  |  |
-| 15 | 1 | `mr:0615-amos-propheta` |  | PS | commemoratio |  |  |
+| 15 | 1 | `mr:0615-amos-propheta` |  | PS | commemoratio | same as `mr:0331-amos-propheta` |  |
 | 15 | 2 | `mr:0615-hesychius-dorostori` |  | BG | dies_natalis |  |  |
 | 15 | 3 | `mr:0615-vitus-lucaniae` |  | IT | dies_natalis |  |  |
 | 15 | 4 | `mr:0615-abraham-arvernae` |  | FR | dies_natalis |  |  |
@@ -270,7 +270,7 @@
 | 23 | 9 | `mr:0623-iosephus-cafasso` |  | IT | dies_natalis |  |  |
 | 23 | 10 | `mr:0623-sanctina-cimatti` | * | IT | dies_natalis |  |  |
 | 24 | (1) | `mr:0624-ioannes-baptista` |  | PS | celebratio |  | 2004 English: Translation error: "was filled with the Holy Spirit" (of John) where the Latin has "matris, Spíritu Sancto replétæ" (his mother, filled with the Holy Spirit). |
-| 24 | 2 | `mr:0624-ioannes-et-festus` |  | IT | dies_natalis | same as `mr:0623-ioannes-romae` |  |
+| 24 | 2 | `mr:0624-ioannes-et-festus` |  | IT | dies_natalis | same as `mr:0623-ioannes-romae`; same as `mr:1221-ioannes-et-festus` |  |
 | 24 | 3 | `mr:0624-simplicius-augustoduni` |  | FR | dies_natalis |  |  |
 | 24 | 4 | `mr:0624-agoardus-et-agilbertus` |  | FR | dies_natalis |  | 2004 English: Translation error: "Aglibert" where the Latin has "Agilbérti" (Agilbert). |
 | 24 | 5 | `mr:0624-rumoldus-mechliniae` |  | BE | dies_natalis | same as `mr:0701-rumoldus-mechliniae` |  |
