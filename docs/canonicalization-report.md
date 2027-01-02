@@ -1875,6 +1875,65 @@ mr:0709-maria-a-iesu-crucifixo (CEI only) is named by her secular name, as the r
 
 mr:1223-maria-margarita is renamed mr:1223-maria-margarita-d-youville: «Maria Margarita» alone names no one, and the print gives her surname after a particle with no parenthesis («Maríæ Margarítæ d’Youville»), kept in the slug as in mr:0222-aemilia-d-oultremont. Her person is curated with the whole name (`data/persons_curated.json`), so its ID is …/maria-margarita-d-youville. Curator's decision, 2027-01-01.
 
+**1749 eulogies that shared a current slug (January 2027).** A 1630/1749 eulogy whose slug a current eulogy
+also carries, with nothing linking the two, was read against it (curator's decision, 2027-01-02). Different
+martyrs gain a slug of their own (the place, as `macedonius-nicomediae-et-socii`, or the companions' names where
+the place does not tell them apart, or the persecution); another commemoration of the same saint names the event,
+as `translatio-` and `inventio-` do:
+
+| Old ID | New ID | Why |
+|---|---|---|
+| mr:0209-alexander-et-socii | mr:0209-alexander-romae-et-socii | Rome: Alexander and 38 others |
+| mr:0227-alexander-et-socii | mr:0227-alexander-abundius-antigonus-et-fortunatus | Rome: Alexander, Abundius, Antigonus, Fortunatus |
+| mr:1022-alexander-et-socii | mr:1022-alexander-et-heraclius | Alexander bishop, Heraclius soldier and companions |
+| mr:0901-ammon-et-socii | mr:0901-ammon-heracleae-et-socii | Heraclea: the deacon Ammon and forty virgins under Licinius |
+| mr:0908-ammon-et-socii | mr:0908-ammon-theophilus-et-neoterius | Alexandria: Ammon, Theophilus, Neoterius and 22 others |
+| mr:0111-anastasius-et-socii | mr:0111-anastasius-soractis-et-socii | Suppentonia by Mount Soracte: the monk and companions |
+| mr:0511-anastasius-et-socii | mr:0511-anastasius-camerini-et-socii | Camerino under Decius |
+| mr:1011-anastasius-et-socii | mr:1011-anastasius-placidus-et-genesius | the priest Anastasius, Placidus, Genesius |
+| mr:0810-bassa-et-socii | mr:0810-bassa-paula-et-agathonica | Carthage: three virgins |
+| mr:0407-cyriacus-et-socii | mr:0407-cyriacus-nicomediae-et-socii | Nicomedia: Cyriacus and ten others |
+| mr:1219-cyriacus-et-socii | mr:1219-cyriacus-et-paulillus | Nicomedia again: Cyriacus, Paulillus, Secundus and others |
+| mr:0208-dionysius-et-socii | mr:0208-dionysius-aemilianus-et-sebastianus | Lesser Armenia |
+| mr:0128-leonides-et-socii | mr:0128-leonides-thebaidis-et-socii | the Thebaid under Diocletian |
+| mr:0801-leontius-et-socii | mr:0801-leontius-pergae-et-socii | Perge: Leontius, Attius, Alexander and six farmers |
+| mr:1224-lucianus-et-socii | mr:1224-lucianus-tripoli-et-socii | Tripoli in Phoenicia |
+| mr:0211-lucius-et-socii | mr:0211-lucius-hadrianopoli-et-socii | Adrianople: the bishop Lucius under Constantius |
+| mr:0218-lucius-et-socii | mr:0218-lucius-africae-et-socii | Africa: Lucius, Silvanus, Rutulus and others |
+| mr:0302-lucius-et-socii | mr:0302-lucius-absalon-et-lorgius | Caesarea in Cappadocia |
+| mr:1201-lucius-et-socii | mr:1201-lucius-rogatus-cassianus-et-candida | Rome |
+| mr:0106-martyres-africae | mr:0106-martyres-africae-sub-severo | burned at the stake under Severus; the current 1206 died under the Vandals |
+| mr:0218-maximus-et-socii | mr:0218-maximus-ostiae-et-socii | Ostia: Maximus, Claudius, Praepedigna and her sons |
+| mr:0511-maximus-et-socii | mr:0511-maximus-bassus-et-fabius | Rome, via Salaria |
+| mr:0915-maximus-et-socii | mr:0915-maximus-hadrianopoli-et-socii | Adrianople: Maximus, Theodore, Asclepiodotus |
+| mr:0104-priscus-et-socii | mr:0104-priscus-romae-et-socii | Rome under Julian: Priscus, Priscillian, Benedicta |
+| mr:1001-priscus-et-socii | mr:1001-priscus-tomis-et-socii | Tomis: Priscus, Crescens, Evagrius |
+| mr:0214-proculus-et-socii | mr:0214-proculus-interamnae-et-socii | Terni, at St Valentine's tomb |
+| mr:1115-secundus-et-socii | mr:1115-secundus-fidentianus-et-varicus | Africa |
+| mr:0826-simplicius-et-socii | mr:0826-simplicius-constantius-et-victorianus | the Marsi: a father and two sons |
+| mr:0904-theodorus-et-socii | mr:0904-theodorus-oceanus-ammianus-et-iulianus | under Maximian |
+| mr:0920-theodorus-et-socii | mr:0920-theodorus-et-philippa | Perge: Theodore and his mother Philippa |
+| mr:0331-theodulus-et-socii | mr:0331-theodulus-africae-et-socii | Africa: Theodulus, Anesius, Felix, Cornelia |
+| mr:0420-victor-et-socii | mr:0420-victor-nicomediae-et-socii | Nicomedia: converted by St George's passion |
+| mr:0724-victor-et-socii | mr:0724-victor-emeritae-et-socii | Merida: the soldier and his brothers |
+| mr:1017-victor-et-socii | mr:1017-victor-alexander-et-marianus | the three |
+| mr:0122-vincentius-et-socii | mr:0122-vincentius-ebroduni-et-socii | Embrun: Vincent, Orontius, Victor |
+| mr:0624-faustus-et-socii | mr:0624-faustus-romae-et-socii | Rome: Faustus and 23 others |
+| mr:0906-faustus-et-socii | mr:0906-faustus-et-macarius | Alexandria under Decius: Faustus, Macarius and ten |
+| mr:0614-basilius-magnus | mr:0614-ordinatio-basilii-magni | his episcopal ordination; his natalis is 1 January |
+| mr:0118-cathedra-petri-apostoli | mr:0118-cathedra-petri-romae | the Chair at Rome; 2004 keeps one Chair, 22 February |
+| mr:0506-ioannes-apostolus-et-evangelista | mr:0506-ioannes-ante-portam-latinam | St John before the Latin Gate |
+| mr:0510-nazarius-et-celsus | mr:0510-inventio-nazarii-et-celsi | the finding of the bodies by Ambrose |
+
+The same eulogy moved to another day is linked as `same_eulogy` in `data/deprecated_ids.json` and keeps its slug:
+agabus-propheta 0213→0408, amos-propheta 0331→0615, ezechiel-propheta 0410→0723, malachias-propheta 0114→1218,
+diodorus-et-rhodopianus 0503→0430, felix-et-fortunatus 0611→0514, ioannes-et-iacobus 1101→1023,
+iulianus-et-basilissa 0109→0106, liberatus-et-socii 0817→0702, marana-et-cyra 0803→0228, papias-et-socii 0226→0204,
+quadratus-athenarum 0526→0921, victorinus-et-socii 0225→0131, maximus-et-socii 0413→0428 (Dorostorum),
+faustus-et-socii 1126→0908 (Faustus, Dius and Ammonius under Diocletian), and, as probable, ioannes-et-festus
+1221→0624 (1749 «In Tuscia», 2004 Rome). mr:0509-gregorius-nazianzenus keeps its link to the 2 January memorial.
+mr:0908-faustus-et-socii and mr:1003-faustus-et-socii keep one slug, as decided on 2027-01-01.
+
 **Martyrs of Alexandria, by their persecution.** Several martyrs and groups of Alexandria shared a slug though they are
 different subjects; as all died at Alexandria, the disambiguator names the persecution as the lead prints it
 (curator's decision, 2027-01-01):

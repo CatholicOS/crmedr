@@ -186,7 +186,7 @@
 | 17 | 9 | `mr:1217-iosephus-manyanet-y-vives` |  | ES | dies_natalis |  |  |
 | 17 | 10 | `mr:1217-mathildis-a-sacro-corde` | * | ES | dies_natalis |  |  |
 | 17 | 11 | `mr:1217-henricus-cormier` | * | IT | dies_natalis |  |  |
-| 18 | 1 | `mr:1218-malachias-propheta` |  | IQ | commemoratio |  |  |
+| 18 | 1 | `mr:1218-malachias-propheta` |  | IQ | commemoratio | same as `mr:0114-malachias-propheta` |  |
 | 18 | 2 | `mr:1218-namphamo-et-socii` |  | TN | commemoratio |  |  |
 | 18 | 3 | `mr:1218-gatianus-turonum` |  | FR | dies_natalis |  | The site of the Christian cemetery at Tours where Gatian was buried is not identified. 1914 English: Misprints: 'Gratian' for Gatianus and 'Fabrian' for Fabianus. |
 | 18 | 4 | `mr:1218-flannanus-laoniae` | * | IE | dies_natalis |  |  |

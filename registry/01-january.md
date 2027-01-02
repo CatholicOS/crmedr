@@ -22,7 +22,7 @@
 | 1 | 16 | `mr:0101-valentinus-paquay` | * | BE | dies_natalis |  | 2004 Italian: Translation error: "vicino a Tongeren" where the Latin has "prope Traiéctum Mosæ" (near Maastricht). |
 | 1 | 17 | `mr:0101-sigismundus-gorazdowski` | * | UA | dies_natalis |  | Zygmunt Gorazdowski, blessed in the 2004 editions, was canonized on 23 October 2005. |
 | 1 | 18 | `mr:0101-marianus-konopinski` | * | DE | dies_natalis |  |  |
-| 2 | (1) | `mr:0102-basilius-magnus-et-gregorius-nazianzenus` |  | TR | celebratio | same as `mr:0509-gregorius-nazianzenus`; same as `mr:0614-basilius-magnus` |  |
+| 2 | (1) | `mr:0102-basilius-magnus-et-gregorius-nazianzenus` |  | TR | celebratio | same as `mr:0509-gregorius-nazianzenus`; same as `mr:0614-ordinatio-basilii-magni` |  |
 | 2 | 2 | `mr:0102-telesphorus-papa` |  | IT | depositio | same as `mr:0105-telesphorus-papa` | 2004 Italian: Translation error: "dopo l’Apostolo" where the Latin has "ab Apóstolis" (from the Apostles). |
 | 2 | 3 | `mr:0102-argeus-et-socii` |  | IT | dies_natalis |  |  |
 | 2 | 4 | `mr:0102-theodorus-massiliae` | * | FR | dies_natalis |  | 2004 English: Translation error: "the province of France" where the Latin "in Província Gálliæ" names Provence. |
@@ -74,7 +74,7 @@
 | 5 | 13 | `mr:0105-petrus-bonilli` | * | IT | dies_natalis |  |  |
 | 5 | 14 | `mr:0105-genovefa-torres-morales` |  | ES | dies_natalis |  |  |
 | 6 | (1) | `mr:0106-epiphania-domini` |  | PS | celebratio |  |  |
-| 6 | 2 | `mr:0106-iulianus-et-basilissa` |  | EG | dies_natalis |  |  |
+| 6 | 2 | `mr:0106-iulianus-et-basilissa` |  | EG | dies_natalis | same as `mr:0109-iulianus-et-basilissa` |  |
 | 6 | 3 | `mr:0106-felix-nannetum` | * | FR | dies_natalis |  | 2004 English: Translation error: "rebuilt the cathedral church" where the Latin has "ecclésiam cathedrálem ædificávit" (built). |
 | 6 | 4 | `mr:0106-macarius-herbipolis` | * | DE | dies_natalis |  |  |
 | 6 | 5 | `mr:0106-raymundus-de-penyafort` |  | ES | dies_natalis | same as `mr:0123-raymundus-de-penafort` |  |
@@ -385,7 +385,7 @@
 | 30 | 17 | `mr:0130-carmela-garcia-moyon` | * | ES | dies_natalis |  | 2004 English: Translation error: omits "violáta": she was violated before being burned alive. |
 | 30 | 18 | `mr:0130-sigismundus-pisarski` | * | PL | dies_natalis |  |  |
 | 31 | (1) | `mr:0131-ioannes-bosco` |  | IT | dies_natalis |  |  |
-| 31 | 2 | `mr:0131-victorinus-et-socii` |  | GR | dies_natalis |  |  |
+| 31 | 2 | `mr:0131-victorinus-et-socii` |  | GR | dies_natalis | same as `mr:0225-victorinus-et-socii` |  |
 | 31 | 3 | `mr:0131-metranus-alexandriae` |  | EG | commemoratio |  |  |
 | 31 | 4 | `mr:0131-cyrus-et-ioannes` |  | EG | dies_natalis |  |  |
 | 31 | 5 | `mr:0131-geminianus-mutinae` |  | IT | dies_natalis |  |  |

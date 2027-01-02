@@ -52,7 +52,7 @@
 | 3 | 14 | `mr:0203-maria-anna-rivier` | * | FR | dies_natalis |  | Marie Rivier, blessed in the 2004 editions, was canonized on 15 May 2022. |
 | 3 | 15 | `mr:0203-maria-helena-stollenwerk` | * | NL | dies_natalis |  |  |
 | 4 | 1 | `mr:0204-eutychius-romae` |  | IT | dies_natalis |  | 2004 English: Translation error: "Eutychii" where the Latin genitive "Eutýchii" means Eutychius. |
-| 4 | 2 | `mr:0204-papias-et-socii` |  | TR | dies_natalis |  | 2004 English: Translation error: "In Pamphylia" omits "Perge", the city named in the Latin. Translation error: "Papirius" where the Latin has "Pápiæ" (Papias). |
+| 4 | 2 | `mr:0204-papias-et-socii` |  | TR | dies_natalis | same as `mr:0226-papias-et-socii` | 2004 English: Translation error: "In Pamphylia" omits "Perge", the city named in the Latin. Translation error: "Papirius" where the Latin has "Pápiæ" (Papias). |
 | 4 | 3 | `mr:0204-phileas-et-philoromus` |  | EG | dies_natalis |  | 2004 English: Translation error: "Philere" where the Latin has "Philéæ" (Phileas). |
 | 4 | 4 | `mr:0204-isidorus-pelusii` |  | EG | dies_natalis |  |  |
 | 4 | 5 | `mr:0204-aventinus-castelloduni` | * | FR | dies_natalis |  |  |
@@ -319,7 +319,7 @@
 | 27 | 13 | `mr:0227-carolina-brader` | * | CO | dies_natalis |  |  |
 | 28 | 1 | `mr:0228-presbyteri-diaconi-plurimi-alexandriae` |  | EG | commemoratio |  |  |
 | 28 | 2 | `mr:0228-romanus-lugdunensis` |  | FR | depositio |  |  |
-| 28 | 3 | `mr:0228-marana-et-cyra` |  | SY | commemoratio |  | 2004 English: Translation error: the rubric "(To be omitted in a leap year)" is run into the eulogy; it is not part of the Latin text. |
+| 28 | 3 | `mr:0228-marana-et-cyra` |  | SY | commemoratio | same as `mr:0803-marana-et-cyra` | 2004 English: Translation error: the rubric "(To be omitted in a leap year)" is run into the eulogy; it is not part of the Latin text. |
 | 28 | 8 | `mr:0228-daniel-brottier` | * | FR | dies_natalis |  |  |
 | 28 | 9 | `mr:0228-timotheus-trojanowski` | * | PL | dies_natalis |  |  |
 | 29 | 1 | `mr:0229-hilarius-papa` |  | IT | depositio | same as `mr:0228-hilarus-papa` | also printed at 2/28 entry 4 |

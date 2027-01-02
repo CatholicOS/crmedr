@@ -20,7 +20,7 @@
 | 1 | 14 | `mr:0701-iustinus-orona-et-atilanus-cruz` |  | MX | dies_natalis |  |  |
 | 1 | 15 | `mr:0701-ioannes-nepomucenus-chrzan` | * | DE | dies_natalis |  |  |
 | 2 | 1 | `mr:0702-processus-et-martinianus` |  | IT | dies_natalis |  |  |
-| 2 | 2 | `mr:0702-liberatus-et-socii` |  | TN | commemoratio |  |  |
+| 2 | 2 | `mr:0702-liberatus-et-socii` |  | TN | commemoratio | same as `mr:0817-liberatus-et-socii` |  |
 | 2 | 3 | `mr:0702-monegundis-turonum` |  | FR | dies_natalis |  |  |
 | 2 | 4 | `mr:0702-swithinus-vintoniae` |  | GB | dies_natalis |  |  |
 | 2 | 5 | `mr:0702-lidanus-setiae` | * | IT | dies_natalis |  | 2004 English: Translation error: "Settimo" where the Latin has "Sétiæ" (Sezze). |
@@ -320,7 +320,7 @@
 | 22 | 14 | `mr:0722-anna-wang-et-socii` |  | CN | dies_natalis |  |  |
 | 22 | 15 | `mr:0722-maria-wang-lizhi` |  | CN | dies_natalis |  |  |
 | 23 | (1) | `mr:0723-birgitta-romae` |  | SE | dies_natalis | same as `mr:1008-birgitta-romae` | 2004 English: Translation error: "the Mystical Church" where the Latin "mýstice reformándis" speaks of reforming the Church mystically. |
-| 23 | 2 | `mr:0723-ezechiel-propheta` |  | PS | commemoratio |  |  |
+| 23 | 2 | `mr:0723-ezechiel-propheta` |  | PS | commemoratio | same as `mr:0410-ezechiel-propheta` |  |
 | 23 | 3 | `mr:0723-apollinaris-ravennae` |  | IT | commemoratio |  |  |
 | 23 | 4 | `mr:0723-severus-bizyae` |  | TR | dies_natalis |  | 2004 English: Translation error: "Bizerte in Tunisia" where the Latin has "Bízyæ in Thrácia" (Vize in Thrace). Translation error: "having won the palm of martyrdom" where the Latin has "mártyrum palmas æmulátus" (emulating the martyrs' palms). |
 | 23 | 5 | `mr:0723-ioannes-cassianus` | * | FR | dies_natalis |  |  |

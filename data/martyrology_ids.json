@@ -616,7 +616,7 @@
       "unnumbered": true,
       "same_eulogy": [
         "mr:0509-gregorius-nazianzenus",
-        "mr:0614-basilius-magnus"
+        "mr:0614-ordinatio-basilii-magni"
       ]
     },
     {
@@ -2179,7 +2179,10 @@
       "item": {
         "wikidata": "Q520982",
         "kind": "group"
-      }
+      },
+      "same_eulogy": [
+        "mr:0109-iulianus-et-basilissa"
+      ]
     },
     {
       "id": "mr:0106-felix-nannetum",
@@ -11467,7 +11470,10 @@
       "item": {
         "wikidata": "Q133445535",
         "kind": "group"
-      }
+      },
+      "same_eulogy": [
+        "mr:0225-victorinus-et-socii"
+      ]
     },
     {
       "id": "mr:0131-metranus-alexandriae",
@@ -13328,7 +13334,10 @@
       ],
       "edition_notes": {
         "martyrologium_romanum_2004_en_unofficial": "Translation error: \"In Pamphylia\" omits \"Perge\", the city named in the Latin. Translation error: \"Papirius\" where the Latin has \"Pápiæ\" (Papias)."
-      }
+      },
+      "same_eulogy": [
+        "mr:0226-papias-et-socii"
+      ]
     },
     {
       "id": "mr:0204-phileas-et-philoromus",
@@ -21402,7 +21411,10 @@
       },
       "edition_notes": {
         "martyrologium_romanum_2004_en_unofficial": "Translation error: the rubric \"(To be omitted in a leap year)\" is run into the eulogy; it is not part of the Latin text."
-      }
+      },
+      "same_eulogy": [
+        "mr:0803-marana-et-cyra"
+      ]
     },
     {
       "id": "mr:0228-daniel-brottier",
@@ -34041,7 +34053,10 @@
         "from": 1,
         "to": 100,
         "source": "wikidata"
-      }
+      },
+      "same_eulogy": [
+        "mr:0213-agabus-propheta"
+      ]
     },
     {
       "id": "mr:0408-herodion-et-socii",
@@ -41445,6 +41460,9 @@
           "label": "Silistra",
           "country": "BG"
         }
+      ],
+      "same_eulogy": [
+        "mr:0413-maximus-et-socii"
       ]
     },
     {
@@ -41986,6 +42004,9 @@
           "label": "Aphrodisias",
           "country": "TR"
         }
+      ],
+      "same_eulogy": [
+        "mr:0503-diodorus-et-rhodopianus"
       ]
     },
     {
@@ -47652,7 +47673,10 @@
       "item": {
         "wikidata": "Q3742241",
         "kind": "group"
-      }
+      },
+      "same_eulogy": [
+        "mr:0611-felix-et-fortunatus"
+      ]
     },
     {
       "id": "mr:0514-iusta-et-heredina",
@@ -59865,7 +59889,10 @@
       "date": {
         "year": -740,
         "source": "wikidata"
-      }
+      },
+      "same_eulogy": [
+        "mr:0331-amos-propheta"
+      ]
     },
     {
       "id": "mr:0615-hesychius-dorostori",
@@ -62846,7 +62873,8 @@
         "source": "edition"
       },
       "same_eulogy": [
-        "mr:0623-ioannes-romae"
+        "mr:0623-ioannes-romae",
+        "mr:1221-ioannes-et-festus"
       ]
     },
     {
@@ -65722,7 +65750,10 @@
       "item": {
         "wikidata": "Q85977003",
         "kind": "group"
-      }
+      },
+      "same_eulogy": [
+        "mr:0817-liberatus-et-socii"
+      ]
     },
     {
       "id": "mr:0702-monegundis-turonum",
@@ -74783,7 +74814,10 @@
       "date": {
         "year": -571,
         "source": "wikidata"
-      }
+      },
+      "same_eulogy": [
+        "mr:0410-ezechiel-propheta"
+      ]
     },
     {
       "id": "mr:0723-apollinaris-ravennae",
@@ -96107,7 +96141,10 @@
         "year": 311,
         "basis": "death",
         "source": "wikidata"
-      }
+      },
+      "same_eulogy": [
+        "mr:1126-faustus-et-socii"
+      ]
     },
     {
       "id": "mr:0908-isaac-armeniae",
@@ -101400,7 +101437,10 @@
         "from": 120,
         "to": 129,
         "source": "wikidata"
-      }
+      },
+      "same_eulogy": [
+        "mr:0526-quadratus-athenarum"
+      ]
     },
     {
       "id": "mr:0921-pamphilus-romae",
@@ -114520,7 +114560,10 @@
         "circa": true,
         "basis": "death",
         "source": "estimate"
-      }
+      },
+      "same_eulogy": [
+        "mr:1101-ioannes-et-iacobus"
+      ]
     },
     {
       "id": "mr:1023-theodoretus-antiochiae",
@@ -134850,6 +134893,9 @@
           "label": "Babylon",
           "country": "IQ"
         }
+      ],
+      "same_eulogy": [
+        "mr:0114-malachias-propheta"
       ]
     },
     {
@@ -138563,7 +138609,7 @@
       "country": "GR"
     },
     {
-      "id": "mr:0104-priscus-et-socii",
+      "id": "mr:0104-priscus-romae-et-socii",
       "month": 1,
       "day": 4,
       "entry": 3,
@@ -138662,7 +138708,7 @@
       ]
     },
     {
-      "id": "mr:0106-martyres-africae",
+      "id": "mr:0106-martyres-africae-sub-severo",
       "month": 1,
       "day": 6,
       "entry": 4,
@@ -138780,7 +138826,10 @@
       "entry": 1,
       "deprecated": true,
       "attested_in": "martyrologium_romanum_1749",
-      "country": "TR"
+      "country": "TR",
+      "same_eulogy": [
+        "mr:0106-iulianus-et-basilissa"
+      ]
     },
     {
       "id": "mr:0109-epictetus-et-socii",
@@ -138849,7 +138898,7 @@
       "country": "IT"
     },
     {
-      "id": "mr:0111-anastasius-et-socii",
+      "id": "mr:0111-anastasius-soractis-et-socii",
       "month": 1,
       "day": 11,
       "entry": 9,
@@ -139038,7 +139087,10 @@
       "entry": 3,
       "deprecated": true,
       "attested_in": "martyrologium_romanum_1749",
-      "country": "IL"
+      "country": "IL",
+      "same_eulogy": [
+        "mr:1218-malachias-propheta"
+      ]
     },
     {
       "id": "mr:0114-triginta-octo-monachi-montis-sina",
@@ -139193,7 +139245,7 @@
       "country": "TR"
     },
     {
-      "id": "mr:0118-cathedra-petri-apostoli",
+      "id": "mr:0118-cathedra-petri-romae",
       "month": 1,
       "day": 18,
       "entry": 1,
@@ -139274,7 +139326,7 @@
       ]
     },
     {
-      "id": "mr:0122-vincentius-et-socii",
+      "id": "mr:0122-vincentius-ebroduni-et-socii",
       "month": 1,
       "day": 22,
       "entry": 3,
@@ -139539,7 +139591,7 @@
       ]
     },
     {
-      "id": "mr:0128-leonides-et-socii",
+      "id": "mr:0128-leonides-thebaidis-et-socii",
       "month": 1,
       "day": 28,
       "entry": 7,
@@ -139937,7 +139989,7 @@
       "country": "IT"
     },
     {
-      "id": "mr:0208-dionysius-et-socii",
+      "id": "mr:0208-dionysius-aemilianus-et-sebastianus",
       "month": 2,
       "day": 8,
       "entry": 4,
@@ -139982,7 +140034,7 @@
       "country": "TR"
     },
     {
-      "id": "mr:0209-alexander-et-socii",
+      "id": "mr:0209-alexander-romae-et-socii",
       "month": 2,
       "day": 9,
       "entry": 3,
@@ -140009,7 +140061,7 @@
       "country": "IT"
     },
     {
-      "id": "mr:0211-lucius-et-socii",
+      "id": "mr:0211-lucius-hadrianopoli-et-socii",
       "month": 2,
       "day": 11,
       "entry": 2,
@@ -140141,7 +140193,10 @@
       "entry": 1,
       "deprecated": true,
       "attested_in": "martyrologium_romanum_1749",
-      "country": "TR"
+      "country": "TR",
+      "same_eulogy": [
+        "mr:0408-agabus-propheta"
+      ]
     },
     {
       "id": "mr:0213-polyeuctus",
@@ -140217,7 +140272,7 @@
       "note": "The 2004 edition has a single Valentine (on the via Flaminia), generally identified with the bishop of Terni; the 1749 and 1914 editions print both eulogies on this day."
     },
     {
-      "id": "mr:0214-proculus-et-socii",
+      "id": "mr:0214-proculus-interamnae-et-socii",
       "month": 2,
       "day": 14,
       "entry": 6,
@@ -140388,7 +140443,7 @@
       ]
     },
     {
-      "id": "mr:0218-maximus-et-socii",
+      "id": "mr:0218-maximus-ostiae-et-socii",
       "month": 2,
       "day": 18,
       "entry": 2,
@@ -140397,7 +140452,7 @@
       "country": "IT"
     },
     {
-      "id": "mr:0218-lucius-et-socii",
+      "id": "mr:0218-lucius-africae-et-socii",
       "month": 2,
       "day": 18,
       "entry": 3,
@@ -140753,7 +140808,10 @@
       "entry": 1,
       "deprecated": true,
       "attested_in": "martyrologium_romanum_1749",
-      "country": "EG"
+      "country": "EG",
+      "same_eulogy": [
+        "mr:0131-victorinus-et-socii"
+      ]
     },
     {
       "id": "mr:0225-donatus-et-socii",
@@ -140807,7 +140865,10 @@
       "entry": 2,
       "deprecated": true,
       "attested_in": "martyrologium_romanum_1749",
-      "country": "TR"
+      "country": "TR",
+      "same_eulogy": [
+        "mr:0204-papias-et-socii"
+      ]
     },
     {
       "id": "mr:0226-fortunatus-et-socii",
@@ -140819,7 +140880,7 @@
       "country": null
     },
     {
-      "id": "mr:0227-alexander-et-socii",
+      "id": "mr:0227-alexander-abundius-antigonus-et-fortunatus",
       "month": 2,
       "day": 27,
       "entry": 2,
@@ -140942,7 +141003,7 @@
       "country": "IT"
     },
     {
-      "id": "mr:0302-lucius-et-socii",
+      "id": "mr:0302-lucius-absalon-et-lorgius",
       "month": 3,
       "day": 2,
       "entry": 3,
@@ -142082,10 +142143,13 @@
       "entry": 1,
       "deprecated": true,
       "attested_in": "martyrologium_romanum_1749",
-      "country": "PS"
+      "country": "PS",
+      "same_eulogy": [
+        "mr:0615-amos-propheta"
+      ]
     },
     {
-      "id": "mr:0331-theodulus-et-socii",
+      "id": "mr:0331-theodulus-africae-et-socii",
       "month": 3,
       "day": 31,
       "entry": 2,
@@ -142313,7 +142377,7 @@
       ]
     },
     {
-      "id": "mr:0407-cyriacus-et-socii",
+      "id": "mr:0407-cyriacus-nicomediae-et-socii",
       "month": 4,
       "day": 7,
       "entry": 6,
@@ -142475,7 +142539,10 @@
       "entry": 1,
       "deprecated": true,
       "attested_in": "martyrologium_romanum_1749",
-      "country": "IQ"
+      "country": "IQ",
+      "same_eulogy": [
+        "mr:0723-ezechiel-propheta"
+      ]
     },
     {
       "id": "mr:0410-martyres-romae",
@@ -142535,7 +142602,10 @@
       "entry": 4,
       "deprecated": true,
       "attested_in": "martyrologium_romanum_1749",
-      "country": "BG"
+      "country": "BG",
+      "same_eulogy": [
+        "mr:0428-maximus-et-socii"
+      ]
     },
     {
       "id": "mr:0414-iustinus-romae",
@@ -142802,7 +142872,7 @@
       "country": "FR"
     },
     {
-      "id": "mr:0420-victor-et-socii",
+      "id": "mr:0420-victor-nicomediae-et-socii",
       "month": 4,
       "day": 20,
       "entry": 2,
@@ -143322,7 +143392,10 @@
       "entry": 7,
       "deprecated": true,
       "attested_in": "martyrologium_romanum_1749",
-      "country": "TR"
+      "country": "TR",
+      "same_eulogy": [
+        "mr:0430-diodorus-et-rhodopianus"
+      ]
     },
     {
       "id": "mr:0504-monica-ostiae",
@@ -143503,7 +143576,7 @@
       "country": "ES"
     },
     {
-      "id": "mr:0506-ioannes-apostolus-et-evangelista",
+      "id": "mr:0506-ioannes-ante-portam-latinam",
       "month": 5,
       "day": 6,
       "entry": 1,
@@ -143767,7 +143840,7 @@
       ]
     },
     {
-      "id": "mr:0510-nazarius-et-celsus",
+      "id": "mr:0510-inventio-nazarii-et-celsi",
       "month": 5,
       "day": 10,
       "entry": 10,
@@ -143798,7 +143871,7 @@
       "country": "IT"
     },
     {
-      "id": "mr:0511-anastasius-et-socii",
+      "id": "mr:0511-anastasius-camerini-et-socii",
       "month": 5,
       "day": 11,
       "entry": 6,
@@ -143807,7 +143880,7 @@
       "country": "IT"
     },
     {
-      "id": "mr:0511-maximus-et-socii",
+      "id": "mr:0511-maximus-bassus-et-fabius",
       "month": 5,
       "day": 11,
       "entry": 4,
@@ -144455,7 +144528,10 @@
       "entry": 4,
       "deprecated": true,
       "attested_in": "martyrologium_romanum_1749",
-      "country": "GR"
+      "country": "GR",
+      "same_eulogy": [
+        "mr:0921-quadratus-athenarum"
+      ]
     },
     {
       "id": "mr:0526-zacharias",
@@ -145148,7 +145224,10 @@
       "entry": 3,
       "deprecated": true,
       "attested_in": "martyrologium_romanum_1749",
-      "country": "IT"
+      "country": "IT",
+      "same_eulogy": [
+        "mr:0514-felix-et-fortunatus"
+      ]
     },
     {
       "id": "mr:0611-translatio-gregorii-nazianzeni",
@@ -145217,7 +145296,7 @@
       "country": null
     },
     {
-      "id": "mr:0614-basilius-magnus",
+      "id": "mr:0614-ordinatio-basilii-magni",
       "month": 6,
       "day": 14,
       "entry": 1,
@@ -145631,7 +145710,7 @@
       ]
     },
     {
-      "id": "mr:0624-faustus-et-socii",
+      "id": "mr:0624-faustus-romae-et-socii",
       "month": 6,
       "day": 24,
       "entry": 3,
@@ -146953,7 +147032,7 @@
       "country": "FR"
     },
     {
-      "id": "mr:0724-victor-et-socii",
+      "id": "mr:0724-victor-emeritae-et-socii",
       "month": 7,
       "day": 24,
       "entry": 5,
@@ -147202,7 +147281,7 @@
       "country": "JO"
     },
     {
-      "id": "mr:0801-leontius-et-socii",
+      "id": "mr:0801-leontius-pergae-et-socii",
       "month": 8,
       "day": 1,
       "entry": 8,
@@ -147304,7 +147383,10 @@
       "entry": 8,
       "deprecated": true,
       "attested_in": "martyrologium_romanum_1914_en_unofficial",
-      "country": "SY"
+      "country": "SY",
+      "same_eulogy": [
+        "mr:0228-marana-et-cyra"
+      ]
     },
     {
       "id": "mr:0804-perpetua",
@@ -147568,7 +147650,7 @@
       "country": "IT"
     },
     {
-      "id": "mr:0810-bassa-et-socii",
+      "id": "mr:0810-bassa-paula-et-agathonica",
       "month": 8,
       "day": 10,
       "entry": 6,
@@ -147853,7 +147935,10 @@
       "entry": 3,
       "deprecated": true,
       "attested_in": "martyrologium_romanum_1749",
-      "country": "TN"
+      "country": "TN",
+      "same_eulogy": [
+        "mr:0702-liberatus-et-socii"
+      ]
     },
     {
       "id": "mr:0817-paulus-et-iuliana",
@@ -148433,7 +148518,7 @@
       "country": "IT"
     },
     {
-      "id": "mr:0826-simplicius-et-socii",
+      "id": "mr:0826-simplicius-constantius-et-victorianus",
       "month": 8,
       "day": 26,
       "entry": 6,
@@ -148733,7 +148818,7 @@
       "country": "IL"
     },
     {
-      "id": "mr:0901-ammon-et-socii",
+      "id": "mr:0901-ammon-heracleae-et-socii",
       "month": 9,
       "day": 1,
       "entry": 7,
@@ -148896,7 +148981,7 @@
       "country": null
     },
     {
-      "id": "mr:0904-theodorus-et-socii",
+      "id": "mr:0904-theodorus-oceanus-ammianus-et-iulianus",
       "month": 9,
       "day": 4,
       "entry": 8,
@@ -149005,7 +149090,7 @@
       "note": "The 2004 edition reduces the eulogy to Quintus alone (mr:0905-quintus-capuae)."
     },
     {
-      "id": "mr:0906-faustus-et-socii",
+      "id": "mr:0906-faustus-et-macarius",
       "month": 9,
       "day": 6,
       "entry": 4,
@@ -149089,7 +149174,7 @@
       "country": "FR"
     },
     {
-      "id": "mr:0908-ammon-et-socii",
+      "id": "mr:0908-ammon-theophilus-et-neoterius",
       "month": 9,
       "day": 8,
       "entry": 4,
@@ -149392,7 +149477,7 @@
       }
     },
     {
-      "id": "mr:0915-maximus-et-socii",
+      "id": "mr:0915-maximus-hadrianopoli-et-socii",
       "month": 9,
       "day": 15,
       "entry": 6,
@@ -149635,7 +149720,7 @@
       "country": null
     },
     {
-      "id": "mr:0920-theodorus-et-socii",
+      "id": "mr:0920-theodorus-et-philippa",
       "month": 9,
       "day": 20,
       "entry": 6,
@@ -150161,7 +150246,7 @@
       "country": "IT"
     },
     {
-      "id": "mr:1001-priscus-et-socii",
+      "id": "mr:1001-priscus-tomis-et-socii",
       "month": 10,
       "day": 1,
       "entry": 3,
@@ -150596,7 +150681,7 @@
       "country": "IT"
     },
     {
-      "id": "mr:1011-anastasius-et-socii",
+      "id": "mr:1011-anastasius-placidus-et-genesius",
       "month": 10,
       "day": 11,
       "entry": 5,
@@ -150914,7 +150999,7 @@
       ]
     },
     {
-      "id": "mr:1017-victor-et-socii",
+      "id": "mr:1017-victor-alexander-et-marianus",
       "month": 10,
       "day": 17,
       "entry": 3,
@@ -151103,7 +151188,7 @@
       "country": "IL"
     },
     {
-      "id": "mr:1022-alexander-et-socii",
+      "id": "mr:1022-alexander-et-heraclius",
       "month": 10,
       "day": 22,
       "entry": 4,
@@ -151566,7 +151651,10 @@
       "entry": 2,
       "deprecated": true,
       "attested_in": "martyrologium_romanum_1749",
-      "country": "IR"
+      "country": "IR",
+      "same_eulogy": [
+        "mr:1023-ioannes-et-iacobus"
+      ]
     },
     {
       "id": "mr:1101-maria",
@@ -152196,7 +152284,7 @@
       ]
     },
     {
-      "id": "mr:1115-secundus-et-socii",
+      "id": "mr:1115-secundus-fidentianus-et-varicus",
       "month": 11,
       "day": 15,
       "entry": 6,
@@ -152610,7 +152698,10 @@
       "entry": 3,
       "deprecated": true,
       "attested_in": "martyrologium_romanum_1749",
-      "country": "EG"
+      "country": "EG",
+      "same_eulogy": [
+        "mr:0908-faustus-et-socii"
+      ]
     },
     {
       "id": "mr:1126-amator",
@@ -152814,7 +152905,7 @@
       "country": "IT"
     },
     {
-      "id": "mr:1201-lucius-et-socii",
+      "id": "mr:1201-lucius-rogatus-cassianus-et-candida",
       "month": 12,
       "day": 1,
       "entry": 3,
@@ -153693,7 +153784,7 @@
       "country": "TR"
     },
     {
-      "id": "mr:1219-cyriacus-et-socii",
+      "id": "mr:1219-cyriacus-et-paulillus",
       "month": 12,
       "day": 19,
       "entry": 4,
@@ -153825,7 +153916,10 @@
       "entry": 5,
       "deprecated": true,
       "attested_in": "martyrologium_romanum_1749",
-      "country": "IT"
+      "country": "IT",
+      "same_eulogy": [
+        "mr:0624-ioannes-et-festus"
+      ]
     },
     {
       "id": "mr:1221-severinus",
@@ -153924,7 +154018,7 @@
       "country": "IT"
     },
     {
-      "id": "mr:1224-lucianus-et-socii",
+      "id": "mr:1224-lucianus-tripoli-et-socii",
       "month": 12,
       "day": 24,
       "entry": 4,

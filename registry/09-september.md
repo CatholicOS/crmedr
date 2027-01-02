@@ -110,7 +110,7 @@
 | 7 | 21 | `mr:0907-ascensio-a-sancto-iosepho-calasanz` | * | ES | dies_natalis |  |  |
 | 8 | (1) | `mr:0908-nativitas-beatae-mariae-virginis` |  |  | celebratio |  |  |
 | 8 | 2 | `mr:0908-hadrianus-nicomediae` |  | IT | commemoratio | same as `mr:0304-hadrianus-et-socii` |  |
-| 8 | 3 | `mr:0908-faustus-et-socii` |  | EG | dies_natalis |  |  |
+| 8 | 3 | `mr:0908-faustus-et-socii` |  | EG | dies_natalis | same as `mr:1126-faustus-et-socii` |  |
 | 8 | 4 | `mr:0908-isaac-armeniae` |  | TR | dies_natalis |  |  |
 | 8 | 5 | `mr:0908-sergius-i` |  | IT | depositio | same as `mr:0909-sergius-i` |  |
 | 8 | 6 | `mr:0908-corbinianus-frisingae` |  | DE | dies_natalis |  |  |
@@ -292,7 +292,7 @@
 | 20 | 10 | `mr:0920-iosephus-maria-de-yermo-y-parres` |  | MX | dies_natalis |  | 2004 Italian: Translation error: "beato" where the Latin has "sancti" (Saint); he was canonized in 2000. 2004 English: Translation error: "blessed" where the Latin has "sancti" (Saint). |
 | 21 | (1) | `mr:0921-matthaeus-apostolus-et-evangelista` |  | PS | dies_natalis |  |  |
 | 21 | 2 | `mr:0921-ionas-propheta` |  | PS | commemoratio |  |  |
-| 21 | 3 | `mr:0921-quadratus-athenarum` |  | GR | commemoratio |  |  |
+| 21 | 3 | `mr:0921-quadratus-athenarum` |  | GR | commemoratio | same as `mr:0526-quadratus-athenarum` |  |
 | 21 | 4 | `mr:0921-pamphilus-romae` |  | IT | dies_natalis |  |  |
 | 21 | 5 | `mr:0921-alexander-baccanarum` |  | IT | dies_natalis |  |  |
 | 21 | 6 | `mr:0921-eusebius-gazae-et-socii` |  | PS | dies_natalis |  | 2004 English: Translation error: "seized and killed" where the Latin has "discérpti atque necáti" (torn to pieces and killed). |

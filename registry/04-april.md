@@ -90,7 +90,7 @@
 | 7 | 11 | `mr:0407-eduardus-oldcorne-et-radulphus-ashley` | * | GB | dies_natalis |  |  |
 | 7 | 12 | `mr:0407-petrus-nguyen-van-luu` |  | VN | dies_natalis |  |  |
 | 7 | 13 | `mr:0407-maria-assumpta-pallotta` | * | CN | dies_natalis |  |  |
-| 8 | 1 | `mr:0408-agabus-propheta` |  | PS | commemoratio |  |  |
+| 8 | 1 | `mr:0408-agabus-propheta` |  | PS | commemoratio | same as `mr:0213-agabus-propheta` |  |
 | 8 | 2 | `mr:0408-herodion-et-socii` |  | PS | commemoratio |  |  |
 | 8 | 3 | `mr:0408-dionysius-corinthi` |  | GR | dies_natalis |  |  |
 | 8 | 4 | `mr:0408-timotheus-et-socii` |  | TR | dies_natalis | same as `mr:0406-timotheus-et-diogenes` |  |
@@ -342,7 +342,7 @@
 | 28 | 3 | `mr:0428-aphrodisius-biterrarum` |  | FR | dies_natalis |  |  |
 | 28 | 4 | `mr:0428-eusebius-nicomediae-et-socii` |  | TR | dies_natalis |  |  |
 | 28 | 5 | `mr:0428-vitalis-ravennae` |  | IT | commemoratio |  |  |
-| 28 | 6 | `mr:0428-maximus-et-socii` |  | BG | dies_natalis |  |  |
+| 28 | 6 | `mr:0428-maximus-et-socii` |  | BG | dies_natalis | same as `mr:0413-maximus-et-socii` |  |
 | 28 | 7 | `mr:0428-prudentius-turiasonis` |  | ES | dies_natalis |  | 1914 English: Translation error: the Latin has 'Episcopi et Confessoris', not a martyr. |
 | 28 | 8 | `mr:0428-pamphilus-corfiniensis` |  | IT | depositio |  |  |
 | 28 | 9 | `mr:0428-luchesius-podii-bonitii` | * | IT | dies_natalis |  |  |
@@ -361,7 +361,7 @@
 | 30 | 2 | `mr:0430-sophia-firmi` |  | IT | dies_natalis |  |  |
 | 30 | 3 | `mr:0430-quirinus-romae-tribunus` |  | IT | dies_natalis |  |  |
 | 30 | 4 | `mr:0430-eutropius-santonum` |  | FR | dies_natalis |  |  |
-| 30 | 5 | `mr:0430-diodorus-et-rhodopianus` |  | TR | dies_natalis |  |  |
+| 30 | 5 | `mr:0430-diodorus-et-rhodopianus` |  | TR | dies_natalis | same as `mr:0503-diodorus-et-rhodopianus` |  |
 | 30 | 6 | `mr:0430-donatus-eureae` |  | GR | dies_natalis |  | 2004 English: Translation error: "Eucea" where the Latin has "Eurœæ" (Euroea). |
 | 30 | 7 | `mr:0430-laurentius-novariae` |  | IT | dies_natalis |  |  |
 | 30 | 8 | `mr:0430-mercurialis-livii` |  | IT | dies_natalis |  |  |

@@ -174,7 +174,7 @@
 | 14 | 3 | `mr:0514-pontius-cemenelii` |  | FR | dies_natalis |  |  |
 | 14 | 4 | `mr:0514-victor-et-corona` |  | SY | dies_natalis |  |  |
 | 14 | 5 | `mr:0514-isidorus-chii` |  | GR | dies_natalis | same as `mr:0515-isidorus-chii` |  |
-| 14 | 6 | `mr:0514-felix-et-fortunatus` |  | IT | dies_natalis |  |  |
+| 14 | 6 | `mr:0514-felix-et-fortunatus` |  | IT | dies_natalis | same as `mr:0611-felix-et-fortunatus` |  |
 | 14 | 7 | `mr:0514-iusta-et-heredina` |  | IT | commemoratio |  |  |
 | 14 | 8 | `mr:0514-aprunculus-lingonensis` | * | FR | dies_natalis |  |  |
 | 14 | 9 | `mr:0514-gallus-arvernorum` |  | FR | dies_natalis |  |  |
