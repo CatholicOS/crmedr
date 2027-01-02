@@ -2524,7 +2524,7 @@
    "basis": "death",
    "source": "wikidata"
   },
-  "mr:0209-plurimi-martyres-alexandriae": {
+  "mr:0209-plurimi-martyres-alexandriae-ab-arianis": {
    "from": 301,
    "to": 400,
    "circa": true,
@@ -3097,7 +3097,7 @@
    "to": 1630,
    "source": "edition"
   },
-  "mr:0220-serapion-alexandriae": {
+  "mr:0220-serapion-alexandriae-sub-decio": {
    "year": 248,
    "source": "wikidata"
   },
@@ -4392,7 +4392,7 @@
    "basis": "death",
    "source": "edition"
   },
-  "mr:0317-plurimi-martyres-alexandriae": {
+  "mr:0317-plurimi-martyres-alexandriae-sub-theodosio": {
    "from": 301,
    "to": 400,
    "circa": true,
@@ -8239,7 +8239,7 @@
    "basis": "death",
    "source": "wikidata"
   },
-  "mr:0521-martyres-alexandriae": {
+  "mr:0521-martyres-alexandriae-sub-constantio": {
    "from": 301,
    "to": 400,
    "circa": true,
@@ -11507,10 +11507,12 @@
    "basis": "death",
    "source": "wikidata"
   },
-  "mr:0713-serapion-alexandriae": {
-   "year": 248,
+  "mr:0713-serapion-alexandriae-sub-severo": {
+   "from": 206,
+   "to": 211,
    "basis": "death",
-   "source": "wikidata"
+   "source": "curated",
+   "note": "under Septimius Severus and the prefect of Egypt Aquila (Ti. Claudius Subatianus Aquila, 206-211)"
   },
   "mr:0713-silas-discipulus": {
    "year": 50,
@@ -13651,7 +13653,7 @@
    "basis": "death",
    "source": "wikidata"
   },
-  "mr:0810-martyres-alexandriae": {
+  "mr:0810-martyres-alexandriae-sub-valeriano": {
    "from": 201,
    "to": 300,
    "circa": true,

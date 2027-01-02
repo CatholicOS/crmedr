@@ -133,7 +133,7 @@
 | 9 | 15 | `mr:0809-gulielmus-plaza-hernandez` | * | ES | dies_natalis |  |  |
 | 9 | 16 | `mr:0809-iosephus-maria-garrigues-hernandez` | * | ES | dies_natalis |  |  |
 | 10 | (1) | `mr:0810-laurentius-romae` |  | IT | dies_natalis |  | 2004 Italian: Translation error: "nutrito e sfamato con dei beni elemosinati" where the Latin has "in quorum victum atque vestiméntum facultátes cumuláverat" (on whose food and clothing he had spent the Church's goods). |
-| 10 | 2 | `mr:0810-martyres-alexandriae` |  | EG | commemoratio |  |  |
+| 10 | 2 | `mr:0810-martyres-alexandriae-sub-valeriano` |  | EG | commemoratio |  |  |
 | 10 | 3 | `mr:0810-blanus-dumblani` | * | GB | dies_natalis |  |  |
 | 10 | 4 | `mr:0810-archangelus-de-calataphino` | * | IT | dies_natalis |  | 2004 English: Translation error: "of Calataphim near Piacenza" where the Latin has "de Calataphíno Piacentini" (of Calatafimi, surnamed Piacentini). |
 | 10 | 5 | `mr:0810-augustinus-ota` | * | JP | dies_natalis |  |  |

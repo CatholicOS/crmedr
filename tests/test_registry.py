@@ -182,7 +182,7 @@ class RenamesAppliedTest(unittest.TestCase):
         "mr:0220-eleutherius": "mr:0220-eleutherius-tornaci",               # #47
         "mr:0709-melania-et-maria-anna-magdalena-de-guilhermier":
             "mr:0709-melania-et-maria-anna-margarita-ab-angelis",           # #77
-        "mr:0317-alexandria": "mr:0317-plurimi-martyres-alexandriae",       # #109
+        "mr:0317-alexandria": "mr:0317-plurimi-martyres-alexandriae-sub-theodosio",  # #109
         "mr:0623-nicomedia": "mr:0623-plurimi-martyres-nicomediae",
     }
 

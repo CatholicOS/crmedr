@@ -263,11 +263,11 @@
       "status": "unresolved",
       "note": "no Wikidata item for this group: searched by name, place and day (label and full-text search), 2026-10-31"
     },
-    "mr:0209-plurimi-martyres-alexandriae": {
-      "wikidata": null,
-      "kind": null,
-      "status": "unresolved",
-      "note": "no Wikidata item for this group: searched by name, place and day (label and full-text search), 2026-10-31"
+    "mr:0209-plurimi-martyres-alexandriae-ab-arianis": {
+      "wikidata": "Q143559612",
+      "kind": "group",
+      "status": "reviewed",
+      "note": "Wikidata item created for this group, 2027-01-01"
     },
     "mr:0209-primus-et-donatus": {
       "wikidata": "Q16591776",
@@ -352,10 +352,10 @@
       "status": "reviewed"
     },
     "mr:0228-presbyteri-diaconi-plurimi-alexandriae": {
-      "wikidata": null,
-      "kind": null,
-      "status": "unresolved",
-      "note": "no Wikidata item for this group: searched by name, place and day (label and full-text search), 2026-10-31"
+      "wikidata": "Q143559614",
+      "kind": "group",
+      "status": "reviewed",
+      "note": "Wikidata item created for this group, 2027-01-01"
     },
     "mr:0303-cleonicus-et-eutropius": {
       "wikidata": null,
@@ -431,11 +431,11 @@
       "kind": "group",
       "status": "reviewed"
     },
-    "mr:0317-plurimi-martyres-alexandriae": {
-      "wikidata": null,
-      "kind": null,
-      "status": "unresolved",
-      "note": "no Wikidata item for this group: searched by name, place and day (label and full-text search), 2026-10-31"
+    "mr:0317-plurimi-martyres-alexandriae-sub-theodosio": {
+      "wikidata": "Q143559616",
+      "kind": "group",
+      "status": "reviewed",
+      "note": "Wikidata item created for this group, 2027-01-01"
     },
     "mr:0320-viginti-monachi-palaestinae": {
       "wikidata": null,
@@ -444,10 +444,10 @@
       "note": "no Wikidata item for this group: searched by name, place and day (label and full-text search), 2026-10-31"
     },
     "mr:0321-martyres-alexandrini": {
-      "wikidata": null,
-      "kind": null,
-      "status": "unresolved",
-      "note": "no Wikidata item for this group: searched by name, place and day (label and full-text search), 2026-10-31"
+      "wikidata": "Q143559617",
+      "kind": "group",
+      "status": "reviewed",
+      "note": "Wikidata item created for this group, 2027-01-01"
     },
     "mr:0322-callinicus-et-basilissa": {
       "wikidata": "Q23583396",
@@ -701,11 +701,11 @@
       "kind": "group",
       "status": "reviewed"
     },
-    "mr:0521-martyres-alexandriae": {
-      "wikidata": null,
-      "kind": null,
-      "status": "unresolved",
-      "note": "no Wikidata item for this group: searched by name, place and day (label and full-text search), 2026-10-31"
+    "mr:0521-martyres-alexandriae-sub-constantio": {
+      "wikidata": "Q143559618",
+      "kind": "group",
+      "status": "reviewed",
+      "note": "Wikidata item created for this group, 2027-01-01"
     },
     "mr:0522-castus-et-aemilius": {
       "wikidata": "Q716664",
@@ -1459,11 +1459,11 @@
       "status": "reviewed",
       "note": "rejected Q3397770: a larger or different group than this eulogy commemorates (review 2026-10-31)"
     },
-    "mr:0810-martyres-alexandriae": {
-      "wikidata": null,
-      "kind": null,
-      "status": "unresolved",
-      "note": "no Wikidata item for this group: searched by name, place and day (label and full-text search), 2026-10-31"
+    "mr:0810-martyres-alexandriae-sub-valeriano": {
+      "wikidata": "Q143559619",
+      "kind": "group",
+      "status": "reviewed",
+      "note": "Wikidata item created for this group, 2027-01-01"
     },
     "mr:0811-raphael-alonso-gutierrez": {
       "wikidata": null,

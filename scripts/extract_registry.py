@@ -3036,7 +3036,7 @@ REVIEW_EDITION_NOTES = {
             "supplício\" (the torture of the wheel)."
         ),
     },
-    "mr:0317-plurimi-martyres-alexandriae": {
+    "mr:0317-plurimi-martyres-alexandriae-sub-theodosio": {
         EDITION_EN: (
             "Translation error: \"were most cruelly scourged\" where the Latin has \"sævíssime "
             "cæsi\" (most cruelly slain)."

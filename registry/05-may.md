@@ -268,7 +268,7 @@
 | 21 | (1) | `mr:0521-christophorus-magallanes-et-socii` |  | MX | dies_natalis |  |  |
 | 21 | 2 | `mr:0521-timotheus-mauretaniae` |  | DZ | dies_natalis |  |  |
 | 21 | 3 | `mr:0521-polyeuctus-caesareae` |  | TR | dies_natalis |  |  |
-| 21 | 4 | `mr:0521-martyres-alexandriae` |  | EG | commemoratio |  |  |
+| 21 | 4 | `mr:0521-martyres-alexandriae-sub-constantio` |  | EG | commemoratio |  |  |
 | 21 | 5 | `mr:0521-paternus-dariorigi` | * | FR | commemoratio |  |  |
 | 21 | 6 | `mr:0521-hospicius-nicaeae` |  | FR | dies_natalis |  |  |
 | 21 | 7 | `mr:0521-mancius-eborae` |  | PT | dies_natalis | same as `mr:0515-mancius-eborae` |  |

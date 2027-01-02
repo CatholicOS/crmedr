@@ -5994,7 +5994,7 @@
         "decided": "jev"
       }
     },
-    "mr:0220-serapion-alexandriae": {
+    "mr:0220-serapion-alexandriae-sub-decio": {
       "Serapion": {
         "wikidata": "Q3955785",
         "status": "reviewed"
@@ -8310,7 +8310,7 @@
         "status": "reviewed"
       }
     },
-    "mr:0317-plurimi-martyres-alexandriae": {
+    "mr:0317-plurimi-martyres-alexandriae-sub-theodosio": {
       "Theodosius": {
         "wikidata": "Q46696",
         "status": "reviewed",
@@ -15595,7 +15595,7 @@
         "status": "reviewed"
       }
     },
-    "mr:0521-martyres-alexandriae": {
+    "mr:0521-martyres-alexandriae-sub-constantio": {
       "Constantius": {
         "wikidata": "Q46418",
         "status": "reviewed",
@@ -22706,10 +22706,12 @@
         "status": "auto"
       }
     },
-    "mr:0713-serapion-alexandriae": {
+    "mr:0713-serapion-alexandriae-sub-severo": {
       "Serapion": {
-        "wikidata": "Q3955785",
-        "status": "reviewed"
+        "wikidata": "Q143558317",
+        "status": "reviewed",
+        "decided": "created",
+        "note": "Not the Serapion of mr:0220 (Q3955785, died under Decius, c. 249): this one was burned under Septimius Severus and the prefect Aquila (206-211); Q143558317 created for him (curator, 2027-01-01)."
       },
       "Septimius Severus": {
         "wikidata": "Q1442",
@@ -27144,7 +27146,7 @@
         "decided": "jev"
       }
     },
-    "mr:0810-martyres-alexandriae": {
+    "mr:0810-martyres-alexandriae-sub-valeriano": {
       "Valerianus": {
         "wikidata": "Q46750",
         "status": "reviewed",

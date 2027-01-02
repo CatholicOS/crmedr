@@ -15445,7 +15445,7 @@
       }
     },
     {
-      "id": "mr:0209-plurimi-martyres-alexandriae",
+      "id": "mr:0209-plurimi-martyres-alexandriae-ab-arianis",
       "month": 2,
       "day": 9,
       "entry": 2,
@@ -15469,7 +15469,14 @@
         "circa": true,
         "basis": "death",
         "source": "estimate"
-      }
+      },
+      "item": {
+        "wikidata": "Q143559612",
+        "kind": "group"
+      },
+      "same_eulogy": [
+        "mr:0128-plurimi-martyres-alexandriae-ab-arianis"
+      ]
     },
     {
       "id": "mr:0209-primus-et-donatus",
@@ -19096,7 +19103,7 @@
       }
     },
     {
-      "id": "mr:0220-serapion-alexandriae",
+      "id": "mr:0220-serapion-alexandriae-sub-decio",
       "month": 2,
       "day": 20,
       "entry": 1,
@@ -19117,7 +19124,10 @@
       "date": {
         "year": 248,
         "source": "wikidata"
-      }
+      },
+      "same_eulogy": [
+        "mr:1114-serapion-alexandriae-sub-decio"
+      ]
     },
     {
       "id": "mr:0220-quinque-martyres-tyri",
@@ -21335,6 +21345,10 @@
         "to": 300,
         "circa": true,
         "source": "estimate"
+      },
+      "item": {
+        "wikidata": "Q143559614",
+        "kind": "group"
       }
     },
     {
@@ -26802,7 +26816,7 @@
       "unnumbered": true
     },
     {
-      "id": "mr:0317-plurimi-martyres-alexandriae",
+      "id": "mr:0317-plurimi-martyres-alexandriae-sub-theodosio",
       "month": 3,
       "day": 17,
       "entry": 2,
@@ -26825,6 +26839,10 @@
         "to": 400,
         "circa": true,
         "source": "estimate"
+      },
+      "item": {
+        "wikidata": "Q143559616",
+        "kind": "group"
       },
       "edition_notes": {
         "martyrologium_romanum_2004_en_unofficial": "Translation error: \"were most cruelly scourged\" where the Latin has \"sævíssime cæsi\" (most cruelly slain)."
@@ -28174,6 +28192,10 @@
         "to": 400,
         "circa": true,
         "source": "estimate"
+      },
+      "item": {
+        "wikidata": "Q143559617",
+        "kind": "group"
       }
     },
     {
@@ -50255,7 +50277,7 @@
       }
     },
     {
-      "id": "mr:0521-martyres-alexandriae",
+      "id": "mr:0521-martyres-alexandriae-sub-constantio",
       "month": 5,
       "day": 21,
       "entry": 4,
@@ -50278,6 +50300,10 @@
         "to": 400,
         "circa": true,
         "source": "estimate"
+      },
+      "item": {
+        "wikidata": "Q143559618",
+        "kind": "group"
       }
     },
     {
@@ -70203,7 +70229,7 @@
       }
     },
     {
-      "id": "mr:0713-serapion-alexandriae",
+      "id": "mr:0713-serapion-alexandriae-sub-severo",
       "month": 7,
       "day": 13,
       "entry": 4,
@@ -70222,9 +70248,11 @@
         }
       ],
       "date": {
-        "year": 248,
+        "from": 206,
+        "to": 211,
         "basis": "death",
-        "source": "wikidata"
+        "source": "curated",
+        "note": "under Septimius Severus and the prefect of Egypt Aquila (Ti. Claudius Subatianus Aquila, 206-211)"
       }
     },
     {
@@ -83089,7 +83117,7 @@
       }
     },
     {
-      "id": "mr:0810-martyres-alexandriae",
+      "id": "mr:0810-martyres-alexandriae-sub-valeriano",
       "month": 8,
       "day": 10,
       "entry": 2,
@@ -83112,6 +83140,10 @@
         "to": 300,
         "circa": true,
         "source": "estimate"
+      },
+      "item": {
+        "wikidata": "Q143559619",
+        "kind": "group"
       }
     },
     {
@@ -139495,13 +139527,16 @@
       "country": "IT"
     },
     {
-      "id": "mr:0128-martyres-alexandriae",
+      "id": "mr:0128-plurimi-martyres-alexandriae-ab-arianis",
       "month": 1,
       "day": 28,
       "entry": 5,
       "deprecated": true,
       "attested_in": "martyrologium_romanum_1749",
-      "country": "EG"
+      "country": "EG",
+      "same_eulogy": [
+        "mr:0209-plurimi-martyres-alexandriae-ab-arianis"
+      ]
     },
     {
       "id": "mr:0128-leonides-et-socii",
@@ -151437,7 +151472,7 @@
       "country": null
     },
     {
-      "id": "mr:1030-martyres-alexandriae",
+      "id": "mr:1030-martyres-alexandriae-sub-decio",
       "month": 10,
       "day": 30,
       "entry": 6,
@@ -152071,13 +152106,16 @@
       ]
     },
     {
-      "id": "mr:1114-serapion-alexandriae",
+      "id": "mr:1114-serapion-alexandriae-sub-decio",
       "month": 11,
       "day": 14,
       "entry": 4,
       "deprecated": true,
       "attested_in": "martyrologium_romanum_1749",
-      "country": "EG"
+      "country": "EG",
+      "same_eulogy": [
+        "mr:0220-serapion-alexandriae-sub-decio"
+      ]
     },
     {
       "id": "mr:1114-venerandus",
