@@ -1828,10 +1828,11 @@ A slug two different saints shared on different days gains a disambiguator, as r
 does within a day: the place of death (or the see) in the locative/genitive, as the lead
 prints it, or an epithet where both died in the same place. A group of three or more keeps
 `-et-socii`, the place coming before it. The deprecated twins follow. The same saint on
-several days keeps one slug (the lint's same-subject rule): mr:0908-faustus-et-socii and
-mr:1003-faustus-et-socii are one Faustus, whom the 1003 eulogy has martyred under
-Diocletian, so they are unchanged, and only the Faustus of Córdoba gains his city.
-Curator's decision, 2027-01-01.
+several days keeps one slug (the lint's same-subject rule); only the Faustus of Córdoba gains his city.
+Curator's decision, 2027-01-01. The two Faustus eulogies of Alexandria, first left alike as one Faustus,
+are two groups: mr:0908-faustus-et-socii became mr:0908-faustus-dius-et-ammonius (and its 1749 twin
+mr:1126-faustus-et-socii, mr:1126-faustus-dius-et-ammonius), while the one Faustus of both keeps one
+person item, under an exception of the same-subject rule (curator, 2027-01-02).
 
 | Old ID | New ID |
 |---|---|
@@ -1930,9 +1931,8 @@ agabus-propheta 0213→0408, amos-propheta 0331→0615, ezechiel-propheta 0410�
 diodorus-et-rhodopianus 0503→0430, felix-et-fortunatus 0611→0514, ioannes-et-iacobus 1101→1023,
 iulianus-et-basilissa 0109→0106, liberatus-et-socii 0817→0702, marana-et-cyra 0803→0228, papias-et-socii 0226→0204,
 quadratus-athenarum 0526→0921, victorinus-et-socii 0225→0131, maximus-et-socii 0413→0428 (Dorostorum),
-faustus-et-socii 1126→0908 (Faustus, Dius and Ammonius under Diocletian), and, as probable, ioannes-et-festus
+faustus-dius-et-ammonius 1126→0908 (Faustus, Dius and Ammonius under Diocletian), and, as probable, ioannes-et-festus
 1221→0624 (1749 «In Tuscia», 2004 Rome). mr:0509-gregorius-nazianzenus keeps its link to the 2 January memorial.
-mr:0908-faustus-et-socii and mr:1003-faustus-et-socii keep one slug, as decided on 2027-01-01.
 
 **Martyrs of Alexandria, by their persecution.** Several martyrs and groups of Alexandria shared a slug though they are
 different subjects; as all died at Alexandria, the disambiguator names the persecution as the lead prints it

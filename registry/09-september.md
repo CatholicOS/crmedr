@@ -110,7 +110,7 @@
 | 7 | 21 | `mr:0907-ascensio-a-sancto-iosepho-calasanz` | * | ES | dies_natalis |  |  |
 | 8 | (1) | `mr:0908-nativitas-beatae-mariae-virginis` |  |  | celebratio |  |  |
 | 8 | 2 | `mr:0908-hadrianus-nicomediae` |  | IT | commemoratio | same as `mr:0304-hadrianus-et-socii` |  |
-| 8 | 3 | `mr:0908-faustus-et-socii` |  | EG | dies_natalis | same as `mr:1126-faustus-et-socii` |  |
+| 8 | 3 | `mr:0908-faustus-dius-et-ammonius` |  | EG | dies_natalis | same as `mr:1126-faustus-dius-et-ammonius` |  |
 | 8 | 4 | `mr:0908-isaac-armeniae` |  | TR | dies_natalis |  |  |
 | 8 | 5 | `mr:0908-sergius-i` |  | IT | depositio | same as `mr:0909-sergius-i` |  |
 | 8 | 6 | `mr:0908-corbinianus-frisingae` |  | DE | dies_natalis |  |  |
