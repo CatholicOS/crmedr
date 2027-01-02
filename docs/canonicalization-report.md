@@ -1832,7 +1832,8 @@ several days keeps one slug (the lint's same-subject rule); only the Faustus of 
 Curator's decision, 2027-01-01. The two Faustus eulogies of Alexandria, first left alike as one Faustus,
 are two groups: mr:0908-faustus-et-socii became mr:0908-faustus-dius-et-ammonius (and its 1749 twin
 mr:1126-faustus-et-socii, mr:1126-faustus-dius-et-ammonius), while the one Faustus of both keeps one
-person item, under an exception of the same-subject rule (curator, 2027-01-02).
+person item (the 1003 eulogy has him martyred later under Diocletian). 0908's subject names all three
+(«Santi Fausto, Dio e Ammonio»), so the same-subject rule no longer binds the two (curator, 2027-01-02).
 
 | Old ID | New ID |
 |---|---|

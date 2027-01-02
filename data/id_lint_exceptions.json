@@ -71,14 +71,6 @@
         "mr:0501-ioseph-opifex"
       ],
       "note": "decided (eulogy items spec, #247): 1 May takes its feast title, Opifex, as maria-regina does; Wikidata has no item for the title, so both name Joseph (Q128267)"
-    },
-    {
-      "check": "same-subject",
-      "ids": [
-        "mr:0908-faustus-dius-et-ammonius",
-        "mr:1003-faustus-et-socii"
-      ],
-      "note": "decided, not pending: one Faustus (Q141944579) in two groups, Dionysius's companion under Decius and Valerian (1003, which says he was martyred later under Diocletian) and the martyr with Dius and Ammonius under Diocletian (0908; Eusebius HE VII.11.26, VIII.13.7); the groups differ, so the slugs do (curator, 2027-01-02)"
     }
   ]
 }

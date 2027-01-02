@@ -1689,6 +1689,12 @@
       "status": "reviewed",
       "note": "rejected Q9130765: a larger or different group than this eulogy commemorates (review 2026-10-31)"
     },
+    "mr:0908-faustus-dius-et-ammonius": {
+      "wikidata": null,
+      "kind": null,
+      "status": "unresolved",
+      "note": "no Wikidata item for this group: searched by name, place and day (label and full-text search), 2027-01-02"
+    },
     "mr:0908-nativitas-beatae-mariae-virginis": {
       "wikidata": "Q501107",
       "kind": "feast",
@@ -1903,6 +1909,12 @@
       "wikidata": "Q322929",
       "kind": "group",
       "status": "reviewed"
+    },
+    "mr:1003-faustus-et-socii": {
+      "wikidata": null,
+      "kind": null,
+      "status": "unresolved",
+      "note": "no Wikidata item for this group: searched by name, place and day (label and full-text search), 2027-01-02"
     },
     "mr:1005-martyres-trevirorum": {
       "wikidata": null,
