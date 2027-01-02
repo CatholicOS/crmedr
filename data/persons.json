@@ -26818,17 +26818,24 @@
           "where": "text"
         }
       ],
-      "mr:0709-melania-et-maria-anna-margarita-ab-angelis": [
+      "mr:0709-magdalena-de-guilhermier-et-margarita-de-rocher": [
         {
-          "id": "mr:0709-melania-et-maria-anna-margarita-ab-angelis/melania",
-          "name": "Melania",
+          "id": "mr:0709-magdalena-de-guilhermier-et-margarita-de-rocher/melania-de-guilhermier",
+          "name": "Melania de Guilhermier",
+          "also": [
+            "Maria Anna Magdalena de Guilhermier",
+            "Magdalena de Guilhermier",
+            "Melania"
+          ],
           "where": "text"
         },
         {
-          "id": "mr:0709-melania-et-maria-anna-margarita-ab-angelis/maria-anna-margarita-ab-angelis",
-          "name": "Maria Anna Margarita ab Angelis",
+          "id": "mr:0709-magdalena-de-guilhermier-et-margarita-de-rocher/maria-anna-margarita-ab-angelis-de-rocher",
+          "name": "Maria Anna Margarita ab Angelis de Rocher",
           "also": [
-            "Maria Anna Margarita ab Angelis de Rocher"
+            "Maria Anna Margarita de Rocher",
+            "Maria ab Angelis de Rocher",
+            "Maria Anna Margarita ab Angelis"
           ],
           "where": "text"
         }

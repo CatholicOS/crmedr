@@ -923,6 +923,17 @@ CatholicOS/martyrology-texts). Edition notes record the error in the Latin, the 
 English ("Mélanie and Mary Anne Magdalen") and the CEI ("Melania Marianna, Maddalena de
 Guilhermier").
 
+It is renamed again, mr:0709-magdalena-de-guilhermier-et-margarita-de-rocher (curator, 2027-01-02): the two
+were baptized Marie-Anne-Madeleine de Guilhermier (Sœur Sainte-Mélanie) and Marie-Anne-Marguerite de Rocher
+(Sœur Marie-des-Anges) (J. Méritan, *Les trente-deux martyres d'Orange*; the Ursulines of the Roman Union
+list them as «Madeleine de Guilhermier» and «Marie-Anne de Rocher»). The slug drops the «Maria Anna» both
+share and keeps the name that tells them apart, with the surname and its particle. Their persons are curated
+(`data/persons_curated.json`): «Melania de Guilhermier» (…/melania-de-guilhermier; also «Maria Anna Magdalena
+de Guilhermier», «Magdalena de Guilhermier», «Melania») and «Maria Anna Margarita ab Angelis de Rocher»
+(…/maria-anna-margarita-ab-angelis-de-rocher; also «Maria Anna Margarita de Rocher», «Maria ab Angelis de
+Rocher»). Her marks are curated (`data/mentions_curated.json`) to the whole printed name, the misprinted «et»
+included: «Melániæ et Maríæ Annæ Magdalénæ de Guilhermier», «Melania Marianna, Maddalena de Guilhermier».
+
 **Eulogies printed on another day (applied, October 2026, #49)**: the day is part of the
 identity. The 1749 and 1914 alignments had keyed 331 eulogies (211 distinct, read one by
 one against the 2004 text) to an ID of another day. Each now has an ID of the day it is

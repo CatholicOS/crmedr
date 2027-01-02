@@ -2232,7 +2232,7 @@ EDITION_NOTES = {
             "Misprints: 'Gratian' for Gatianus and 'Fabrian' for Fabianus."
         ),
     },
-    "mr:0709-melania-et-maria-anna-margarita-ab-angelis": {
+    "mr:0709-magdalena-de-guilhermier-et-margarita-de-rocher": {
         EDITION_LA: (
             "Error: \"Melániæ et Maríæ Annæ Magdalénæ de Guilhermier\" makes two martyrs of one: "
             "Melania is the religious name of Maria Anna Magdalena de Guilhermier. The eulogy "

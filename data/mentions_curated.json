@@ -3627,6 +3627,39 @@
           "qid": null
         }
       ],
+      "mr:0709-magdalena-de-guilhermier-et-margarita-de-rocher": [
+        {
+          "kind": "place",
+          "where": "text",
+          "start": 0,
+          "end": 29,
+          "check": "00140783",
+          "qid": "Q187796",
+          "roles": [
+            {
+              "role": "death"
+            }
+          ]
+        },
+        {
+          "kind": "person",
+          "where": "text",
+          "start": 40,
+          "end": 86,
+          "check": "2b34eead",
+          "name": "Melania de Guilhermier",
+          "qid": "Q141943258"
+        },
+        {
+          "kind": "person",
+          "where": "text",
+          "start": 93,
+          "end": 134,
+          "check": "eb0bbdb7",
+          "name": "Maria Anna Margarita ab Angelis de Rocher",
+          "qid": "Q141943257"
+        }
+      ],
       "mr:0710-emmanuel-ruiz-et-socii": [
         {
           "kind": "place",
@@ -17017,6 +17050,39 @@
           "check": "3d6e6bdd",
           "name": "Petrus Wang Erman",
           "qid": "Q4103247"
+        }
+      ],
+      "mr:0709-magdalena-de-guilhermier-et-margarita-de-rocher": [
+        {
+          "kind": "place",
+          "where": "text",
+          "start": 0,
+          "end": 34,
+          "check": "a635c664",
+          "qid": "Q187796",
+          "roles": [
+            {
+              "role": "death"
+            }
+          ]
+        },
+        {
+          "kind": "person",
+          "where": "text",
+          "start": 42,
+          "end": 84,
+          "check": "1f720236",
+          "name": "Melania de Guilhermier",
+          "qid": "Q141943258"
+        },
+        {
+          "kind": "person",
+          "where": "text",
+          "start": 87,
+          "end": 129,
+          "check": "727ef423",
+          "name": "Maria Anna Margarita ab Angelis de Rocher",
+          "qid": "Q141943257"
         }
       ],
       "mr:0709-nicolaus-pieck-et-socii": [
